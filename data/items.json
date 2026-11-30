@@ -1,5 +1,323 @@
 [
  {
+  "id": "015b3a637298470d",
+  "url": "https://travail-emploi.gouv.fr/emplois-domicile-credit-dimpot-et-exoneration-de-charges-patronales",
+  "source": "travail-emploi",
+  "date": "2026-11-30",
+  "collecte": "2026-11-30T17:20:59+00:00",
+  "titre_officiel": "Emplois à domicile : crédit d'impôt et exonération de charges patronales",
+  "extrait": "Tout particulier qui expose des dépenses pour des services à la personne rendus à son domicile (par exemple~: employé de maison, garde d’enfant) bénéficie d’un avantage fiscal qui prend actuellement la forme d’un crédit d’impôt. Le montant de cet avantage fiscal ne peut pas excéder, dans le cas général, 6 000 €. Si ce particulier emploie directement un salarié, il peut bénéficier, sous certaines conditions d’une exonération de cotisations patronales normalement dues.",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "garde d'enfant"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Actualité",
+   "titre": "Crédit d'impôt et exonération de charges pour les emplois à domicile",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "7895a449ac24fb9a",
+  "url": "https://travail-emploi.gouv.fr/les-entreprises-adaptees-ea-et-entreprises-adaptees-de-travail-temporaire-eatt",
+  "source": "travail-emploi",
+  "date": "2026-11-30",
+  "collecte": "2026-11-30T17:20:59+00:00",
+  "titre_officiel": "Les entreprises adaptées (EA) et entreprises adaptées de travail temporaire (EATT)",
+  "extrait": "​Une entreprise adaptée est une entreprise du milieu ordinaire, soumise aux dispositions du code du Travail, qui a la spécificité d’employer au moins 55 % de travailleurs handicapés parmi ses effectifs de production. Ces travailleurs sont recrutés parmi les personnes sans emploi les plus éloignées du marché du travail.",
+  "themes": [
+   "handicap",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "entreprise adaptée",
+   "handicap",
+   "travailleur handicapé"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Les entreprises adaptées emploient au moins 55 % de travailleurs handicapés",
+   "resume": "Les entreprises adaptées et de travail temporaire relèvent du milieu ordinaire et doivent compter au moins 55 % de travailleurs handicapés parmi leurs effectifs de production. Ces salariés sont recrutés parmi les personnes les plus éloignées du marché du travail.",
+   "a_retenir": "Orienter les travailleurs handicapés en recherche d'emploi vers les entreprises adaptées qui emploient au moins 55 % de salariés en situation de handicap.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "87354e53fee6aa36",
+  "url": "https://travail-emploi.gouv.fr/handicap-le-travail-en-milieu-ordinaire",
+  "source": "travail-emploi",
+  "date": "2026-11-30",
+  "collecte": "2026-11-30T17:20:59+00:00",
+  "titre_officiel": "Handicap | Le travail en milieu ordinaire",
+  "extrait": "Les personnes en situation de handicap qui peuvent être orientées vers un travail en milieu ordinaire bénéficient d’un statut de salarié à part entière, et donc des dispositions du Code de travail et de la convention collective applicable à l’entreprise qui les embauche. Des aides sont prévues, pour elles-mêmes et leur employeur, afin de faciliter leur accès et leur maintien dans l’emploi.",
+  "themes": [
+   "handicap",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "handicap",
+   "maintien dans l'emploi"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Statut et aides pour les travailleurs handicapés en milieu ordinaire",
+   "resume": "Les travailleurs handicapés orientés vers le milieu ordinaire ont le statut de salarié à part entière et bénéficient du Code du travail et des conventions collectives. Des aides existent pour eux et leurs employeurs pour faciliter l'accès et le maintien dans l'emploi.",
+   "a_retenir": "Rappeler aux salariés handicapés en milieu ordinaire qu'ils bénéficient d'aides spécifiques et des protections du Code du travail pour leur maintien dans l'emploi.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "dcd8f2a677e77055",
+  "url": "https://travail-emploi.gouv.fr/la-mise-la-retraite-dun-salarie",
+  "source": "travail-emploi",
+  "date": "2026-11-30",
+  "collecte": "2026-11-30T17:20:59+00:00",
+  "titre_officiel": "La mise à la retraite d'un salarié",
+  "extrait": "Lorsque le salarié atteint un âge déterminé, en principe fixé à 67 ans, l’employeur peut prendre l’initiative de rompre son contrat de travail dans le cadre d’une mise à la retraite, sans que cette rupture ne soit constitutive d’un licenciement. Jusqu’à ses 70 ans, une procédure est toutefois prévue afin de permettre au salarié qui le souhaite de s’opposer à sa mise à la retraite.",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Conditions et procédure de la mise à la retraite d'un salarié",
+   "resume": "L'employeur peut prendre l'initiative de rompre le contrat de travail d'un salarié atteignant en principe 67 ans, sans que cela constitue un licenciement. Une procédure permet au salarié de s'opposer à cette mise à la retraite jusqu'à ses 70 ans.",
+   "a_retenir": "Vérifier que le salarié âgé de 67 à 70 ans concerné par une mise à la retraite est informé de sa possibilité de s'y opposer.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "febe92a46208e0dc",
+  "url": "https://travail-emploi.gouv.fr/le-smic-salaire-minimum-de-croissance",
+  "source": "travail-emploi",
+  "date": "2026-11-30",
+  "collecte": "2026-11-30T17:20:59+00:00",
+  "titre_officiel": "Le SMIC (salaire minimum de croissance)",
+  "extrait": "Le salaire minimum de croissance (SMIC) est le salaire horaire en dessous duquel il est interdit de rémunérer un salarié et ce, quelle que soit la forme de sa rémunération (au temps, au rendement, à la tâche, à la pièce, à la commission ou au pourboire). Le SMIC assure aux salariés dont les salaires sont les plus faibles la garantie de leur pouvoir d’achat et une participation au développement économique de la Nation. Le montant du SMIC horaire brut est fixé, à compter du 1er novembre 2024, à 11,88 €, soit 1 801,80 € mensuels sur la base de la durée légale du travail de 35 heures hebdomadaires (pour les valeurs antérieures au 1er novembre 2024, se reporter au tableau récapitulatif en fin de…",
+  "themes": [
+   "protection_sociale",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "Smic"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "aides_sociales"
+   ],
+   "type": "Revalorisation / barème",
+   "titre": "Rappel du montant du SMIC horaire et mensuel brut",
+   "resume": "Le texte rappelle le montant du SMIC brut en vigueur fixé à 11,88 euros de l'heure, soit 1 801,80 euros mensuels sur la base de 35 heures hebdomadaires. Cette information sert de référence pour l'évaluation des revenus et l'accès aux droits sociaux.",
+   "a_retenir": "Utiliser le montant actualisé du SMIC pour évaluer les ressources des salariés lors des calculs de droits ou d'aides.",
+   "date_effet": "2024-11-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "2003e1fa23945430",
+  "url": "https://www.lassuranceretraite.fr/portail-info/sites/pub/hors-menu/actualites-nationales/retraite/2026/votre-retraite-a-letranger.html",
+  "source": "assurance-retraite",
+  "date": "2026-11-30",
+  "collecte": "2026-11-30T17:20:59+00:00",
+  "titre_officiel": "Une journée pour votre retraite à l’étranger",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Salon sur l'expatriation et la retraite à l'étranger",
+   "resume": "Un salon dédié à l'expatriation et à la retraite hors de France se tient le 10 décembre 2026 à Paris et en ligne pour informer sur les démarches.",
+   "a_retenir": "",
+   "date_effet": "2026-12-10"
+  }
+ },
+ {
+  "id": "1e29aadaf9729b02",
+  "url": "https://www.lassuranceretraite.fr/portail-info/sites/pub/hors-menu/actualites-nationales/institutionnel/2026/travailleurs-independants-un-acc.html",
+  "source": "assurance-retraite",
+  "date": "2026-11-30",
+  "collecte": "2026-11-30T17:20:59+00:00",
+  "titre_officiel": "Travailleurs indépendants : un accompagnement renforcé pour préparer sa retraite",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Renforcement de l'accompagnement des travailleurs indépendants pour leur retraite",
+   "resume": "L'Assurance retraite renforce ses services d'information et d'accompagnement dédiés aux travailleurs indépendants à travers divers supports numériques et audio.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "a9262ef695e7646a",
+  "url": "https://www.cnsa.fr/actualites/segur-du-numerique-5-ans-dinvestissement-pour-accelerer-la-transformation-numerique-des",
+  "source": "cnsa",
+  "date": "2026-11-30",
+  "collecte": "2026-11-30T17:20:59+00:00",
+  "titre_officiel": "Ségur du numérique : 5 ans d’investissement pour accélérer la transformation numérique des ESMS",
+  "extrait": "En cinq ans, le Ségur du numérique en santé a permis à 75 % des structures du champ de l’autonomie de bénéficier d’un soutien pour s’équiper d’un dossier usager informatisé (DUI) conforme aux exigences nationales. À l’issue de cette phase d’investissement, le bilan du Ségur numérique vague 1, dont le volet ESMS numérique piloté par la CNSA, témoigne de l’ampleur de ce chantier structurant pour faire évoluer les pratiques, renforcer la coordination des professionnels et mieux accompagner les parcours des personnes.",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "CNSA"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Actualité",
+   "titre": "Bilan du Ségur du numérique pour les établissements et services médico-sociaux",
+   "resume": "Le bilan du Ségur du numérique met en avant l'équipement informatique des structures médico-sociales en cinq ans pour améliorer la coordination des professionnels.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "85c5afab6dccca7e",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19161?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-11-29",
+  "collecte": "2026-11-30T17:20:59+00:00",
+  "titre_officiel": "Vous pouvez désormais utiliser l’application carte Vitale pour vous identifier sur FranceConnect",
+  "extrait": "Impôts, Assurance maladie, France Identité... Pour chacun de ces services, vous avez des identifiants personnels. Lors d’une démarche en ligne, le dispositif FranceConnect vous permet d’utiliser un compte et un mot de passe que vous avez déjà pour certains sites administratifs. Depuis le 23 novembre, l’application carte Vitale peut aussi être utilisée comme moyen d’identification dans FranceConnect.",
+  "themes": [
+   "protection_sociale",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "assurance maladie"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "aides_sociales"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Utilisation de l'application carte Vitale pour s'identifier sur FranceConnect",
+   "resume": "L'application carte Vitale peut désormais être utilisée comme moyen d'identification pour se connecter à FranceConnect lors de démarches en ligne. Cette nouveauté permet de faciliter l'accès aux services publics en utilisant son smartphone et l'application d'assurance maladie.",
+   "a_retenir": "Informer les salariés qu'ils peuvent utiliser l'application carte Vitale pour se connecter facilement à FranceConnect lors de leurs démarches administratives.",
+   "date_effet": "2026-11-23"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "11e7be59069ca1e7",
+  "url": "https://entreprendre.service-public.gouv.fr/actualites/A19165?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-11-29",
+  "collecte": "2026-11-30T17:20:59+00:00",
+  "titre_officiel": "Créer son entreprise : quelles aides et indemnisations pour sécuriser le projet ?",
+  "extrait": "À l’occasion de la semaine de la création et reprise d’entreprise, France Travail fait le point sur les allocations et dispositifs d’accompagnement qui permettent de sécuriser un projet de création d’entreprise.",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "France Travail"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Actualité",
+   "titre": "Aides et indemnisations France Travail pour la création ou la reprise d'entreprise",
+   "resume": "France Travail fait le point sur les allocations et les dispositifs d'accompagnement financiers disponibles pour sécuriser un projet de création ou de reprise d'entreprise.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "ecedd2babcae6f2c",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160179",
   "source": "jo",

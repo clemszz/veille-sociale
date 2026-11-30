@@ -1,22 +1,22 @@
 {
- "derniere_execution": "2026-11-29T19:24:45+00:00",
+ "derniere_execution": "2026-11-30T17:20:59+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 2
   },
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 226,
+   "lus": 227,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 578,
+   "lus": 478,
    "nouveaux": 0
   },
   "vie-publique-lois": {
@@ -35,7 +35,7 @@
    "nom": "Ministère du Travail",
    "ok": true,
    "lus": 50,
-   "nouveaux": 0
+   "nouveaux": 5
   },
   "solidarites": {
    "nom": "Ministère des Solidarités",
@@ -56,18 +56,18 @@
   "ameli-assure": {
    "nom": "ameli.fr (assurés)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 5 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 6 jours (PC éteint ?)"
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 5 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 6 jours (PC éteint ?)"
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 197,
-   "nouveaux": 0
+   "lus": 198,
+   "nouveaux": 2
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
@@ -91,7 +91,7 @@
    "nom": "CNSA",
    "ok": true,
    "lus": 20,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "presanse": {
    "nom": "Présanse (fédération des SPSTI)",
@@ -132,8 +132,10 @@
  },
  "ia": {
   "active": true,
-  "traites": 0,
-  "restants": 0
+  "traites": 10,
+  "restants": 0,
+  "modele": "gemini-3.5-flash-lite",
+  "doublons_regroupes": 0
  },
- "nouveaux": 0
+ "nouveaux": 10
 }
