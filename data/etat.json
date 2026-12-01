@@ -1,11 +1,11 @@
 {
- "derniere_execution": "2026-11-30T17:20:59+00:00",
+ "derniere_execution": "2026-12-01T00:09:01+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 2
+   "nouveaux": 0
   },
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
@@ -16,8 +16,8 @@
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 478,
-   "nouveaux": 0
+   "lus": 474,
+   "nouveaux": 1
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -35,7 +35,7 @@
    "nom": "Ministère du Travail",
    "ok": true,
    "lus": 50,
-   "nouveaux": 5
+   "nouveaux": 0
   },
   "solidarites": {
    "nom": "Ministère des Solidarités",
@@ -56,18 +56,18 @@
   "ameli-assure": {
    "nom": "ameli.fr (assurés)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 6 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 7 jours (PC éteint ?)"
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 6 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 7 jours (PC éteint ?)"
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 198,
-   "nouveaux": 2
+   "lus": 197,
+   "nouveaux": 0
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
@@ -91,7 +91,7 @@
    "nom": "CNSA",
    "ok": true,
    "lus": 20,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "presanse": {
    "nom": "Présanse (fédération des SPSTI)",
@@ -102,8 +102,8 @@
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
-   "lus": 23,
-   "nouveaux": 0
+   "lus": 38,
+   "nouveaux": 1
   },
   "conseil-etat": {
    "nom": "Conseil d'État (analyses de jurisprudence)",
@@ -132,10 +132,10 @@
  },
  "ia": {
   "active": true,
-  "traites": 10,
+  "traites": 2,
   "restants": 0,
   "modele": "gemini-3.5-flash-lite",
   "doublons_regroupes": 0
  },
- "nouveaux": 10
+ "nouveaux": 2
 }

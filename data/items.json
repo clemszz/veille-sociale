@@ -1,5 +1,68 @@
 [
  {
+  "id": "e850c04dd15f83e1",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168477",
+  "source": "jo",
+  "date": "2026-12-01",
+  "collecte": "2026-12-01T00:09:01+00:00",
+  "titre_officiel": "Décision du 3 novembre 2026 de l'Union nationale des caisses d'assurance maladie relative à la liste des actes et prestations pris en charge par l'assurance maladie",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Modification de la nomenclature des actes de biologie médicale pour le dépistage de la tuberculose",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "c257adb3986e15c3",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055166654",
+  "source": "cassation",
+  "date": "2026-11-30",
+  "collecte": "2026-12-01T00:09:01+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre sociale, 25 novembre 2026, 25-11.038, Publié au bulletin",
+  "extrait": "CONTRAT DE TRAVAIL, EXECUTION Les méthodes de gestion au sein de l'entreprise qui ont pour effet une dégradation des conditions de travail d'un salarié, susceptible d'altérer sa santé physique ou mentale, caractérisent un harcèlement moral sans qu'il soit nécessaire pour celui-ci de démontrer qu'il a été personnellement visé par ce harcèlement",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "harcèlement moral"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Harcèlement moral et méthodes de gestion : la dégradation des conditions de travail suffit",
+   "resume": "La Cour de cassation juge que des méthodes managériales dégradant les conditions de travail de l'ensemble des salariés caractérisent un harcèlement moral, sans que le salarié ait à prouver qu'il était personnellement visé. Cette décision protège les salariés impactés par un environnement de travail délétère.",
+   "a_retenir": "Informer les salariés qu'un environnement de travail globalement dégradé par de mauvaises méthodes de gestion peut caractériser un harcèlement moral, même en l'absence de ciblage personnel.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "015b3a637298470d",
   "url": "https://travail-emploi.gouv.fr/emplois-domicile-credit-dimpot-et-exoneration-de-charges-patronales",
   "source": "travail-emploi",
