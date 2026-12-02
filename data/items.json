@@ -1,5 +1,37 @@
 [
  {
+  "id": "79c103f7009184eb",
+  "url": "https://www.editions-tissot.fr/actualite/sante-securite/depister-precocement-un-burn-out-sans-etiquette-hative",
+  "source": "tissot-sante-securite",
+  "date": "2026-12-02",
+  "collecte": "2026-12-02T09:07:43+00:00",
+  "titre_officiel": "Dépister précocement un burn-out sans étiquette hâtive",
+  "extrait": "Dans les entreprises, l’expression « burn-out » a tendance à surgir à la moindre fatigue, créant une véritable psychose collective : tout le monde en parle, mais plus personne ne sait vraiment le repérer. Pour prévenir efficacement, il faut dépister et observer sans étiqueter.",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "burn-out"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Prévention et repérage précoce du burn-out en entreprise",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "3a0538d20b804eda",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175734",
   "source": "jo",
