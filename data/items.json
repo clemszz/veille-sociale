@@ -1,5 +1,254 @@
 [
  {
+  "id": "3a0538d20b804eda",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175734",
+  "source": "jo",
+  "date": "2026-12-02",
+  "collecte": "2026-12-02T00:14:12+00:00",
+  "titre_officiel": "Décision n° 2026-VP-53 du 23 novembre 2026 portant approbation du transfert, par voie de fusion-absorption, du portefeuille d'opérations d'une mutuelle",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "mutuelle"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Fusion-absorption et transfert de portefeuille de la Mutuelle des Assurés Sociaux vers Emoa Mutuelle du Var",
+   "resume": "Ce texte approuve le transfert du portefeuille d'opérations de la Mutuelle des Assurés Sociaux à Emoa Mutuelle du Var au 31 décembre 2026, entraînant la caducité de l'agrément de la première.",
+   "a_retenir": "",
+   "date_effet": "2026-12-31"
+  }
+ },
+ {
+  "id": "cf09b8746429ac76",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175744",
+  "source": "jo",
+  "date": "2026-12-02",
+  "collecte": "2026-12-02T00:14:12+00:00",
+  "titre_officiel": "Décision n° 2026-VP-54 du 23 novembre 2026 portant approbation du transfert partiel du portefeuille d'opérations d'une mutuelle",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "mutuelle"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Transfert partiel de portefeuille d'opérations d'Harmonie Mutuelle vers Elips Life AG",
+   "resume": "Ce texte approuve le transfert d'une partie du portefeuille d'opérations d'Harmonie Mutuelle au profit de la société Elips Life AG à compter du 31 décembre 2026.",
+   "a_retenir": "",
+   "date_effet": "2026-12-31"
+  }
+ },
+ {
+  "id": "35bf0eecba8b7a5d",
+  "url": "https://www.lassuranceretraite.fr/portail-info/sites/pub/hors-menu/actualites-nationales/actif/2026/webinaire-emploi-retraite.html",
+  "source": "assurance-retraite",
+  "date": "2026-12-01",
+  "collecte": "2026-12-02T00:14:12+00:00",
+  "titre_officiel": "Webinaire Emploi-Retraite",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Webinaire d'information de l'Assurance retraite et France Travail sur le dispositif Emploi-Retraite",
+   "resume": "L'Assurance retraite et France Travail organisent un webinaire le 8 décembre à destination des demandeurs d'emploi de plus de 60 ans pour faire le point sur leurs droits à la retraite, le chômage et les dispositifs de fin de carrière.",
+   "a_retenir": "",
+   "date_effet": "2026-12-08"
+  }
+ },
+ {
+  "id": "39057730f9f9b707",
+  "url": "https://www.cnsa.fr/actualites/avec-noee-la-readaptation-professionnelle-partage-ses-bonnes-pratiques",
+  "source": "cnsa",
+  "date": "2026-12-01",
+  "collecte": "2026-12-02T00:14:12+00:00",
+  "titre_officiel": "Avec Noée, la réadaptation professionnelle partage ses bonnes pratiques",
+  "extrait": "Soutenue par la CNSA, la Fédération nationale de la réadaptation professionnelle (Fagerh) lance Noée, un centre de ressources destiné à faire connaître les pratiques qui ont fait leurs preuves et à favoriser leur diffusion. Développé dans le cadre du projet Fagerh Boost Transfo, cet outil accompagne la transformation de la réadaptation professionnelle au bénéfice des parcours des personnes en situation de handicap.",
+  "themes": [
+   "handicap",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "CNSA",
+   "handicap"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Lancement de Noée, un centre de ressources pour la réadaptation professionnelle",
+   "resume": "La Fagerh lance Noée, un centre de ressources soutenu par la CNSA destiné à diffuser les bonnes pratiques en matière de réadaptation professionnelle pour améliorer les parcours des personnes en situation de handicap.",
+   "a_retenir": "Utiliser les ressources de la plateforme Noée pour orienter et informer sur les pratiques de réadaptation professionnelle.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "8ad9cfb054852ef8",
+  "url": "https://www.cnsa.fr/actualites/jean-michel-mota-rejoint-la-cnsa-en-tant-que-directeur-du-numerique-et-des-systemes",
+  "source": "cnsa",
+  "date": "2026-12-01",
+  "collecte": "2026-12-02T00:14:12+00:00",
+  "titre_officiel": "Jean-Michel Mota rejoint la CNSA en tant que directeur du numérique et des systèmes d’information",
+  "extrait": "Jean-Michel Mota a pris ses fonctions de directeur du numérique et des systèmes d’information de la Caisse nationale de solidarité pour l’autonomie (CNSA).",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "CNSA"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Actualité",
+   "titre": "Nomination d'un nouveau directeur du numérique à la CNSA",
+   "resume": "Nomination de Jean-Michel Mota au poste de directeur du numérique et des systèmes d'information de la Caisse nationale de solidarité pour l'autonomie.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "ffcc5a4319f3e214",
+  "url": "https://www.ash.tm.fr/management-reseaux/salaires-les-etablissements-prives-sociaux-et-medico-sociaux-non-lucratifs-entament-leurs-negociations-975943.php",
+  "source": "ash",
+  "date": "2026-12-01",
+  "collecte": "2026-12-02T00:14:12+00:00",
+  "titre_officiel": "Salaires : les établissements privés sociaux et médico-sociaux non lucratifs entament leurs négociations",
+  "extrait": "Alors qu'une trentaine de métiers du secteur sont désormais concernés par des entrées de grilles inférieures au Smic, les partenaires sociaux de la convention collective CCN 51 ont prévu de consacrer une commission paritaire permanente de négociation et d'interprétation exceptionnelle pour adapter les salaires de la branche.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "Smic"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Ouverture de négociations salariales dans la convention collective CCN 51",
+   "resume": "Les partenaires sociaux de la convention collective nationale 51 entament des négociations pour adapter les grilles de salaires, dont certaines entrées sont inférieures au Smic.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "746975bb23ca33c6",
+  "url": "https://www.editions-tissot.fr/actualite/sante-securite/accidents-du-travail-les-derniers-chiffres-de-la-dares-appellent-a-la-vigilance",
+  "source": "tissot-sante-securite",
+  "date": "2026-12-01",
+  "collecte": "2026-12-02T00:14:12+00:00",
+  "titre_officiel": "Accidents du travail : les derniers chiffres de la DARES appellent à la vigilance",
+  "extrait": "La DARES a publié de nouvelles statistiques sur les accidents du travail. Si elles font état d’une diminution du nombre de ces derniers, elles révèlent également une progression des accidents graves et mortels. Des constats qui invitent les employeurs à maintenir leurs efforts de prévention.",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "accident du travail"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Publication des chiffres de la DARES sur les accidents du travail",
+   "resume": "La DARES note une baisse globale du nombre d'accidents du travail mais relève une hausse des accidents graves et mortels, soulignant la nécessité de maintenir les efforts de prévention.",
+   "a_retenir": "Sensibiliser les employeurs suivis à la recrudescence des accidents graves et à la nécessité de renforcer la prévention des risques professionnels.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "96a218a105d10015",
+  "url": "https://www.editions-tissot.fr/actualite/sante-securite/fipu-des-evolutions-favorables-aux-employeurs-en-2027",
+  "source": "tissot-sante-securite",
+  "date": "2026-12-01",
+  "collecte": "2026-12-02T00:14:12+00:00",
+  "titre_officiel": "FIPU : des évolutions favorables aux employeurs en 2027 !",
+  "extrait": "La dotation du fonds d’investissement dans la prévention de l’usure professionnelle (FIPU) a récemment été fixée à 200 millions d’euros pour 2027. L’Assurance maladie a présenté les orientations de celui-ci pour l’année à venir. Bonne nouvelle pour les employeurs : plusieurs évolutions sont prévues pour renforcer les aides financières et faciliter leur accès.",
+  "themes": [
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "assurance maladie",
+   "usure professionnelle"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Évolutions du Fonds d'investissement dans la prévention de l'usure professionnelle pour 2027",
+   "resume": "Le FIPU est doté de 200 millions d'euros pour l'année 2027 avec des évolutions prévues pour renforcer et faciliter l'accès des employeurs aux aides financières.",
+   "a_retenir": "Informer les employeurs que les conditions d'accès aux aides financières du FIPU vont évoluer pour prévenir l'usure professionnelle.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "e850c04dd15f83e1",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168477",
   "source": "jo",
@@ -24,6 +273,36 @@
    ],
    "type": "Arrêté",
    "titre": "Modification de la nomenclature des actes de biologie médicale pour le dépistage de la tuberculose",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "2da80aaa949ac48c",
+  "url": "https://www.vie-publique.fr/loi/305569-pension-alimentaire-majoree-familles-monoparentales-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "source": "vie-publique-lois",
+  "date": "2026-11-30",
+  "collecte": "2026-12-02T00:14:12+00:00",
+  "titre_officiel": "Proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d'hébergement",
+  "extrait": "La proposition de loi prévoit de majorer la pension alimentaire due par un parent à celui qui assure la charge effective de l'enfant lorsque le premier n'exerce pas son droit de visite et d'hébergement. Il s'agit de compenser les charges induites par cette absence pour l'autre parent, non prises en compte dans la fixation initiale de la pension.",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "pension alimentaire"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Projet de loi / réforme",
+   "titre": "Majoration de la pension alimentaire en cas de non-exercice du droit de visite",
    "resume": "Extrait insuffisant : consulter la source.",
    "a_retenir": "",
    "date_effet": ""
