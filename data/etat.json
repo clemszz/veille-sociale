@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-02T09:07:43+00:00",
+ "derniere_execution": "2026-12-03T05:30:14+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -10,14 +10,14 @@
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 226,
+   "lus": 225,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 447,
-   "nouveaux": 0
+   "lus": 460,
+   "nouveaux": 1
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -29,13 +29,13 @@
    "nom": "Vie-publique.fr (actualités)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "travail-emploi": {
    "nom": "Ministère du Travail",
    "ok": true,
    "lus": 50,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "solidarites": {
    "nom": "Ministère des Solidarités",
@@ -56,24 +56,24 @@
   "ameli-assure": {
    "nom": "ameli.fr (assurés)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 8 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 9 jours (PC éteint ?)"
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 8 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 9 jours (PC éteint ?)"
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 197,
+   "lus": 198,
    "nouveaux": 0
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "c2s": {
    "nom": "Complémentaire santé solidaire",
@@ -102,7 +102,7 @@
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
-   "lus": 38,
+   "lus": 44,
    "nouveaux": 0
   },
   "conseil-etat": {
@@ -121,20 +121,20 @@
    "nom": "ASH (Actualités sociales hebdomadaires)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "tissot-sante-securite": {
    "nom": "Éditions Tissot (santé-sécurité au travail)",
    "ok": true,
    "lus": 11,
-   "nouveaux": 1
+   "nouveaux": 0
   }
  },
  "ia": {
   "active": true,
-  "traites": 1,
+  "traites": 5,
   "restants": 0,
   "modele": "gemini-3.5-flash-lite"
  },
- "nouveaux": 1
+ "nouveaux": 5
 }
