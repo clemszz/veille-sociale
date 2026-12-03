@@ -1,5 +1,42 @@
 [
  {
+  "id": "17f8a77e89185923",
+  "url": "http://www.complementaire-sante-solidaire.gouv.fr/actualites/beneficiaires/un-acces-facilite-la-complementaire-sante-solidaire-pour-les-allocataires",
+  "source": "c2s",
+  "date": "2026-12-03",
+  "collecte": "2026-12-03T13:34:47+00:00",
+  "titre_officiel": "Un accès facilité à la Complémentaire santé solidaire pour les allocataires de l’ASS et du CEJ",
+  "extrait": "Un accès facilité à la Complémentaire santé solidaire pour les allocataires de l’ASS et du CEJ Rabah SAHRAOUI Publié le 3 décembre, 2026 Un accès facilité à la Complémentaire santé solidaire pour les allocataires de l’ASS et du CEJ Publié le 3 décembre, 2026 Mise à jour le 3 décembre, 2026 Bénéficiaires Depuis le 1er juillet 2026, en application de la loi de financement de la sécurité sociale 2024, les bénéficiaires de l’allocation de solidarité spécifique et de l’allocation versée dans le cadre du contrat d’engagement jeune peuvent bénéficier, sous certaines conditions, d’une présomption de droit à la complémentaire santé solidaire avec participation financière. Cette mesure simplifie…",
+  "themes": [
+   "aides_sociales",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "allocation de solidarité spécifique",
+   "ASS",
+   "complémentaire santé",
+   "complémentaire santé solidaire",
+   "financement de la sécurité sociale"
+  ],
+  "score": 8,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "aides_sociales",
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Accès facilité à la Complémentaire santé solidaire pour les allocataires ASS et CEJ",
+   "resume": "Depuis le 1er juillet 2026, les bénéficiaires de l’allocation de solidarité spécifique et du contrat d’engagement jeune bénéficient d’une présomption de droit à la complémentaire santé solidaire avec participation financière, simplifiant ainsi leurs démarches.",
+   "a_retenir": "Vérifier si les salariés ou demandeurs d'emploi accompagnés perçoivent l'ASS ou le CEJ pour faciliter leur accès à la Complémentaire santé solidaire.",
+   "date_effet": "2026-07-01"
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "db7c06020d3cf771",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055178014",
   "source": "jo",
