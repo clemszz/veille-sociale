@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-04T06:16:01+00:00",
+ "derniere_execution": "2026-12-04T19:47:08+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -10,24 +10,26 @@
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 225,
+   "lus": 226,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
    "lus": 466,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
-   "ok": false,
-   "erreur": "503 Server Error: Service Unavailable for url: https://www.vie-publique.fr/lois-feeds.xml"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 0
   },
   "vie-publique-actu": {
    "nom": "Vie-publique.fr (actualités)",
-   "ok": false,
-   "erreur": "503 Server Error: Service Unavailable for url: https://www.vie-publique.fr/actualites-feeds.xml"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 0
   },
   "travail-emploi": {
    "nom": "Ministère du Travail",
@@ -83,7 +85,7 @@
    "nom": "Agefiph",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "cnsa": {
    "nom": "CNSA",
@@ -101,7 +103,7 @@
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
    "lus": 55,
-   "nouveaux": 3
+   "nouveaux": 0
   },
   "conseil-etat": {
    "nom": "Conseil d'État (analyses de jurisprudence)",
@@ -113,13 +115,13 @@
    "nom": "Défenseur des droits",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "ash": {
    "nom": "ASH (Actualités sociales hebdomadaires)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "tissot-sante-securite": {
    "nom": "Éditions Tissot (santé-sécurité au travail)",
@@ -130,10 +132,10 @@
  },
  "ia": {
   "active": true,
-  "traites": 6,
+  "traites": 3,
   "restants": 0,
   "modele": "gemini-3.5-flash-lite",
   "doublons_regroupes": 0
  },
- "nouveaux": 6
+ "nouveaux": 3
 }

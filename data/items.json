@@ -1,5 +1,35 @@
 [
  {
+  "id": "602495aa237efe83",
+  "url": "https://www.ash.tm.fr/management-reseaux/negociations-salariales-dans-la-ccn-51-la-fehap-se-contente-dune-proposition-a-minima-975999.php",
+  "source": "ash",
+  "date": "2026-12-04",
+  "collecte": "2026-12-04T19:47:08+00:00",
+  "titre_officiel": "Négociations salariales dans la CCN 51 : la Fehap se contente d’une proposition à minima",
+  "extrait": "L'avenant proposé par la fédération des établissements hospitaliers et d'aide à la personne privés non lucratifs ne constitue qu'un simple alignement du salaire minimum conventionnel de branche sur le niveau du Smic. Pour les syndicats, le compte n'y est pas.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "Smic"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Négociations salariales dans la CCN 51 : blocage sur les salaires",
+   "resume": "Les syndicats estiment insuffisant l'avenant proposé par la Fehap dans la CCN 51, qui se limite à aligner le salaire minimum sur le Smic.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "9c967da7e34a93ea",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181968",
   "source": "jo",
@@ -27,6 +57,68 @@
    "resume": "Ce décret fixe les modalités et délais de transmission dématérialisée entre la Cnam, l'Atih, l'Ansp, le CEPS et l'Urssaf des informations nécessaires au calcul des contributions et remboursés pharmaceutiques à compter du 1er janvier 2027.",
    "a_retenir": "",
    "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "269877e17db414e8",
+  "url": "https://entreprendre.service-public.gouv.fr/actualites/A19175?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-03",
+  "collecte": "2026-12-04T19:47:08+00:00",
+  "titre_officiel": "Augmentation du Smic : quel impact pour les entreprises ?",
+  "extrait": "Le 1 er décembre dernier, soit un mois avant sa revalorisation annuelle automatique, le Smic a augmenté de 1,6 € . Quels sont les impacts de cette augmentation pour les entreprises ? Service Public fait le point.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "revalorisation",
+   "Smic"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Revalorisation / barème",
+   "titre": "Revalorisation anticipée du Smic au 1er décembre 2026",
+   "resume": "Le Smic a augmenté de 1,6 % le 1er décembre 2026, portant le montant brut mensuel à 1 897,35 euros sur une base de 35 heures. Cette revalorisation entraîne l'augmentation des salaires indexés sur le Smic, des alternants et de certaines indemnités.",
+   "a_retenir": "Vérifier que les salariés rémunérés au niveau minimum conventionnel ou au Smic ont bien bénéficié de cette revalorisation.",
+   "date_effet": "2026-12-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "2270f0bae02338bc",
+  "url": "https://www.defenseurdesdroits.fr/le-defenseur-des-droits-la-rencontre-des-maires-de-france-retour-sur-le-salon-des-maires-2026-1264",
+  "source": "defenseur-droits",
+  "date": "2026-12-03",
+  "collecte": "2026-12-04T19:47:08+00:00",
+  "titre_officiel": "Le Défenseur des droits à la rencontre des maires de France : retour sur le Salon des maires 2026",
+  "extrait": "Le Défenseur des droits à la rencontre des maires de France : retour sur le Salon des maires 2026 Accès aux droits Services publics JBRAMI jeu 03/12/2026 - 10:07 Pour la 12e année, le Défenseur des droits a participé au Salon des maires et des collectivités territoriales, organisé les 24, 25 et 26 novembre 2026 à la Porte de Versailles, à Paris. À cette occasion, François-Noël Buffet, Défenseur des droits, s’est rendu sur le stand de l'institution où nos agents, juristes et délégués se sont relayés pour rencontrer les élus, leur faire connaître ses missions et répondre à leurs interrogations.",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "accès aux droits"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Actualité",
+   "titre": "Participation du Défenseur des droits au Salon des maires 2026",
+   "resume": "Le Défenseur des droits a participé au Salon des maires et des collectivités territoriales pour présenter ses missions aux élus locaux.",
+   "a_retenir": "",
+   "date_effet": ""
   }
  },
  {
