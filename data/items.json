@@ -1,5 +1,194 @@
 [
  {
+  "id": "9c967da7e34a93ea",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181968",
+  "source": "jo",
+  "date": "2026-12-04",
+  "collecte": "2026-12-04T06:16:01+00:00",
+  "titre_officiel": "Décret n° 2026-1117 du 2 décembre 2026 relatif aux modalités de transmission des informations permettant le calcul de l'assiette et du montant remboursé par l'assurance maladie en application de l'article L. 138-11 du code de la sécurité sociale",
+  "extrait": "Publics concernés : Caisse nationale de l'assurance maladie, Agence technique de l'information sur l'hospitalisation, Agence nationale de santé publique, Agence centrale des organismes de sécurité sociale et comité économique des produits de santé. Objet : modalités de transmission des informations permettant le calcul de l'assiette et du montant remboursé par l'assurance maladie en application de l'article L. 138-11 du code de la sécurité sociale. Le décret précise les informations transmises par la Caisse nationale de l'assurance maladie, l'Agence technique de l'information sur l'hospitalisation, l'Agence nationale de santé publique et le comité économique des produits de santé à l'Agence…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Modalités de transmission des informations relatives au remboursement par l'assurance maladie",
+   "resume": "Ce décret fixe les modalités et délais de transmission dématérialisée entre la Cnam, l'Atih, l'Ansp, le CEPS et l'Urssaf des informations nécessaires au calcul des contributions et remboursés pharmaceutiques à compter du 1er janvier 2027.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "3f27756590d85ffb",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19162?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-03",
+  "collecte": "2026-12-04T06:16:01+00:00",
+  "titre_officiel": "Autisme : un livret pour accompagner les professionnels et les proches-aidants",
+  "extrait": "Vous vivez auprès d’une personne autiste, ou bien vous êtes un professionnel de santé travaillant dans une structure accueillant des personnes autistes ? Un livret de préconisations face aux situations complexes vient de paraître. Il vise à améliorer la qualité des accompagnements, prévenir les comportements complexes, et favoriser l'autonomie, le bien-être et la qualité de vie des personnes concernées.",
+  "themes": [
+   "handicap",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "aidant"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "maintien_emploi"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Publication d'un livret de préconisations pour l'accompagnement des personnes autistes en situation complexe",
+   "resume": "Un nouveau livret de préconisations est disponible pour aider les professionnels et les proches aidants à accompagner les personnes autistes en situation complexe, dans le cadre de la Stratégie nationale pour les troubles du neurodéveloppement.",
+   "a_retenir": "Consulter ce livret pour affiner l'accompagnement des salariés ou proches aidants confrontés à l'autisme en situation complexe.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "c34190fd2d91c74c",
+  "url": "https://www.agefiph.fr/espace-presse/tous-les-documents-presse/huit-projets-pour-faciliter-lacces-lemploi-des-etudiants-en",
+  "source": "agefiph",
+  "date": "2026-12-03",
+  "collecte": "2026-12-04T06:16:01+00:00",
+  "titre_officiel": "Huit projets pour faciliter l'accès à l'emploi des étudiants en situation de handicap",
+  "extrait": "Huit projets pour faciliter l'accès à l'emploi des étudiants en situation de handicap b-rouhier@agef…",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "handicap"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Actualité",
+   "titre": "Huit projets soutenus par l'Agefiph pour l'accès à l'emploi des étudiants handicapés",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "7b6fab50e76b05bd",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055181522",
+  "source": "cassation",
+  "date": "2026-12-03",
+  "collecte": "2026-12-04T06:16:01+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 3 décembre 2026, 24-13.687, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ASSURANCES SOCIALES L'équivalence instituée par l'article R. 313-8 du code de la sécurité sociale, pour chaque journée indemnisée au titre de l'invalidité, n'a pour but que de permettre à l'assuré qui, malgré son incapacité, a poursuivi une activité salariée, de compléter des heures travaillées pour atteindre le minimum d'heures travaillées ou assimilées pendant la période de référence",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "invalidité"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Conditions d'ouverture des indemnités journalières maternité en cas de perception d'une pension d'invalidité",
+   "resume": "La Cour de cassation rappelle que l'équivalence d'heures liée aux journées d'invalidité ne sert qu'à compléter les heures d'une activité salariée poursuivie malgré l'incapacité, et ne peut s'y substituer totalement pour ouvrir droit aux indemnités journalières de maternité sans activité concurrente.",
+   "a_retenir": "Vérifier que les assurées en invalidité ont bien poursuivi une activité salariée pour cumuler l'équivalence d'heures ouvrant droit aux prestations maternité.",
+   "date_effet": "2026-12-03"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "8bf8fa9a309985c2",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055181533",
+  "source": "cassation",
+  "date": "2026-12-03",
+  "collecte": "2026-12-04T06:16:01+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 3 décembre 2026, 24-17.401, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL Fait une exacte application des articles L. 1242-12 et L. 4154-3 du code du travail, la cour d'appel qui retient qu'un employeur n'est pas fondé à se prévaloir de l'absence de signature par son salarié d'un contrat à durée déterminée et décide, après avoir constaté que ce dernier, bien qu'exposé à un risque particulier pour sa santé et sa sécurité, n'avait pas bénéficié d'une formation renforcée à la sécurité, que la présomption de faute inexcusable prévue par le second de ces textes devait s'appliquer",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Faute inexcusable et CDD non signé par le salarié exposé à un risque particulier",
+   "resume": "La Cour de cassation rappelle qu'un CDD non signé par le salarié est dépourvu de valeur contractuelle et ne peut exonérer l'employeur. En cas d'accident du travail sur un poste à risque, l'absence de signature combinée au défaut de formation renforcée à la sécurité caractérise la présomption de faute inexcusable de l'employeur.",
+   "a_retenir": "Vérifier en cas d'accident du travail d'un salarié en CDD sur un poste à risque si le contrat a bien été signé et si la formation renforcée à la sécurité a été dispensée.",
+   "date_effet": "2026-12-03"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "ae4f5e5fcd5424f8",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055181538",
+  "source": "cassation",
+  "date": "2026-12-03",
+  "collecte": "2026-12-04T06:16:01+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 3 décembre 2026, 24-13.848, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, PRESTATIONS FAMILIALES",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "prestations familiales"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Cumul entre indemnités de membre du CESER et prestations familiales",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "17f8a77e89185923",
   "url": "http://www.complementaire-sante-solidaire.gouv.fr/actualites/beneficiaires/un-acces-facilite-la-complementaire-sante-solidaire-pour-les-allocataires",
   "source": "c2s",
