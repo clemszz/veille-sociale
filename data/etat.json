@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-05T14:39:33+00:00",
+ "derniere_execution": "2026-12-05T19:22:56+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -17,7 +17,7 @@
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
    "lus": 515,
-   "nouveaux": 7
+   "nouveaux": 0
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -66,7 +66,7 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 197,
+   "lus": 198,
    "nouveaux": 0
   },
   "agirc-arrco": {
@@ -103,7 +103,7 @@
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
    "lus": 183,
-   "nouveaux": 28
+   "nouveaux": 0
   },
   "conseil-etat": {
    "nom": "Conseil d'État (analyses de jurisprudence)",
@@ -132,10 +132,8 @@
  },
  "ia": {
   "active": true,
-  "traites": 35,
-  "restants": 0,
-  "modele": "gemini-3.5-flash-lite",
-  "doublons_regroupes": 0
+  "traites": 0,
+  "restants": 0
  },
- "nouveaux": 35
+ "nouveaux": 0
 }
