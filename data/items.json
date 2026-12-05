@@ -1,5 +1,1160 @@
 [
  {
+  "id": "055213225a82b6c1",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194463",
+  "source": "jo",
+  "date": "2026-12-05",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Décret n° 2026-1120 du 4 décembre 2026 relatif à l'inscription des demandeurs d'emploi auprès de l'opérateur France Travail",
+  "extrait": "Publics concernés : personnes étrangères primo-arrivantes, bénéficiaires du contrat d'intégration républicaine, souhaitant être inscrites auprès de l'opérateur France Travail. Objet : le décret procède à l'adaptation des modalités d'inscription des demandeurs d'emploi auprès de l'opérateur France Travail en prévoyant la possibilité pour ces derniers de recourir à l'intermédiation de certains organismes pour les suppléer dans la réalisation des démarches nécessaires à l'inscription. Entrée en vigueur : le texte entre en vigueur le lendemain de sa publication. Application : le présent décret est pris en application de l'article L. 5411-10 du code du travail.",
+  "themes": [
+   "maintien_emploi",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "France Travail"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi",
+    "aides_sociales"
+   ],
+   "type": "Décret",
+   "titre": "Modalités d'inscription des demandeurs d'emploi primo-arrivants auprès de France Travail",
+   "resume": "Ce décret permet aux personnes étrangères primo-arrivantes et bénéficiaires du contrat d'intégration républicaine de recourir à des organismes intermédiaires pour réaliser leurs démarches d'inscription auprès de France Travail. Il s'applique aux demandes d'inscription transmises par ces organismes agréés.",
+   "a_retenir": "Verifier si les salaries ou personnes accompagnees dans le cadre d'un parcours d'integration peuvent deleguer leur inscription France Travail a un organisme agree.",
+   "date_effet": "2026-12-06"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "8a3db1486d8daf51",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194647",
+  "source": "jo",
+  "date": "2026-12-05",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Décret n° 2026-1125 du 3 décembre 2026 relatif aux locaux accueillant des enfants de moins de trois ans confiés au titre de la protection de l'enfance en pouponnière à caractère social autonome ou au sein d'un autre établissement social et médico-social",
+  "extrait": "Publics concernés : mineurs âgés de moins de trois ans relevant de l'aide sociale à l'enfance, pouponnières à caractère social, gestionnaires d'établissements sociaux et médico-sociaux, conseils départementaux. Objet : le décret fixe les règles applicables aux locaux des pouponnières à caractère social accueillant des enfants de moins de trois ans confiés à l'aide sociale à l'enfance, en actualisant les dispositions issues du décret n° 74-58 du 15 janvier 1974 modifié par le décret n° 2025-900 du 5 septembre 2025 relatif à la réglementation des locaux des pouponnières à caractère social codifiées au chapitre Ier du titre IV du livre III de la partie réglementaire du code de l'action sociale…",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "action sociale",
+   "aide sociale"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Décret",
+   "titre": "Reglementation des locaux des pouponnieres a caractere social et de l'aide sociale a l'enfance",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "a4d6215b8d76f8bd",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194694",
+  "source": "jo",
+  "date": "2026-12-05",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Décret n° 2026-1127 du 4 décembre 2026 relatif à la composition de diverses instances du système de santé",
+  "extrait": "Publics concernés : personnels et administrations du ministère chargé de la santé, de l'action sociale et de la sécurité sociale. Objet : le décret prend notamment en compte les attributions de la nouvelle direction générale de la recherche, de l'innovation et du numérique en santé dans la représentation du ministère chargé de la santé à diverses instances consultatives. Entrée en vigueur : le texte entre en vigueur le lendemain de sa publication. Application : le présent décret est un texte autonome.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "action sociale"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Modification de la composition de diverses instances du systeme de sante",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "ac41c65db1173397",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194799",
+  "source": "jo",
+  "date": "2026-12-05",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Décret n° 2026-1129 du 2 décembre 2026 incluant la contribution de l'employeur aux garanties complémentaires des salariés dans les revenus professionnels pris en compte pour déterminer le montant du revenu de solidarité active et de la prime d'activité",
+  "extrait": "Publics concernés : allocataires du revenu de solidarité active et de la prime d'activité, caisses d'allocations familiales et de Mutualité sociale agricole, employeurs. Objet : le décret précise les modalités de prise en compte de la part patronale finançant les garanties complémentaires de prévoyance en tant que revenus professionnels pour l'instruction des droits au revenu de solidarité active (RSA) et à la prime d'activité. Entrée en vigueur : le texte entre en vigueur le lendemain de sa publication. Ses dispositions s'appliquent aux ressources perçues à compter du mois de janvier 2027. Application : il s'agit d'un décret autonome.",
+  "themes": [
+   "aides_sociales",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "allocations familiales",
+   "caisse d'allocations familiales",
+   "prime d'activité",
+   "prévoyance",
+   "revenu de solidarité active",
+   "RSA"
+  ],
+  "score": 9,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "aides_sociales",
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Prise en compte de la contribution patronale de prevoyance pour le RSA et la prime d'activite",
+   "resume": "Ce decret modifie les regles de calcul du RSA et de la prime d'activite en integrant la participation de l'employeur au financement des garanties de prevoyance complementaire dans les revenus professionnels pris en compte. Ces dispositions s'appliquent aux ressources perceus a compter du mois de janvier 2027.",
+   "a_retenir": "Informer les salaries beneficiaires du RSA ou de la prime d'activite que la part patronale de leur complementaire sante ou prevoyance est desormais inclue dans le calcul de leurs ressources.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "d2b2e8dcac1eb858",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055195252",
+  "source": "jo",
+  "date": "2026-12-05",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Avis relatif au recrutement de travailleurs handicapés et de travailleuses handicapées par la voie contractuelle pouvant déboucher sur une titularisation en catégorie C",
+  "extrait": "",
+  "themes": [
+   "handicap",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "handicap",
+   "travailleur handicapé"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Recrutement contractuel de travailleurs handicapés en catégorie C au ministère des Affaires étrangères",
+   "resume": "Le ministère de l'Europe et des affaires étrangères recrute 10 agents contractuels en situation de handicap pour l'année 2027 dans le corps des adjoints administratifs de chancellerie, avec une titularisation possible. Les dossiers de candidature doivent être envoyés au plus tard le 15 janvier 2027. Ce dispositif s'adresse aux personnes justifiant d'un justificatif de handicap en cours de validité.",
+   "a_retenir": "Informer les salariés en situation de handicap intéressés par la fonction publique que la date limite de dépôt des candidatures est fixée au 15 janvier 2027.",
+   "date_effet": "2027-09-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "2a1e8a276690b978",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055195259",
+  "source": "jo",
+  "date": "2026-12-05",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Avis relatif au recrutement de travailleurs handicapés et de travailleuses handicapées par la voie contractuelle pouvant déboucher sur une titularisation en catégorie B",
+  "extrait": "",
+  "themes": [
+   "handicap",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "handicap",
+   "travailleur handicapé"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Recrutement contractuel de travailleurs handicapés en catégorie B au ministère des Affaires étrangères",
+   "resume": "Le ministère de l'Europe et des affaires étrangères propose 3 postes ouverts aux travailleurs handicapés pour l'année 2027 dans le corps des secrétaires de chancellerie (niveau Bac avec maîtrise de l'anglais), menant à une titularisation. Les candidats doivent envoyer leur dossier complet par mail avant le 15 janvier 2027. Un justificatif de handicap valide est requis.",
+   "a_retenir": "Orienter les salariés titulaires d'une RQTH ou d'un autre justificatif équivalent possédant un niveau Bac vers cette campagne de recrutement spécifique avant le 15 janvier 2027.",
+   "date_effet": "2027-09-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "5c2ce7b7e8931c27",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055195267",
+  "source": "jo",
+  "date": "2026-12-05",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Avis relatif à l'extension de l'avenant n° 5 du 25 septembre 2026 à l'accord du 16 novembre 2018 relatif aux garanties prévoyance des salariés intérimaires non-cadres et cadres",
+  "extrait": "",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "prévoyance"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Arrêté",
+   "titre": "Projet d'extension de l'avenant sur les garanties prévoyance des salariés intérimaires",
+   "resume": "Un projet d'arrêté vise à rendre obligatoires les modifications apportées par l'avenant du 25 septembre 2026 concernant la prévoyance des intérimaires cadres et non-cadres. Le texte prévoit notamment une revalorisation des prestations d'incapacité et d'invalidité, ainsi qu'une modification des règles d'indemnisation après la rupture du contrat. Les tiers disposent d'un délai d'un mois pour faire valoir leurs observations.",
+   "a_retenir": "Vérifier l'évolution des garanties de prévoyance et des indemnités pour arrêt de travail des salariés intérimaires suite à cet avenant.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "5e934f735cabd114",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000053859122",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 19 mars 2026, 24-13.236, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL - Procédure - Procédure préliminaire - Appréciation du caractère professionnel de l'accident ou de la maladie - Caisse primaire d'assurance maladie - Obligation d'information - Etendue - Détermination - Portée Satisfait aux obligations d'information, mises à sa charge par les dispositions de l'article R. 441-8 du code de la sécurité sociale, la Caisse primaire d'assurance maladie qui, d'une part, informe l'employeur des dates d'ouverture et de clôture de la période au cours de laquelle il peut consulter le dossier ainsi que de celle au cours de laquelle il peut formuler des observations, au plus tard dix jours francs avant le début de la période de…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "assurance maladie"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Précisions sur le respect des délais d'information de l'employeur par la CPAM en matière d'AT/MP",
+   "resume": "La Cour de cassation valide la régularité de la procédure d'instruction d'un accident du travail par la CPAM dès lors que celle-ci respecte le délai de dix jours francs laissé à l'employeur pour consulter le dossier et formuler ses observations. La caisse peut valablement rendre sa décision dès l'expiration de ce délai. Cette décision concerne le contentieux entre caisses et employeurs sur la reconnaissance du caractère professionnel.",
+   "a_retenir": "",
+   "date_effet": "2026-03-19"
+  }
+ },
+ {
+  "id": "c1e57c244f7e0cfc",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000053859124",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 19 mars 2026, 23-23.986, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE - Prestations - Infraction - Pénalité - Fraude - Définition - Cas Il résulte de la combinaison des articles L. 114-17-1 et R. 147-11, 5°, du code de la sécurité sociale que pour le prononcé d'une pénalité financière, commet une fraude, exclusive de la bonne foi, l'assuré qui a exercé, sans autorisation médicale, une activité ayant donné lieu à rémunération, revenus professionnels ou gains, pendant une période d'arrêt de travail indemnisée au titre des assurances maladie, maternité ou accidents du travail et maladies professionnelles. Dès lors, encourt la cassation l'arrêt qui, pour annuler la pénalité financière prononcée à l'encontre d'un assuré, retient que le seul fait,…",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "arrêt de travail",
+   "assurance maladie",
+   "maladie professionnelle"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Fraude aux indemnités journalières : exercice d'une activité rémunérée non autorisée pendant un arrêt",
+   "resume": "La Cour de cassation rappelle que le fait d'exercer une activité rémunérée non autorisée pendant un arrêt de travail indemnisé caractérise une fraude financière de la part de l'assuré, sans que la caisse ait à prouver une intention frauduleuse spécifique. Cette décision renforce le contrôle des arrêts de travail par les organismes sociaux.",
+   "a_retenir": "Informer les salariés qu'exercer une activité rémunérée pendant un arrêt de travail sans autorisation médicale constitue une fraude passible de pénalités financières.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "115649199689fae6",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000053607445",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 19 février 2026, 23-16.705, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL - Rente - Rente prévue à l'article L. 434-2 du code de la sécurité sociale - Taux d'incapacité permanente de la victime - Fixation - Eléments à considérer - Détermination SECURITE SOCIALE, ACCIDENT DU TRAVAIL - Rente - Préjudice indemnisé - Etendue - Détermination La rente versée à la victime d'un accident du travail ou d'une maladie professionnelle qui répare, sur une base forfaitaire, les pertes de gains professionnels et l'incidence professionnelle de l'incapacité permanente qui subsiste le jour de la consolidation, doit être calculée en tenant compte du taux d'incapacité permanente fixé en considération de l'ensemble des éléments y concourant…",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "incapacité permanente",
+   "maladie professionnelle",
+   "rente"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Calcul de la rente AT/MP : prise en compte globale du taux d'incapacité permanente",
+   "resume": "La Cour de cassation précise que la rente pour accident du travail ou maladie professionnelle doit être calculée en tenant compte du taux d'incapacité permanente global fixé en considération de l'ensemble des éléments médicaux et professionnels. Le juge peut ainsi évaluer ce taux sans se limiter au seul coefficient professionnel.",
+   "a_retenir": "Vérifier les modalités de calcul et les éléments constitutifs du taux d'incapacité permanente lors de l'accompagnement de salariés reconnus en AT/MP.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "8d369cda8b52edfa",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000053915487",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 9 avril 2026, 24-12.173, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL - Imputabilité - Preuve - Présomption d'imputation - Période couverte par la présomption - Détermination - Portée SECURITE SOCIALE, ACCIDENT DU TRAVAIL - Imputabilité - Preuve - Présomption d'imputation - Contestation - Preuve contraire - Charge - Portée Il résulte des articles 1353 du code civil et L. 461-1 du code de la sécurité sociale que la présomption d'imputabilité au travail des lésions apparues à la suite d'un accident du travail ou d'une maladie professionnelle, dès lors qu'un arrêt de travail a été initialement prescrit ou que le certificat médical initial d'accident du travail est assorti d'un arrêt de travail, s'étend à toute la durée…",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "arrêt de travail",
+   "maladie professionnelle"
+  ],
+  "score": 3,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Présomption d'imputabilité des accidents du travail et des maladies professionnelles",
+   "resume": "La Cour de cassation rappelle que lorsqu'un certificat médical initial est assorti d'une prescription de soins, la présomption d'imputabilité s'étend à toute la durée d'incapacité de travail ultérieure précédant la guérison ou la consolidation. Il appartient à l'employeur contestant cette présomption d'apporter la preuve contraire.",
+   "a_retenir": "Rappeler aux employeurs qu'en présence de soins prescrits initialement, la charge de la preuve pour contester l'imputabilité des arrêts successifs leur incombe.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "4f18f01574859236",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000054339873",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 25 juin 2026, 23-22.411, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, REGIMES SPECIAUX - Régie autonome des transports parisiens - Accident du travail - Indemnités journalières - Bénéficiaires - Conditions Viole les articles 50 et 52 du règlement intérieur de la Caisse de coordination aux assurances sociales, et l'article 88 du statut du personnel de la Régie autonome des transports parisiens (la RATP), la cour d'appel qui réduit la durée de suppression des indemnités journalières décidée par cette caisse à l'encontre du salarié de la RATP, en congé pour accident du travail, qui ne s'est pas soumis à un contrôle médical, alors que les conditions posées par l'article 88 précité pour l'attribution des indemnités journalières n'étaient pas…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "contrôle médical",
+   "indemnités journalières"
+  ],
+  "score": 3,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Règlementation des indemnités journalières pour accident du travail à la RATP",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "bdba8fe9d6ad39cd",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000054392284",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 25 juin 2026, 24-11.276, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL - Faute inexcusable de l'employeur - Procédure - Action de la victime - Action récursoire de la caisse - Conditions - Versement préalable à la victime - Nécessité (non) Il résulte des articles L. 452-2, alinéa 6, L. 452-3, et D. 452-1 du code de la sécurité sociale que la caisse est fondée, en cas de reconnaissance de la faute inexcusable de l'employeur, à exercer son action récursoire à l'encontre de ce dernier pour récupérer les sommes allouées à la victime ou à ses ayants droit en réparation de leurs préjudices complémentaires, sans attendre le versement à la victime ou à ses ayants droit des sommes dont elle doit faire l'avance",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Faute inexcusable : la caisse peut exercer son action récursoire sans attendre les versements",
+   "resume": "En cas de reconnaissance de la faute inexcusable de l'employeur, la caisse primaire d'assurance maladie peut engager son action récursoire pour récupérer les sommes dues par l'employeur sans devoir attendre d'avoir préalablement versé les prestations à la victime ou à ses ayants droit. Cette règle sécurise le recouvrement des préjudices complémentaires et de la majoration de rente par la sécurité sociale.",
+   "a_retenir": "Noter que la CPAM n'a pas à attendre d'avoir payé la victime pour réclamer le remboursement des sommes à l'employeur en cas de faute inexcusable.",
+   "date_effet": "2026-06-25"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "f7950dd02b9113d9",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000054167036",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 13 mai 2026, 23-23.881, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ASSURANCES SOCIALES - Décès - Capital décès - Bénéficiaires - Personne ayant la charge effective, totale et permanente de l'assuré - Priorité - Délai d'un mois - Portée Le délai d'un mois, fixé par l'article 39 du règlement du régime d'assurance invalidité-décès des travailleurs indépendants approuvé par l'arrêté du 21 décembre 2018, alors en vigueur, ouvert à la personne ayant été à la charge effective, totale et permanente de l'assuré décédé pour réclamer le capital-décès garanti par l'article 33 de ce règlement, n'est imposé que pour invoquer la priorité sur les autres personnes énumérées par ce texte. Dès lors, en l'absence de manifestation de toute autre personne…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "capital décès",
+   "invalidité"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Capital décès des travailleurs indépendants : portée du délai d'un mois pour la charge effective",
+   "resume": "Le délai d'un mois fixé pour demander le capital décès en tant que personne à la charge effective, totale et permanente de l'assuré indépendant sert uniquement à invoquer la priorité face aux autres bénéficiaires potentiels. En l'absence d'autres réclamations, la demande reste recevable dans le délai de prescription de deux ans suivant le décès.",
+   "a_retenir": "Vérifier que les proches à charge d'un travailleur indépendant décédé peuvent faire valoir leur droit au capital décès dans la limite de deux ans si aucun autre bénéficiaire prioritaire ne s'est manifesté.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "f9845e99ab2c21e8",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000054167041",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 13 mai 2026, 24-10.133, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ASSURANCES SOCIALES - Maladie - Prestations - Remboursement - Conditions - Identification sur les documents de facturation - Professionnel de santé - Actes accomplis personnellement Ne peuvent donner lieu à remboursement par l'assurance maladie les actes et prestations qui n'ont pas été personnellement accomplis par le professionnel de santé dont l'identifiant personnel est mentionné sur les documents de facturation",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Remboursement des soins infirmiers et condition d'exécution personnelle par le professionnel",
+   "resume": "L'assurance maladie ne peut rembourser que les actes et prestations accomplis personnellement par le professionnel de santé dont l'identifiant figure sur les documents de facturation, excluant l'utilisation de la carte de professionnel par des remplaçants non titulaires dans ces conditions.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "14f5e129136f03b6",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000054293647",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 18 juin 2026, 24-15.874, Publié au bulletin",
+  "extrait": "AVOCAT - Honoraires - Aide juridique - Aide juridictionnelle - Attribution - Effets - Exclusion de demande rémunération au client - Exceptions - Retrait de l'aide juridictionnelle - Renonciation expresse du client au bénéfice de l'aide juridictionnelle AIDE JURIDICTIONNELLE - Effets - Exclusion de demande rémunération au client - Exceptions - Retrait de l'aide juridictionnelle - Renonciation expresse du client au bénéfice de l'aide juridictionnelle En l'absence de décision de retrait de l'aide juridictionnelle et de renonciation expresse de son client au bénéfice de cette aide, l'avocat ne peut réclamer aucune rémunération à ce client",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "aide juridictionnelle"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Aide juridictionnelle : interdiction pour l'avocat de demander des honoraires sans renonciation expresse",
+   "resume": "En l'absence de décision de retrait de l'aide juridictionnelle ou de renonciation expresse et non équivoque du client, l'avocat ne peut exiger aucune rémunération complémentaire. Le simple paiement d'une facture par le client ne caractérise pas une renonciation valable au bénéfice de l'aide juridictionnelle.",
+   "a_retenir": "Rappeler aux salariés bénéficiant de l'aide juridictionnelle qu'aucun honoraire ne peut leur être réclamé par leur avocat sans décision officielle de retrait ou renonciation expresse.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "0c526a563af00bef",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055189357",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 24 septembre 2026, 24-14.061, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE - Caisse - Union de recouvrement des cotisations de sécurité sociale et d'allocations familiales (URSSAF) - Contrôle - Opérations de contrôle - Objet - Contrôle de l'application des dispositions du code de la sécurité sociale - Application de l'article R. 243-59 du code de la sécurité sociale - Pouvoirs d'investigation de l'agent chargé du contrôle - Etendue - Limite SECURITE SOCIALE - Caisse - Union de recouvrement des cotisations de sécurité sociale et d'allocations familiales (URSSAF) - Contrôle - Opérations de contrôle - Objet - Contrôle de l'application des dispositions du code de la sécurité sociale - Application de l'article R. 243-59 du code de la sécurité sociale -…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "allocations familiales"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Contrôle URSSAF : interdiction pour l'agent d'emporter des documents sans accord",
+   "resume": "La Cour de cassation rappelle que les inspecteurs de l'URSSAF ne peuvent pas emporter de documents ou de copies sans avoir préalablement informé l'employeur et obtenu son accord. Cette règle stricte protège les entreprises lors des opérations de contrôle des cotisations.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "7d96561ab9d7aad2",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055189412",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 24 septembre 2026, 24-12.226, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE - Caisse - Union de recouvrement des cotisations de sécurité sociale et d'allocations familiales (URSSAF) - Contrôle - Opérations de contrôle - Remise de la charte du cotisant telle que prévue dans l'avis préalable adressé à l'employeur - Obligation - Portée SECURITE SOCIALE - Caisse - Union de recouvrement des cotisations de sécurité sociale et d'allocations familiales (URSSAF) - Contrôle - Opérations de contrôle - Obligations pesant sur l'organisme de recouvrement - Accès à la charte du cotisant contrôlé Il résulte de l'article R. 243-59 du code de la sécurité sociale, dans sa rédaction issue du décret n° 2017-1409, applicable au litige, que l'avis de contrôle doit faire…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "allocations familiales"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Contrôle URSSAF : validité de l'avis mentionnant l'accès à la charte du cotisant",
+   "resume": "La Cour de cassation juge qu'il suffit que l'avis de contrôle de l'URSSAF mentionne l'existence de la charte du cotisant et indique l'adresse électronique pour y accéder, sans avoir à prouver que le site permettait le téléchargement immédiat au moment de l'envoi.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "b8c4a2a46e3c2050",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055193490",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 12 novembre 2026, 24-14.016 24-14.040, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Accident du travail : limites de l'indemnisation de la tierce personne après consolidation",
+   "resume": "La Cour de cassation rappelle que le besoin d'assistance par une tierce personne après la consolidation d'un accident du travail relève de la législation spécifique de la sécurité sociale et ne peut pas faire l'objet d'une double indemnisation au titre de la faute inexcusable en dehors des périodes prévues.",
+   "a_retenir": "Vérifier la distinction des périodes d'indemnisation (avant et après consolidation) pour les salariés victimes d'un accident du travail avec assistance d'une tierce personne.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "8b121a54cf4e1552",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055193488",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 12 novembre 2026, 24-13.929, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL La preuve par la caisse d'assurance retraite et de la santé au travail de l'exposition de la victime au risque de la maladie professionnelle au service de l'employeur au compte duquel les dépenses ont été inscrites, qui est libre et peut être rapportée par tout moyen, y compris par présomptions graves, précises et concordantes, est appréciée souverainement par le juge",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "maladie professionnelle",
+   "retraite",
+   "santé au travail"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Maladie professionnelle : preuve de l'exposition au risque par la CARSAT",
+   "resume": "La Cour de cassation précise que la CARSAT peut prouver l'exposition d'un salarié à un risque professionnel (comme l'amiante) auprès d'un employeur par tous moyens, y compris par des présomptions graves, précises et concordantes.",
+   "a_retenir": "Prendre en compte les modes de preuve de l'exposition professionnelle lors de l'accompagnement des salariés atteints de maladies professionnelles.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "bb83a419316e69ee",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055193494",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 12 novembre 2026, 24-10.634, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL Fait une exacte application de l'article D. 242-6-17 du code de la sécurité sociale, la cour d'appel qui, après avoir relevé qu'à la date du 1er janvier 2022, l'activité de l'établissement était pour l'essentiel identique à celle qui y était exercé depuis la fin de l'année 2011, et que les moyens de production de l'établissement étaient inchangés depuis plus de trois ans, retient que l'établissement ne pouvait être considéré comme un établissement nouvellement créé",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "accident du travail"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Tarification des cotisations AT/MP pour les établissements existants",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "195b2ce46c055bd6",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055191618",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 15 octobre 2026, 24-10.659, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL - Procédure - Procédure préliminaire - Appréciation du caractère professionnel de l'accident ou de la maladie - Maladie hors tableau - Conditions - Taux d'incapacité permanente minimal - Conventionnalité Les articles L. 461-1 et R. 461-8 du code de la sécurité sociale, prévoyant comme condition préalable à l'instruction des demandes de reconnaissance de maladies professionnelles hors tableaux l'existence d'un taux d'incapacité permanente affectant la victime d'au moins 25%, sont conformes aux articles 14 de la Convention européenne des droits de l'homme et des libertés fondamentales et 1er du Protocole additionnel n° 1 à ladite Convention",
+  "themes": [
+   "protection_sociale",
+   "handicap"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "incapacité permanente",
+   "maladie professionnelle"
+  ],
+  "score": 3,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "handicap"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Validation du seuil de 25% d'incapacité pour les maladies professionnelles hors tableau",
+   "resume": "La Cour de cassation confirme que la condition d'un taux d'incapacité permanente d'au moins 25% pour faire reconnaître une maladie professionnelle hors tableau est conforme aux conventions européennes. Cette règle vise à préserver l'équilibre financier du régime AT/MP sans constituer une discrimination.",
+   "a_retenir": "Informer les salariés atteints d'une pathologie professionnelle non répertoriée dans un tableau que l'accès à la reconnaissance en maladie professionnelle est soumis à un taux d'incapacité permanente minimal de 25 %.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "e562965caa5d1a85",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055191625",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 15 octobre 2026, 24-14.941, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE - Caisse - Union de recouvrement des cotisations de sécurité sociale et d'allocations familiales (URSSAF) - Contrôle - Procédure - Durée du contrôle - Limitation - Seuil d'effectif - Modalités d'appréciation Pour l'application de l'article L. 243-13 du code de la sécurité sociale, dans sa rédaction issue de la loi n° 2014-1554 du 22 décembre 2014, le seuil des dix salariés rémunérés par l'entreprise est apprécié, sur la moyenne des douze mois de l'exercice, au 31 décembre de l'année précédant celle de l'envoi de l'avis de contrôle prévu par l'article R. 243-59, I, du code de la sécurité sociale",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "allocations familiales"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Appréciation du seuil d'effectif pour la durée du contrôle URSSAF",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "b7ef3c913647d882",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055191633",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 15 octobre 2026, 24-15.050, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE - Caisse - Créances - Réduction - Exclusion - Manoeuvre frauduleuse - Définition - Volonté de dissimulation Selon l'article L. 256-4 du code de la sécurité sociale, à l'exception des cotisations et majorations de retard, les créances des caisses nées de l'application de la législation de sécurité sociale peuvent être réduites en cas de précarité de la situation du débiteur par décision motivée de la caisse, sauf en cas de manoeuvre frauduleuse ou de fausses déclarations. L'existence d'une manoeuvre frauduleuse doit s'entendre, au sens de ce texte, d'une volonté de dissimulation en vue d'obtenir les prestations indues. Il en résulte que ne caractérise pas une telle manoeuvre…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "précarité"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Définition de la manœuvre frauduleuse pour la réduction de créance de sécurité sociale",
+   "resume": "La Cour de cassation précise que le seul exercice d'une activité rémunérée non autorisée pendant un arrêt de travail ne caractérise pas à lui seul une manœuvre frauduleuse empêchant la remise gracieuse d'un indu. La notion de manœuvre frauduleuse implique une réelle volonté de dissimulation pour obtenir des prestations indues.",
+   "a_retenir": "Vérifier que l'existence d'une fraude ou d'une simple irrégularité est bien caractérisée par une volonté de dissimulation avant d'écarter toute possibilité de remise gracieuse d'indus de prestations.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "1871d5959b0b0c56",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055191651",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 15 octobre 2026, 24-10.070, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL - Maladies professionnelles - Origine professionnelle - Conditions - Maladie caractérisée non désignée dans un tableau de maladies professionnelles - Taux d'incapacité permanente - Détermination - Evaluation du taux prévisible - Portée Pour l'application des articles L. 461-1, R. 461-8 et D. 461-30 du code de la sécurité sociale, le taux d'incapacité permanente à retenir pour l'instruction d'une demande de prise en charge d'une maladie non désignée dans un tableau des maladies professionnelles est celui évalué par le service du contrôle médical dans le dossier constitué pour la saisine du comité régional de reconnaissance des maladies professionnelles,…",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "contrôle médical",
+   "incapacité permanente",
+   "maladie professionnelle"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Contestation par l'employeur du taux d'incapacité prévisible pour une maladie hors tableau",
+   "resume": "La Cour de cassation précise que l'employeur peut contester le taux d'incapacité permanente prévisible fixé par le contrôle médical lors de l'instruction d'une maladie hors tableau pour demander l'inopposabilité de la prise en charge. Le juge peut ordonner une mesure d'instruction pour évaluer ce taux à la date de la déclaration.",
+   "a_retenir": "Informer les employeurs et salariés que le taux prévisible, et non le taux après consolidation, sert de référence pour contester la reconnaissance d'une maladie professionnelle hors tableau.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "31f171258b01a5e1",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055191654",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 15 octobre 2026, 25-15.730, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Maladie hors tableau : distinction entre taux prévisible et taux consolidé pour l'employeur",
+   "resume": "La Cour rappelle que c'est le taux d'incapacité permanente prévisible évalué lors de l'instruction de la maladie hors tableau qui doit être pris en compte pour apprécier les conditions de reconnaissance, et non le taux fixé après consolidation.",
+   "a_retenir": "Vérifier quel taux d'incapacité a été retenu lors de l'instruction initiale en cas de contestation d'une maladie professionnelle hors tableau.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "7621649a953cf78b",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055191657",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre civile 2, 15 octobre 2026, 24-15.159, Publié au bulletin",
+  "extrait": "SECURITE SOCIALE, ACCIDENT DU TRAVAIL - Maladies professionnelles - Origine professionnelle - Conditions - Maladie caractérisée non désignée dans un tableau de maladies professionnelles - Taux d'incapacité permanente - Détermination - Evaluation du taux prévisible - Contestation par l'employeur - Possibilité Au soutien de son action aux fins d'inopposabilité de la décision de prise en charge, au titre de la législation professionnelle, d'une maladie non désignée dans l'un des tableaux de maladies professionnelles, l'employeur a la faculté de contester le taux d'incapacité permanente prévisible fixé, en application de l'article L. 461-1 du code de la sécurité sociale, par le service du…",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "incapacité permanente",
+   "maladie professionnelle"
+  ],
+  "score": 3,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Recours de l'employeur contre le taux d'incapacité prévisible en maladie professionnelle hors tableau",
+   "resume": "L'employeur qui conteste la décision de prise en charge d'une maladie hors tableau est bien fondé à contester le taux d'incapacité prévisible fixé par le service du contrôle médical pendant l'instruction.",
+   "a_retenir": "Gardez à l'esprit que l'employeur dispose de ce droit de contestation sur le taux prévisible pour remettre en cause l'opposabilité de la maladie professionnelle.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "46b4518fbc645320",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000054929204",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre sociale, 9 septembre 2026, 25-10.985, Publié au bulletin",
+  "extrait": "REPRESENTATION DES SALARIES - Délégué syndical - Cas - Consultation du CSE sur le reclassement d'un salarié inapte à son poste de travail - Délégué titulaire momentanément absent - Remplacement - Nécessité - Détermination - Portée REPRESENTATION DES SALARIES - Règles communes - Mandat - Exercice - Etendue - Détermination - Portée En application de l'article L. 2314-37 du code du travail, lorsqu'un délégué titulaire est momentanément absent, pour une cause quelconque, il est remplacé par un membre suppléant élu sur une liste présentée par la même organisation syndicale que celle de ce titulaire, la priorité étant donnée au suppléant élu de la même catégorie qui devient titulaire jusqu'au…",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "inapte",
+   "reclassement"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Remplacement du délégué syndical titulaire absent lors de la consultation du CSE sur l'inaptitude",
+   "resume": "La Cour de cassation confirme que lorsqu'un membre titulaire du CSE est momentanément absent, il doit être remplacé par un suppléant de la même organisation syndicale et de la même catégorie. À défaut, la consultation du CSE sur le reclassement d'un salarié inapte est irrégulière, entraînant un licenciement sans cause réelle et sérieuse.",
+   "a_retenir": "Vérifier la régularité de la composition du CSE lors de sa consultation sur un projet de licenciement pour inaptitude pour éviter un vice de procédure.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "a51fcdb244ea8a4a",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055190581",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre sociale, 7 octobre 2026, 25-22.243, Publié au bulletin",
+  "extrait": "CONTRAT DE TRAVAIL, EXECUTION - Harcèlement - Harcèlement moral - Dénonciation de faits de harcèlement moral - Sanction interdite - Réintégration du salarié - Possibilité (non) - Salarié ayant fait valoir ses droits à la retraite - Réparation du préjudice subi au cours de la période d'éviction - Détermination - Portée CONTRAT DE TRAVAIL, RUPTURE - Licenciement - Nullité - Effets - Réintégration - Réparation du préjudice subi au cours de la période d'éviction - Etendue - Départ à la retraite - Portée Lorsque le salarié dont le licenciement est nul en raison d'un harcèlement moral demande sa réintégration, il a droit, en application de l'article L.1152-3 du code du travail, au paiement d'une…",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "harcèlement moral",
+   "retraite"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Licenciement nul pour harcèlement et départ à la retraite du salarié",
+   "resume": "Lorsqu'un salarié dont le licenciement est nul suite à un harcèlement moral fait valoir ses droits à la retraite, sa réintégration devient impossible. Il a droit à une indemnité couvrant la période de son éviction jusqu'à son départ à la retraite, déduction faite des revenus de remplacement perçus.",
+   "a_retenir": "Vérifier que pour un salarié en litige pour harcèlement ayant liquidé sa retraite, la réintégration ne peut plus être ordonnée, seule une indemnisation jusqu'au départ à la retraite étant due.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "4005d3f7f18e65d1",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055190590",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre sociale, 7 octobre 2026, 25-11.362, Publié au bulletin",
+  "extrait": "CONTRAT DE TRAVAIL, EXECUTION - Employeur - Obligations - Sécurité des salariés - Obligation de sécurité - Domaine d'application - Prévention des agissements de harcèlement moral ou sexuel - Etendue - Détermination - Portée CONTRAT DE TRAVAIL, EXECUTION - Employeur - Obligations - Sécurité des salariés - Obligation de sécurité - Manquement - Préjudice - Non-respect de l'obligation de prévention des agissements de harcèlement moral - Action en réparation - Prescription - Délai - Nature - Portée Il résulte de l'article L. 1471-1 du code du travail que l'action fondée sur le non-respect par l'employeur de son obligation de prévention des agissements de harcèlement moral, qui porte sur…",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "harcèlement moral"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Prescription de l'action en réparation du manquement à l'obligation de prévention du harcèlement moral",
+   "resume": "L'action en justice d'un salarié visant à réparer le préjudice lié au manquement de l'employeur à son obligation de prévention du harcèlement moral relève de l'exécution du contrat de travail et se prescrit par deux ans.",
+   "a_retenir": "Informer les salariés que l'action en dommages et intérêts contre l'employeur pour défaut de prévention du harcèlement moral est soumise à un délai de prescription de deux ans.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "9853f47c9729476c",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055192122",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre sociale, 21 octobre 2026, 25-10.793, Publié au bulletin",
+  "extrait": "CONTRAT DE TRAVAIL, EXECUTION - Harcèlement - Harcèlement moral - Eléments constitutifs - Applications diverses - Agissements répétés de nature différente - Nécessité (non) - Détermination - Portée CONTRAT DE TRAVAIL, EXECUTION - Harcèlement - Harcèlement moral - Eléments constitutifs - Applications diverses - Qualification - Limites - Détermination - Portée Il résulte de l'article L.1152-1 du code du travail que l'existence d'un harcèlement moral n'implique pas que la répétition exigée par ce texte s'attache à des agissements de nature différente",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "harcèlement moral"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Caractérisation du harcèlement moral et répétition d'agissements similaires ou différents",
+   "resume": "La Cour de cassation rappelle que l'existence d'un harcèlement moral n'implique pas que la répétition exigée par la loi s'attache à des agissements de nature différente. Le juge doit examiner l'ensemble des faits matériellement établis et des documents médicaux pour présumer ou non le harcèlement.",
+   "a_retenir": "Noter que la répétition de nombreux faits de même nature (tels que des sollicitations excessives pendant les congés ou arrêts) peut suffire à caractériser un harcèlement moral au regard des éléments médicaux.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "2dbf9dc4efb57c30",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055191368",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre sociale, 14 octobre 2026, 25-13.602, Publié au bulletin",
+  "extrait": "CONTRAT DE TRAVAIL, EXECUTION - Employeur - Discrimination entre salariés - Discrimination fondée sur l'état de santé ou le handicap - Discrimination fondée sur le handicap - Existence - Caractérisation - Détermination - Office du juge - Cas - Portée Il résulte des articles L. 1134-1 et L. 5213-6 du code du travail que le juge, saisi d'une action au titre de la discrimination en raison du handicap, doit, en premier lieu, rechercher si le salarié présente des éléments de fait laissant supposer l'existence d'une telle discrimination, tels que le refus, même implicite, de l'employeur de prendre des mesures concrètes et appropriées d'aménagements raisonnables, le cas échéant sollicitées par le…",
+  "themes": [
+   "maintien_emploi",
+   "handicap"
+  ],
+  "mots_cles": [
+   "handicap"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "maintien_emploi",
+    "handicap"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Conditions de caractérisation d'une discrimination en raison du handicap en l'absence de demande d'aménagement",
+   "resume": "Pour invoquer une discrimination liée au handicap fondée sur l'absence d'aménagements raisonnables, le salarié doit préalablement avoir sollicité de telles mesures ou demandé la saisine d'un organisme d'aide à l'emploi des travailleurs handicapés, sauf justification par l'employeur d'une impossibilité ou d'une charge disproportionnée.",
+   "a_retenir": "Vérifier que le salarié en situation de handicap a bien formulé des demandes d'aménagements raisonnables ou sollicité des organismes spécialisés avant d'invoquer une discrimination en justice sur ce fondement.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "f78fc2fba5316da7",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055191373",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre sociale, 14 octobre 2026, 25-18.243 25-18.244, Publié au bulletin",
+  "extrait": "STATUT COLLECTIF DU TRAVAIL - Conventions et accords collectifs - Conventions diverses - Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966 - Annexe 10 - Article 15 - Travail de nuit - Contrepartie salariale - Défaut - Portée STATUT COLLECTIF DU TRAVAIL - Conventions et accords collectifs - Accords collectifs - Accord n° 2002-01 du 17 avril 2002 relatif au travail de nuit - Article 5.1.1. - Travail de nuit - Contrepartie salariale - Domaine d'application - Exclusion - Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966 - Annexe 10 -…",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "handicap"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Travail de nuit en convention 1966 : application de la compensation en repos",
+   "resume": "La Cour de cassation précise que la convention collective nationale des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966 n'instaure pas de contrepartie salariale spécifique pour le travail de nuit. Les heures de nuit ouvrent droit à la compensation en repos prévue par l'accord interprofessionnel de 2002.",
+   "a_retenir": "Vérifier l'application des contreparties en repos pour les salariés soumis à la CCN de 1966 effectuant du travail de nuit.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "e778f8844b6ad15c",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055191421",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre sociale, 14 octobre 2026, 25-17.945, Publié au bulletin",
+  "extrait": "TRAVAIL REGLEMENTATION, DUREE DU TRAVAIL - Repos et congés - Congés payés - Indemnité - Calcul - Assiette - Eléments pris en compte - Détermination - Portée Il résulte des articles 37 de la loi n° 2024-364 du 22 avril 2024, L. 3141-3, L. 3141-5, 7° et L. 3141-24, 4°, du code du travail que, pour la détermination de la rémunération à prendre en compte pour le calcul de l'indemnité de congé payé, il est tenu compte des périodes pendant lesquelles l'exécution du contrat de travail est suspendue pour cause d'arrêt de travail lié à un accident ou une maladie n'ayant pas un caractère professionnel qui sont considérées comme ayant donné lieu à rémunération en fonction de l'horaire de travail de…",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "arrêt de travail"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Prise en compte des arrêts maladie non professionnels pour le calcul des congés payés",
+   "resume": "La Cour de cassation rappelle qu'en application de la loi du 22 avril 2024, les périodes d'arrêt de travail pour maladie ou accident non professionnel ouvrent droit à des congés payés, dans la limite d'une prise en compte à 80 % de la rémunération associée. L'arrêt sanctionne également l'employeur pour manquement à son obligation de bonne foi face à des régularisations tardives.",
+   "a_retenir": "Informer les salariés en arrêt maladie de longue durée qu'ils acquièrent des droits à congés payés dans les conditions prévues par la loi.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "bcd9588c340f4c33",
+  "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000045422045",
+  "source": "cassation",
+  "date": "2026-12-04",
+  "collecte": "2026-12-05T14:39:33+00:00",
+  "titre_officiel": "Cour de cassation, civile, Chambre sociale, 23 mars 2022, 20-17.186, Publié au bulletin",
+  "extrait": "REPRESENTATION DES SALARIES - Comité social et économique - Fonctionnement - Recours à un expert - Expert - Mission - Consultation sur la politique sociale de l'entreprise, les conditions de travail et l'emploi - Domaine d'application - Rémunération, recrutement et modalités de départ de l'entreprise Il résulte des articles L. 2312-26, L. 2312-36 et R. 2312-9 du code du travail que l'analyse de l'évolution de la rémunération dans toutes ses composantes et l'analyse de la politique de recrutement et des modalités de départ, en particulier des ruptures conventionnelles et des licenciements pour inaptitude, entrent dans la mission de l'expert désigné dans le cadre de la consultation sur la…",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "inaptitude",
+   "licenciement pour inaptitude"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Missions de l'expert du CSE sur la politique sociale, l'inaptitude et l'emploi",
+   "resume": "La Cour de cassation rappelle que l'expert désigné dans le cadre de la consultation sur la politique sociale du CSE peut analyser l'évolution des rémunérations, des recrutements et des modalités de départ, incluant spécifiquement les ruptures conventionnelles et les licenciements pour inaptitude. L'employeur doit lui fournir les documents utiles, comme les DSN.",
+   "a_retenir": "Noter que les données relatives aux licenciements pour inaptitude et aux ruptures conventionnelles font partie des sujets analysés par l'expert du CSE.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "602495aa237efe83",
   "url": "https://www.ash.tm.fr/management-reseaux/negociations-salariales-dans-la-ccn-51-la-fehap-se-contente-dune-proposition-a-minima-975999.php",
   "source": "ash",

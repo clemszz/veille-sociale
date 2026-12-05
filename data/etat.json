@@ -1,23 +1,23 @@
 {
- "derniere_execution": "2026-12-04T19:47:08+00:00",
+ "derniere_execution": "2026-12-05T14:39:33+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 226,
+   "lus": 224,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 466,
-   "nouveaux": 0
+   "lus": 515,
+   "nouveaux": 7
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -56,17 +56,17 @@
   "ameli-assure": {
    "nom": "ameli.fr (assurés)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 10 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 11 jours (PC éteint ?)"
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 10 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 11 jours (PC éteint ?)"
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 198,
+   "lus": 197,
    "nouveaux": 0
   },
   "agirc-arrco": {
@@ -102,8 +102,8 @@
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
-   "lus": 55,
-   "nouveaux": 0
+   "lus": 183,
+   "nouveaux": 28
   },
   "conseil-etat": {
    "nom": "Conseil d'État (analyses de jurisprudence)",
@@ -115,13 +115,13 @@
    "nom": "Défenseur des droits",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "ash": {
    "nom": "ASH (Actualités sociales hebdomadaires)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "tissot-sante-securite": {
    "nom": "Éditions Tissot (santé-sécurité au travail)",
@@ -132,10 +132,10 @@
  },
  "ia": {
   "active": true,
-  "traites": 3,
+  "traites": 35,
   "restants": 0,
   "modele": "gemini-3.5-flash-lite",
   "doublons_regroupes": 0
  },
- "nouveaux": 3
+ "nouveaux": 35
 }
