@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-05T19:22:56+00:00",
+ "derniere_execution": "2026-12-06T14:39:10+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -10,13 +10,13 @@
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 224,
+   "lus": 223,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 515,
+   "lus": 555,
    "nouveaux": 0
   },
   "vie-publique-lois": {
@@ -56,17 +56,17 @@
   "ameli-assure": {
    "nom": "ameli.fr (assurés)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 11 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 12 jours (PC éteint ?)"
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 11 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 12 jours (PC éteint ?)"
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 198,
+   "lus": 197,
    "nouveaux": 0
   },
   "agirc-arrco": {
