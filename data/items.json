@@ -1,5 +1,39 @@
 [
  {
+  "id": "069c186f62408cba",
+  "url": "https://www.ash.tm.fr/management-reseaux/les-travailleurs-sociaux-et-du-soin-vulnerables-aux-accidents-psychiques-976039.php",
+  "source": "ash",
+  "date": "2026-12-07",
+  "collecte": "2026-12-07T17:28:08+00:00",
+  "titre_officiel": "Les travailleurs sociaux et du soin vulnérables aux accidents \"psychiques\"",
+  "extrait": "[MANAGEMENT] Le secteur social et médico-social est particulièrement exposé aux accidents du travail d’origine psychologique, provoqués par des agressions d’usagers ou des conflits au travail. Un type de souffrance qui fait l’objet de reconnaissances administratives plus fréquentes que celles liées au burn-out professionnel.",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "burn-out"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Exposition des travailleurs sociaux aux accidents du travail d'origine psychologique",
+   "resume": "Le secteur social et médico-social fait face à une forte exposition aux accidents du travail psychologiques liés à des agressions ou des conflits. Ces souffrances psychiques obtiennent plus fréquemment des reconnaissances administratives que le burn-out.",
+   "a_retenir": "Sensibiliser les équipes du secteur médico-social sur la déclaration des agressions et conflits à l'origine d'accidents psychiques.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "2578f39cdd031983",
   "url": "https://www.ash.tm.fr/protection-enfance/presidentielle-2027-les-12-mesures-phares-de-la-cnape-976007.php",
   "source": "ash",
@@ -29,6 +63,72 @@
    "a_retenir": "",
    "date_effet": ""
   }
+ },
+ {
+  "id": "e6532561853388fa",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17885?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-06",
+  "collecte": "2026-12-07T17:28:08+00:00",
+  "titre_officiel": "Comment bénéficier du chèque énergie en 2027 ?",
+  "extrait": "Le chèque énergie permet aux foyers modestes de bénéficier d'une aide pour payer leurs factures d’énergie (électricité, gaz, bois…). La campagne d’envoi des chèques 2027 débute le 14 janvier. Service Public vous informe des modalités du dispositif pour l’année 2027.",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "chèque énergie"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Avancée de la campagne d'envoi du chèque énergie au 14 janvier 2027",
+   "resume": "La campagne d'envoi du chèque énergie pour l'année 2027 débutera dès le 14 janvier, soit plus tôt que l'année précédente. L'attribution reste automatique pour les foyers éligibles selon les critères fiscaux, sans démarche particulière à effectuer.",
+   "a_retenir": "Informer les salariés modestes que l'envoi automatique du chèque énergie commence dès le 14 janvier 2027 et les mettre en garde contre les fraudes.",
+   "date_effet": "2027-01-14"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "880108252ae99d35",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19176?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-06",
+  "collecte": "2026-12-07T17:28:08+00:00",
+  "titre_officiel": "Bénéficiaires du RSA : les règles concernant l’inscription à France Travail évoluent",
+  "extrait": "Les personnes qui perçoivent le revenu de solidarité active sont obligatoirement inscrites à France Travail. Les règles concernant cette inscription ont récemment été modifiées. Service Public vous présente la nouvelle réglementation.",
+  "themes": [
+   "aides_sociales",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "France Travail",
+   "revenu de solidarité active",
+   "RSA"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "aides_sociales",
+    "maintien_emploi"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Simplification du changement d'adresse pour les bénéficiaires du RSA et France Travail",
+   "resume": "Depuis le 28 novembre 2026, les bénéficiaires du RSA qui déménagent doivent uniquement déclarer leur nouvelle adresse à la Caf ou à la MSA. La mise à jour auprès de France Travail s'effectue désormais de manière automatique.",
+   "a_retenir": "Rappeler aux salariés allocataires du RSA en cas de déménagement de ne déclarer leur nouvelle adresse qu'auprès de leur organisme verseur.",
+   "date_effet": "2026-11-28"
+  },
+  "doublons_verifie": true
  },
  {
   "id": "055213225a82b6c1",
@@ -1244,6 +1344,40 @@
    "a_retenir": "",
    "date_effet": "2027-01-01"
   }
+ },
+ {
+  "id": "481d7830b96f2a6a",
+  "url": "https://www.editions-tissot.fr/actualite/sante-securite/compte-professionnel-de-prevention-les-salaries-doivent-etre-declares",
+  "source": "tissot-sante-securite",
+  "date": "2026-12-03",
+  "collecte": "2026-12-07T17:28:08+00:00",
+  "titre_officiel": "Compte professionnel de prévention : les salariés doivent être déclarés",
+  "extrait": "L’Assurance maladie alerte sur la date limite pour déclarer les salariés exposés aux facteurs de risques éligibles au compte professionnel de prévention. En effet, chaque année, cette déclaration doit être effectuée via la DSN du mois de décembre.",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie",
+   "compte professionnel de prévention"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Déclaration des salariés exposés aux facteurs de risques via la DSN de décembre",
+   "resume": "L'Assurance maladie rappelle que l'employeur doit obligatoirement déclarer les salariés exposés aux facteurs de risques du compte professionnel de prévention via la DSN de décembre.",
+   "a_retenir": "Vérifier auprès des employeurs que la déclaration des expositions aux risques professionnels est bien réalisée dans la DSN de décembre.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
  },
  {
   "id": "4bd768264b8a075e",

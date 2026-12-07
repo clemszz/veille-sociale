@@ -1,11 +1,11 @@
 {
- "derniere_execution": "2026-12-07T09:50:25+00:00",
+ "derniere_execution": "2026-12-07T17:28:08+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 2
   },
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
@@ -57,13 +57,13 @@
    "nom": "ameli.fr (assurés)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 3
+   "nouveaux": 0
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
@@ -123,13 +123,13 @@
    "nom": "ASH (Actualités sociales hebdomadaires)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "tissot-sante-securite": {
    "nom": "Éditions Tissot (santé-sécurité au travail)",
    "ok": true,
    "lus": 11,
-   "nouveaux": 0
+   "nouveaux": 1
   }
  },
  "ia": {
@@ -137,7 +137,7 @@
   "traites": 4,
   "restants": 0,
   "modele": "gemini-3.5-flash-lite",
-  "doublons_regroupes": 2
+  "doublons_regroupes": 0
  },
  "nouveaux": 4
 }
