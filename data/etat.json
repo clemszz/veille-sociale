@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-07T09:47:15+00:00",
+ "derniere_execution": "2026-12-07T09:50:25+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -55,18 +55,20 @@
   },
   "ameli-assure": {
    "nom": "ameli.fr (assurés)",
-   "ok": false,
-   "erreur": "relais local sans nouvelles depuis 13 jours (PC éteint ?)"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 1
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
-   "ok": false,
-   "erreur": "relais local sans nouvelles depuis 13 jours (PC éteint ?)"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 3
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 198,
+   "lus": 197,
    "nouveaux": 0
   },
   "agirc-arrco": {
@@ -97,7 +99,7 @@
    "nom": "Présanse (fédération des SPSTI)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
@@ -121,7 +123,7 @@
    "nom": "ASH (Actualités sociales hebdomadaires)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "tissot-sante-securite": {
    "nom": "Éditions Tissot (santé-sécurité au travail)",
@@ -132,9 +134,10 @@
  },
  "ia": {
   "active": true,
-  "traites": 2,
+  "traites": 4,
   "restants": 0,
-  "modele": "gemini-3.5-flash-lite"
+  "modele": "gemini-3.5-flash-lite",
+  "doublons_regroupes": 2
  },
- "nouveaux": 2
+ "nouveaux": 4
 }

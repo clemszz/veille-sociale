@@ -1246,6 +1246,40 @@
   }
  },
  {
+  "id": "4bd768264b8a075e",
+  "url": "https://www.ameli.fr/medecin/actualites/cancer-du-poumon-et-silice-la-maladie-professionnelle-peut-etre-reconnue-meme-sans-silicose",
+  "source": "ameli-medecin",
+  "date": "2026-12-03",
+  "collecte": "2026-12-07T09:50:25+00:00",
+  "titre_officiel": "Cancer du poumon et silice : la maladie professionnelle peut être reconnue même sans silicose",
+  "extrait": "",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "maladie professionnelle"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Décret",
+   "titre": "Création d'un tableau de maladie professionnelle pour le cancer du poumon lié à la silice",
+   "resume": "Depuis novembre 2026, un nouveau tableau de maladie professionnelle permet la reconnaissance du cancer broncho-pulmonaire lié à l'inhalation de silice sans exiger la présence d'une silicose associée. Cette mesure facilite l'accès aux droits des salariés exposés sous réserve de conditions d'exposition et de délai.",
+   "a_retenir": "Vérifier l'exposition professionnelle à la silice des salariés atteints d'un cancer du poumon pour engager une demande de reconnaissance en maladie professionnelle.",
+   "date_effet": "2026-11-03"
+  },
+  "doublon_de": "45cb94fa1986ea86",
+  "doublons_verifie": true
+ },
+ {
   "id": "269877e17db414e8",
   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19175?xtor=RSS-111",
   "source": "sp-particuliers",
@@ -1745,6 +1779,73 @@
    "a_retenir": "",
    "date_effet": "2026-12-31"
   }
+ },
+ {
+  "id": "a0a29f26c62648a8",
+  "url": "https://www.ameli.fr/assure/actualites/personnes-en-situation-de-handicap-ameliorer-l-acces-aux-soins-avec-le-questionnaire-handifaction",
+  "source": "ameli-assure",
+  "date": "2026-12-01",
+  "collecte": "2026-12-07T09:50:25+00:00",
+  "titre_officiel": "Personnes en situation de handicap : améliorer l’accès aux soins avec le questionnaire handifaction",
+  "extrait": "",
+  "themes": [
+   "handicap",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "handicap"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "aides_sociales"
+   ],
+   "type": "Actualité",
+   "titre": "Baromètre Handifaction pour améliorer l'accès aux soins des personnes en situation de handicap",
+   "resume": "Le baromètre national handifaction utilise un questionnaire en ligne anonyme pour recenser les difficultés d'accès aux soins rencontrées par les personnes handicapées. Les résultats trimestriels permettent d'identifier les freins et d'améliorer la prise en charge des patients.",
+   "a_retenir": "Orienter les salariés en situation de handicap vers le questionnaire Handifaction pour témoigner de leurs difficultés d'accès aux soins.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "f27618b426247770",
+  "url": "https://www.ameli.fr/medecin/actualites/personnes-en-situation-de-handicap-ameliorer-l-acces-aux-soins-avec-le-barometre-handifaction",
+  "source": "ameli-medecin",
+  "date": "2026-12-01",
+  "collecte": "2026-12-07T09:50:25+00:00",
+  "titre_officiel": "Personnes en situation de handicap : améliorer l’accès aux soins avec le baromètre handifaction",
+  "extrait": "",
+  "themes": [
+   "handicap",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "handicap"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "aides_sociales"
+   ],
+   "type": "Actualité",
+   "titre": "Présentation du baromètre handifaction sur l'accès aux soins des personnes handicapées",
+   "resume": "L'outil handifaction recueille l'expérience des patients handicapés et de leurs aidants concernant leur parcours de soins. Il vise à évaluer l'accès aux soins, la qualité de l'accompagnement et la prise en compte de la douleur.",
+   "a_retenir": "Utiliser les données du baromètre handifaction pour documenter les inégalités d'accès aux soins des salariés handicapés.",
+   "date_effet": ""
+  },
+  "doublon_de": "a0a29f26c62648a8",
+  "doublons_verifie": true
  },
  {
   "id": "35bf0eecba8b7a5d",
@@ -3191,6 +3292,39 @@
    "a_retenir": "",
    "date_effet": ""
   }
+ },
+ {
+  "id": "bafad60d6b6e0993",
+  "url": "https://www.ameli.fr/medecin/actualites/maladies-professionnelles-un-module-d-e-learning-destination-des-medecins",
+  "source": "ameli-medecin",
+  "date": "2026-11-23",
+  "collecte": "2026-12-07T09:50:25+00:00",
+  "titre_officiel": "Maladies professionnelles : un module d'e-learning à destination des médecins",
+  "extrait": "",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "maladie professionnelle"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 1,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Mise en ligne d'un module d'e-learning sur les maladies professionnelles destiné aux médecins",
+   "resume": "L'Assurance Maladie propose un module de formation en ligne pour sensibiliser les médecins aux démarches de reconnaissance des maladies professionnelles. Cet outil rappelle les bénéfices de la reconnaissance pour les salariés et les procédures à suivre.",
+   "a_retenir": "Informer les salariés sur les avantages de la reconnaissance en maladie professionnelle en termes d'indemnisation et de prise en charge.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
  },
  {
   "id": "ea17a3a4b5682104",
