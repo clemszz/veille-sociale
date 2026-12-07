@@ -32,7 +32,7 @@ jobs:
     timeout-minutes: 60
     environment:
       name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
+      url: ${{ steps.deploiement.outputs.page_url || steps.deploiement_bis.outputs.page_url }}
     steps:
       # Toujours partir de la dernière version de main (pas du commit déclencheur) :
       # les passages s'enchaînent (concurrency) et chacun reprend l'historique
@@ -68,9 +68,19 @@ jobs:
             git push
           fi
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+      # La publication GitHub Pages échoue de temps en temps sans que le site y
+      # soit pour rien (artefact « github-pages » pas encore visible, erreur 500,
+      # délai dépassé) : on laisse passer le premier échec et on retente une fois.
       - id: deploiement
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Patienter avant de retenter la publication
+        if: steps.deploiement.outcome == 'failure'
+        run: sleep 60
+      - id: deploiement_bis
+        if: steps.deploiement.outcome == 'failure'
+        uses: actions/deploy-pages@v5
