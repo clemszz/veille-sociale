@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-06T19:22:23+00:00",
+ "derniere_execution": "2026-12-07T09:47:15+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -16,7 +16,7 @@
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 555,
+   "lus": 475,
    "nouveaux": 0
   },
   "vie-publique-lois": {
@@ -56,12 +56,12 @@
   "ameli-assure": {
    "nom": "ameli.fr (assurés)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 12 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 13 jours (PC éteint ?)"
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 12 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 13 jours (PC éteint ?)"
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
@@ -97,7 +97,7 @@
    "nom": "Présanse (fédération des SPSTI)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
@@ -121,7 +121,7 @@
    "nom": "ASH (Actualités sociales hebdomadaires)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "tissot-sante-securite": {
    "nom": "Éditions Tissot (santé-sécurité au travail)",
@@ -132,8 +132,9 @@
  },
  "ia": {
   "active": true,
-  "traites": 0,
-  "restants": 0
+  "traites": 2,
+  "restants": 0,
+  "modele": "gemini-3.5-flash-lite"
  },
- "nouveaux": 0
+ "nouveaux": 2
 }

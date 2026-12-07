@@ -1,5 +1,36 @@
 [
  {
+  "id": "2578f39cdd031983",
+  "url": "https://www.ash.tm.fr/protection-enfance/presidentielle-2027-les-12-mesures-phares-de-la-cnape-976007.php",
+  "source": "ash",
+  "date": "2026-12-07",
+  "collecte": "2026-12-07T09:47:15+00:00",
+  "titre_officiel": "Présidentielle 2027 : les 12 mesures phares de la Cnape",
+  "extrait": "Fin des appels à projets concurrentiels, inscription dans la Constitution de la primauté de l’éducatif, normes d’encadrement opposables… De l'Aide sociale à l’enfance à la justice des mineurs en passant par le handicap, la Convention nationale des associations de protection de l'enfant dévoile ses propositions pour le prochain quinquennat.",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "aide sociale",
+   "handicap"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Actualité",
+   "titre": "Propositions de la Cnape pour la présidentielle 2027",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "055213225a82b6c1",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194463",
   "source": "jo",
@@ -1500,6 +1531,36 @@
    "resume": "Extrait insuffisant : consulter la source.",
    "a_retenir": "",
    "date_effet": "2026-12-31"
+  }
+ },
+ {
+  "id": "db8f0190d0d42736",
+  "url": "https://www.presanse.fr/actualites/journees-nationales-de-la-sante-au-travail-dans-le-btp-2027/",
+  "source": "presanse",
+  "date": "2026-12-02",
+  "collecte": "2026-12-07T09:47:15+00:00",
+  "titre_officiel": "Journées Nationales de la Santé au Travail dans le BTP 2027",
+  "extrait": "SAVE THE DATE : 38es Journées Nationales de la Santé au Travail dans le BTP… The post Journées Nationales de la Santé au Travail dans le BTP 2027 appeared first on Presanse .",
+  "themes": [
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "santé au travail"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Annonce des 38es Journées Nationales de la Santé au Travail dans le BTP",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
   }
  },
  {
