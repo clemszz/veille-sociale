@@ -1,5 +1,201 @@
 [
  {
+  "id": "81f2f3d7d7c893ff",
+  "url": "https://www.defenseurdesdroits.fr/retour-sur-le-colloque-lutter-contre-les-discriminations-fondees-sur-le-handicap-20-ans-apres-la",
+  "source": "defenseur-droits",
+  "date": "2026-12-08",
+  "collecte": "2026-12-08T17:05:42+00:00",
+  "titre_officiel": "Retour sur le colloque : « Lutter contre les discriminations fondées sur le handicap : 20 ans après la CIDPH, où en sommes-nous ? »",
+  "extrait": "Retour sur le colloque : « Lutter contre les discriminations fondées sur le handicap : 20 ans après la CIDPH, où en sommes-nous ? » Handicap Accès aux droits Discrimination Éducation JBRAMI mar 08/12/2026 - 15:38 À l’occasion de la Journée internationale des personnes handicapées et du 20ᵉ anniversaire de la Convention internationale relative aux droits des personnes handicapées (CIDPH), le Défenseur des droits a organisé une rencontre réunissant près de 400 participants, parmi lesquels des représentants associatifs, des professionnels de santé, des chercheurs et des acteurs institutionnels. Consacré à la lutte contre les discriminations fondées sur le handicap, cet événement a permis de…",
+  "themes": [
+   "handicap",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "accès aux droits",
+   "handicap"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap",
+    "aides_sociales"
+   ],
+   "type": "Actualité",
+   "titre": "Colloque du Défenseur des droits sur la lutte contre les discriminations liées au handicap",
+   "resume": "Le Défenseur des droits a organisé un colloque pour marquer les 20 ans de la Convention internationale relative aux droits des personnes handicapées et débattre de la lutte contre les discriminations. Cet événement institutionnel ne contient pas de mesure juridique concrète pour l'accompagnement des salariés.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "b12e02445383288c",
+  "url": "https://www.ash.tm.fr/insertion/loi-sru-deux-communes-sur-trois-toujours-hors-des-clous-976052.php",
+  "source": "ash",
+  "date": "2026-12-08",
+  "collecte": "2026-12-08T17:05:42+00:00",
+  "titre_officiel": "Loi SRU : deux communes sur trois toujours hors des clous",
+  "extrait": "A l’occasion du bilan triennal 2023-2025 de la loi relative à la solidarité et au renouvellement urbains, dite SRU, la Fondation pour le logement des défavorisés publie son palmarès des communes réfractaires au logement social. Pour la troisième fois consécutive, la production de logements sociaux recule et certains préfets semblent s’en contenter.",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "logement social"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Actualité",
+   "titre": "Bilan triennal de la loi SRU et production de logements sociaux",
+   "resume": "La Fondation pour le logement des défavorisés publie un bilan soulignant que deux communes sur trois ne respectent pas leurs objectifs en matière de logement social et que la production recule. Il s'agit d'une information générale sur le logement sans impact direct sur les démarches individuelles des salariés.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "1529654cd67c0821",
+  "url": "https://www.ash.tm.fr/autonomie/aah-les-beneficiaires-en-esat-presentent-des-limitations-fonctionnelles-moins-severes-que-les-autres-allocataires-976049.php",
+  "source": "ash",
+  "date": "2026-12-08",
+  "collecte": "2026-12-08T17:05:42+00:00",
+  "titre_officiel": "AAH : les bénéficiaires en Esat présentent des limitations fonctionnelles moins sévères que les autres allocataires",
+  "extrait": "Une enquête relative aux bénéficiaires de l’allocation aux adultes handicapés, réalisée entre 2021 et 2022 par la Drees et publié le 8 décembre 2026, dévoile leurs profils en fonction des pathologies, du taux d’incapacité ou encore de l'âge.",
+  "themes": [
+   "handicap",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "AAH",
+   "allocation aux adultes handicapés",
+   "handicap"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 1,
+   "themes": [
+    "handicap",
+    "aides_sociales"
+   ],
+   "type": "Actualité",
+   "titre": "Enquête de la Drees sur les profils et limitations fonctionnelles des bénéficiaires de l'AAH",
+   "resume": "Une étude de la Drees publiée en décembre 2026 analyse les profils des allocataires de l'allocation aux adultes handicapés, révélant notamment que les bénéficiaires en ESAT ont des limitations fonctionnelles moins sévères que les autres allocataires. Cette publication apporte un éclairage statistique sur les publics en situation de handicap.",
+   "a_retenir": "Consulter les données de la Drees pour mieux comprendre les profils des allocataires de l'AAH selon leur orientation en ESAT.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "d31a1766a49b9d43",
+  "url": "https://www.ash.tm.fr/metiers-formations/aesh-en-lumiere-braque-les-projecteurs-sur-linclusion-976040.php",
+  "source": "ash",
+  "date": "2026-12-08",
+  "collecte": "2026-12-08T17:05:42+00:00",
+  "titre_officiel": "\"AESH en lumière\" braque les projecteurs sur l’inclusion",
+  "extrait": "[LES TS SUR LES RS] Sandy Guyomard et Caroline Lagaduck, toutes deux accompagnantes d’élèves en situation de handicap, ont décidé de sortir leur profession de l'invisibilité. Pari réusi : en trois ans, elles ont fédéré une belle communauté sur les réseaux sociaux.",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "handicap"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Actualité",
+   "titre": "Mise en lumière de la profession d'accompagnant d'élèves en situation de handicap",
+   "resume": "Deux AESH ont développé une communauté sur les réseaux sociaux pour valoriser leur métier et sortir la profession de l'invisibilité. Cet article présente une initiative de visibilité professionnelle sans contenu juridique ou procédural pour l'accompagnement social.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "005e6cbd2213d16e",
+  "url": "https://www.editions-tissot.fr/actualite/sante-securite/denonciation-de-harcelement-moral-le-salarie-est-protege-meme-sans-qualification-juridique-des-faits",
+  "source": "tissot-sante-securite",
+  "date": "2026-12-08",
+  "collecte": "2026-12-08T17:05:42+00:00",
+  "titre_officiel": "Dénonciation de harcèlement moral : le salarié est protégé même sans qualification juridique des faits",
+  "extrait": "Le salarié qui dénonce des faits de harcèlement moral bénéficie d’une protection contre le licenciement. Cette protection peut s’appliquer même lorsqu’il n’emploie pas expressément les termes de « harcèlement moral » pour décrire les agissements qu’il estime subir. Une récente décision en offre une illustration.",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "harcèlement moral"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Protection contre le licenciement en cas de dénonciation de harcèlement moral",
+   "resume": "Un salarié qui dénonce des faits de harcèlement moral est protégé contre le licenciement, même s'il n'emploie pas explicitement les termes juridiques exacts pour qualifier les agissements subis. Une décision récente vient de le rappeler.",
+   "a_retenir": "Vérifier que les salariés dénonçant des situations de souffrance au travail bénéficient de la protection associée, indépendamment des termes précis employés.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "1efa7ba0ec8e87ac",
+  "url": "https://www.editions-tissot.fr/actualite/sante-securite/maladie-professionnelle-comment-la-carsat-peut-elle-prouver-lexposition-au-risque-en-cas-de-contestation-de-lemployeur",
+  "source": "tissot-sante-securite",
+  "date": "2026-12-08",
+  "collecte": "2026-12-08T17:05:42+00:00",
+  "titre_officiel": "Maladie professionnelle : comment la CARSAT peut-elle prouver l’exposition au risque en cas de contestation de l’employeur ?",
+  "extrait": "Lorsqu’un salarié est atteint d’une maladie professionnelle, l’employeur peut contester l’inscription des dépenses correspondantes à son compte s’il estime que l'intéressé n’a pas été exposé au risque dans son entreprise. En cas de contentieux, la charge de la preuve de cette exposition incombe à la CARSAT. Un arrêt vient de préciser les moyens dont elle dispose pour l’établir.",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "Carsat",
+   "maladie professionnelle"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Preuve de l'exposition au risque professionnel par la CARSAT en cas de contestation",
+   "resume": "En cas de contestation par l'employeur de l'inscription des dépenses liées à une maladie professionnelle, la charge de la preuve de l'exposition au risque incombe à la CARSAT. Un arrêt récent précise les moyens dont dispose l'organisme pour l'établir.",
+   "a_retenir": "Informer sur les règles de preuve en cas de contestation d'une maladie professionnelle par l'employeur auprès de la CARSAT.",
+   "date_effet": ""
+  },
+  "doublon_de": "8b121a54cf4e1552",
+  "doublons_verifie": true
+ },
+ {
   "id": "10de97a6df5da342",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202555",
   "source": "jo",
@@ -29,6 +225,39 @@
    "a_retenir": "",
    "date_effet": "2027-01-15"
   }
+ },
+ {
+  "id": "43d130baf831b32d",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18832?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-07",
+  "collecte": "2026-12-08T17:05:42+00:00",
+  "titre_officiel": "Loyers impayés et aides au logement : les règles vont évoluer",
+  "extrait": "À partir du 1 er janvier 2027, de nouvelles règles vont encadrer les situations de loyers impayés et les conditions de versement des aides personnelles au logement. Service Public vous explique.",
+  "themes": [
+   "aides_sociales",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "aides au logement"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "aides_sociales",
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Evolution des règles sur les loyers impayés et les aides au logement",
+   "resume": "A compter du 1er janvier 2027, la définition de l'impayé de loyer change pour la CAF et la MSA : il sera caractérisé dès que la dette dépassera 450 euros ou après 3 mois de défaut de paiement. Cette modification encadre le signalement et le maintien du versement des aides personnelles au logement.",
+   "a_retenir": "Vérifier l'impact de ces nouvelles conditions d'impayés sur le versement des aides au logement pour les salariés en difficulté financière dès 2027.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
  },
  {
   "id": "cac1c6a4c7aba3df",

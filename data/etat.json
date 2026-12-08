@@ -1,11 +1,11 @@
 {
- "derniere_execution": "2026-12-08T00:35:29+00:00",
+ "derniere_execution": "2026-12-08T17:05:42+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
@@ -17,7 +17,7 @@
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
    "lus": 449,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -68,8 +68,8 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 199,
-   "nouveaux": 1
+   "lus": 198,
+   "nouveaux": 0
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
@@ -109,33 +109,35 @@
   },
   "conseil-etat": {
    "nom": "Conseil d'État (analyses de jurisprudence)",
-   "ok": false,
-   "erreur": "500 Server Error: Internal Server Error for url: https://www.conseil-etat.fr/outils/flux-rss/analyses-de-jurisprudence-rss"
+   "ok": true,
+   "lus": 20,
+   "nouveaux": 0
   },
   "defenseur-droits": {
    "nom": "Défenseur des droits",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "ash": {
    "nom": "ASH (Actualités sociales hebdomadaires)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 3
   },
   "tissot-sante-securite": {
    "nom": "Éditions Tissot (santé-sécurité au travail)",
    "ok": true,
    "lus": 11,
-   "nouveaux": 0
+   "nouveaux": 2
   }
  },
  "ia": {
   "active": true,
-  "traites": 2,
+  "traites": 7,
   "restants": 0,
-  "modele": "gemini-3.5-flash-lite"
+  "modele": "gemini-3.5-flash-lite",
+  "doublons_regroupes": 1
  },
- "nouveaux": 2
+ "nouveaux": 7
 }
