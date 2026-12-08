@@ -1,5 +1,66 @@
 [
  {
+  "id": "10de97a6df5da342",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202555",
+  "source": "jo",
+  "date": "2026-12-08",
+  "collecte": "2026-12-08T00:35:29+00:00",
+  "titre_officiel": "Avis relatif au recrutement de travailleurs handicapés et de travailleuses handicapées par la voie contractuelle pouvant déboucher sur une titularisation en catégorie A",
+  "extrait": "",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "handicap",
+   "travailleur handicapé"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Actualité",
+   "titre": "Recrutement de travailleurs handicapés au ministère de l'Europe et des affaires étrangères",
+   "resume": "Ce texte annonce une campagne de recrutement spécifique de personnes en situation de handicap par voie contractuelle pour le corps des secrétaires des affaires étrangères au titre de l'année 2027. Les candidats doivent postuler avant le 15 janvier 2027 en justifiant d'un diplôme de niveau bac+3 minimum et d'un justificatif de handicap valide.",
+   "a_retenir": "",
+   "date_effet": "2027-01-15"
+  }
+ },
+ {
+  "id": "cac1c6a4c7aba3df",
+  "url": "https://www.lassuranceretraite.fr/portail-info/sites/pub/hors-menu/actualites-nationales/institutionnel/2026/aide-senior-pauvre-seul.html",
+  "source": "assurance-retraite",
+  "date": "2026-12-07",
+  "collecte": "2026-12-08T00:35:29+00:00",
+  "titre_officiel": "L’Assurance retraite aux côtés des Petits Frères des Pauvres pour leur 80 ans",
+  "extrait": "",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Actualité",
+   "titre": "Partenariat entre l'Assurance retraite et les Petits Frères des Pauvres contre l'isolement des aînés",
+   "resume": "Cet article institutionnel rappelle le partenariat entre l'Assurance retraite et l'association des Petits Frères des Pauvres à l'occasion de ses 80 ans, soulignant les enjeux liés au vieillissement de la population, à l'isolement et à la précarité des personnes âgées. Il ne contient aucune modification législative ou réglementaire relative aux droits sociaux des salariés ou retraités.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "069c186f62408cba",
   "url": "https://www.ash.tm.fr/management-reseaux/les-travailleurs-sociaux-et-du-soin-vulnerables-aux-accidents-psychiques-976039.php",
   "source": "ash",
