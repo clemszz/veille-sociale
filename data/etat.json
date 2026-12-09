@@ -1,35 +1,33 @@
 {
- "derniere_execution": "2026-12-08T22:28:04+00:00",
+ "derniere_execution": "2026-12-09T07:46:27+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 223,
+   "lus": 222,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 449,
-   "nouveaux": 0
+   "lus": 420,
+   "nouveaux": 1
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
-   "ok": true,
-   "lus": 100,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "503 Server Error: Service Unavailable for url: https://www.vie-publique.fr/lois-feeds.xml"
   },
   "vie-publique-actu": {
    "nom": "Vie-publique.fr (actualités)",
-   "ok": true,
-   "lus": 10,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "503 Server Error: Service Unavailable for url: https://www.vie-publique.fr/actualites-feeds.xml"
   },
   "travail-emploi": {
    "nom": "Ministère du Travail",
@@ -68,7 +66,7 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 198,
+   "lus": 197,
    "nouveaux": 0
   },
   "agirc-arrco": {
@@ -129,13 +127,15 @@
    "nom": "Éditions Tissot (santé-sécurité au travail)",
    "ok": true,
    "lus": 11,
-   "nouveaux": 0
+   "nouveaux": 1
   }
  },
  "ia": {
   "active": true,
-  "traites": 0,
-  "restants": 0
+  "traites": 3,
+  "restants": 0,
+  "modele": "gemini-3.5-flash-lite",
+  "doublons_regroupes": 0
  },
- "nouveaux": 0
+ "nouveaux": 3
 }
