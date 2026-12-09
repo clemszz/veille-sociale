@@ -1,5 +1,37 @@
 [
  {
+  "id": "98cd6c966b7c9b74",
+  "url": "https://www.ash.tm.fr/insertion/pourquoi-lallocation-de-solidarite-specifique-constitue-un-frein-au-retour-a-lemploi-des-seniors-976064.php",
+  "source": "ash",
+  "date": "2026-12-09",
+  "collecte": "2026-12-09T19:20:11+00:00",
+  "titre_officiel": "Pourquoi l’allocation de solidarité spécifique constitue un frein au retour à l’emploi des seniors",
+  "extrait": "Une étude de la Dares, publiée le 9 décembre 2026, démontre qu’entrer dans le dispositif d’« assistance chômage » après la fin des droits réduit nettement les chances de retrouver un travail pour les plus de 54 ans.",
+  "themes": [
+   "aides_sociales",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "allocation de solidarité spécifique"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales",
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Étude sur l'impact de l'allocation de solidarité spécifique pour les seniors",
+   "resume": "Une étude de la Dares indique que l'entrée dans l'assistance chômage après la fin des droits réduit les chances de retour à l'emploi des plus de 54 ans.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "7a199ba6960d89b4",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208682",
   "source": "jo",
@@ -56,6 +88,66 @@
    "type": "Actualité",
    "titre": "Article sur les risques psychosociaux et le burn-out",
    "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "4624aa79f85d9933",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17778?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-08",
+  "collecte": "2026-12-09T19:20:11+00:00",
+  "titre_officiel": "Apa à domicile : la participation financière des bénéficiaires recalculée à partir du 1er janvier 2027",
+  "extrait": "Les modalités de calcul de la participation financière des bénéficiaires de l'allocation personnalisée d'autonomie (Apa) à domicile évoluent à compter du 1 er janvier 2027. Un décret publié au Journal officiel du 27 novembre 2026 modifie les règles utilisées pour déterminer la part des dépenses restant à la charge du bénéficiaire.",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "allocation personnalisée d'autonomie"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Décret",
+   "titre": "Évolution du calcul de la participation financière pour l'Apa à domicile",
+   "resume": "Un décret modifie à compter du 1er janvier 2027 les règles de calcul de la participation financière des bénéficiaires de l'Apa à domicile selon leurs ressources et le plan d'aide.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "d3f4a7b717656c1c",
+  "url": "https://www.agirc-arrco.fr/nous-connaitre/nos-actualites/fetes-de-fin-dannee-nos-agences-restent-ouvertes/",
+  "source": "agirc-arrco",
+  "date": "2026-12-08",
+  "collecte": "2026-12-09T19:20:11+00:00",
+  "titre_officiel": "Fêtes de fin d’année : nos agences restent ouvertes",
+  "extrait": "Pendant les fêtes de fin d’année, les agences conseil retraite Agirc-Arrco restent à votre disposition. Consultez les horaires avant votre visite.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Maintien de l'ouverture des agences Agirc-Arrco pendant les fêtes",
+   "resume": "Les agences conseil retraite Agirc-Arrco restent ouvertes pendant les fêtes de fin d'année aux horaires habituels.",
    "a_retenir": "",
    "date_effet": ""
   }
