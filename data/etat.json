@@ -1,21 +1,23 @@
 {
- "derniere_execution": "2026-12-10T01:34:27+00:00",
+ "derniere_execution": "2026-12-10T07:45:37+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
-   "ok": false,
-   "erreur": "le site a renvoyé une page web au lieu du flux (blocage anti-robots, souvent temporaire)"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 0
   },
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
-   "ok": false,
-   "erreur": "le site a renvoyé une page web au lieu du flux (blocage anti-robots, souvent temporaire)"
+   "ok": true,
+   "lus": 222,
+   "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
    "lus": 498,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -31,18 +33,19 @@
   },
   "travail-emploi": {
    "nom": "Ministère du Travail",
-   "ok": false,
-   "erreur": "503 Server Error: Service Unavailable for url: https://travail-emploi.gouv.fr/rss.xml"
+   "ok": true,
+   "lus": 50,
+   "nouveaux": 0
   },
   "solidarites": {
    "nom": "Ministère des Solidarités",
    "ok": false,
-   "erreur": "503 Server Error: Service Unavailable for url: https://solidarites.gouv.fr/rss.xml"
+   "erreur": "le site a renvoyé une page web au lieu du flux (blocage anti-robots, souvent temporaire)"
   },
   "handicap-gouv": {
    "nom": "Handicap.gouv.fr",
    "ok": false,
-   "erreur": "503 Server Error: Service Unavailable for url: https://handicap.gouv.fr/rss.xml"
+   "erreur": "le site a renvoyé une page web au lieu du flux (blocage anti-robots, souvent temporaire)"
   },
   "dreets-occitanie": {
    "nom": "DREETS Occitanie",
@@ -65,7 +68,7 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 197,
+   "lus": 198,
    "nouveaux": 0
   },
   "agirc-arrco": {
@@ -89,7 +92,7 @@
    "nom": "CNSA",
    "ok": true,
    "lus": 20,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "presanse": {
    "nom": "Présanse (fédération des SPSTI)",
@@ -119,7 +122,7 @@
    "nom": "ASH (Actualités sociales hebdomadaires)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "tissot-sante-securite": {
    "nom": "Éditions Tissot (santé-sécurité au travail)",
@@ -130,10 +133,9 @@
  },
  "ia": {
   "active": true,
-  "traites": 2,
+  "traites": 1,
   "restants": 0,
-  "modele": "gemini-3.5-flash-lite",
-  "doublons_regroupes": 0
+  "modele": "gemini-3.5-flash-lite"
  },
- "nouveaux": 2
+ "nouveaux": 1
 }
