@@ -1,23 +1,21 @@
 {
- "derniere_execution": "2026-12-09T19:20:11+00:00",
+ "derniere_execution": "2026-12-10T01:34:27+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
-   "ok": true,
-   "lus": 10,
-   "nouveaux": 1
+   "ok": false,
+   "erreur": "le site a renvoyé une page web au lieu du flux (blocage anti-robots, souvent temporaire)"
   },
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
-   "ok": true,
-   "lus": 221,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "le site a renvoyé une page web au lieu du flux (blocage anti-robots, souvent temporaire)"
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 420,
-   "nouveaux": 0
+   "lus": 498,
+   "nouveaux": 1
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -67,14 +65,14 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 198,
+   "lus": 197,
    "nouveaux": 0
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "c2s": {
    "nom": "Complémentaire santé solidaire",
@@ -89,8 +87,9 @@
   },
   "cnsa": {
    "nom": "CNSA",
-   "ok": false,
-   "erreur": "le site a renvoyé une page web au lieu du flux (blocage anti-robots, souvent temporaire)"
+   "ok": true,
+   "lus": 20,
+   "nouveaux": 1
   },
   "presanse": {
    "nom": "Présanse (fédération des SPSTI)",
@@ -101,7 +100,7 @@
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
-   "lus": 183,
+   "lus": 189,
    "nouveaux": 0
   },
   "conseil-etat": {
@@ -120,7 +119,7 @@
    "nom": "ASH (Actualités sociales hebdomadaires)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "tissot-sante-securite": {
    "nom": "Éditions Tissot (santé-sécurité au travail)",
@@ -131,9 +130,10 @@
  },
  "ia": {
   "active": true,
-  "traites": 3,
+  "traites": 2,
   "restants": 0,
-  "modele": "gemini-3.5-flash-lite"
+  "modele": "gemini-3.5-flash-lite",
+  "doublons_regroupes": 0
  },
- "nouveaux": 3
+ "nouveaux": 2
 }

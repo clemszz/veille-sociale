@@ -1,5 +1,71 @@
 [
  {
+  "id": "b918d56f68144588",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222730",
+  "source": "jo",
+  "date": "2026-12-10",
+  "collecte": "2026-12-10T01:34:27+00:00",
+  "titre_officiel": "Décret n° 2026-1144 du 8 décembre 2026 relatif au recouvrement des pensions alimentaires mises en œuvre par les organismes débiteurs de prestations familiales",
+  "extrait": "Publics concernés : créanciers et débiteurs d'une pension alimentaire, Caisse nationale des allocations familiales, caisse centrale de la mutualité sociale agricole. Objet : le décret allonge l'échéancier de règlement des sommes dues au titre des pensions alimentaires impayées en tenant compte des capacités de paiement du débiteur et précise les conditions de levée de la procédure de recouvrement. Entrée en vigueur : le texte entre en vigueur le lendemain de sa publication. Application : le présent décret est pris en application de l'article 98 de la loi n° 2025-1403 du 30 décembre 2025 de financement de la sécurité sociale pour 2026.",
+  "themes": [
+   "aides_sociales",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "allocations familiales",
+   "financement de la sécurité sociale",
+   "pension alimentaire",
+   "prestations familiales"
+  ],
+  "score": 7,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "aides_sociales",
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Allongement de l'échéancier de règlement des pensions alimentaires impayées par les CAF et MSA",
+   "resume": "Ce décret allonge à soixante mois maximum l'échéancier de règlement des sommes dues au titre des pensions alimentaires impayées recouvrées par les organismes débiteurs de prestations familiales, en fonction des capacités de paiement du débiteur. Il entre en vigueur le lendemain de sa publication.",
+   "a_retenir": "Informer les salariés concernés par un recouvrement de pension alimentaire par la CAF ou la MSA que l'échéancier de remboursement peut désormais s'étaler jusqu'à soixante mois selon leurs capacités financières.",
+   "date_effet": "2026-12-11"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "cae17f82b291ca70",
+  "url": "https://www.cnsa.fr/actualites/tnd-ce-que-10-ans-de-recherche-nous-apprennent-sur-laccompagnement",
+  "source": "cnsa",
+  "date": "2026-12-09",
+  "collecte": "2026-12-10T01:34:27+00:00",
+  "titre_officiel": "TND : ce que 10 ans de recherche nous apprennent sur l'accompagnement",
+  "extrait": "La CNSA publie, en partenariat avec l’Institut pour la recherche en santé publique (IReSP), un livret présentant les synthèses des projets de recherche qu’elle a soutenus entre 2017 et 2025 sur les troubles du neurodéveloppement (TND). Destiné principalement aux représentants des personnes concernées, aux professionnels, aux décideurs publics et aux chercheurs, il rassemble les principaux résultats de ces travaux et fait émerger plusieurs pistes pour les recherches futures.",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "CNSA"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Actualité",
+   "titre": "Publication d'un livret de synthèse sur dix ans de recherche concernant les troubles du neurodéveloppement",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "98cd6c966b7c9b74",
   "url": "https://www.ash.tm.fr/insertion/pourquoi-lallocation-de-solidarite-specifique-constitue-un-frein-au-retour-a-lemploi-des-seniors-976064.php",
   "source": "ash",
