@@ -30,6 +30,70 @@
   }
  },
  {
+  "id": "e309e8b14ae5b9a3",
+  "url": "https://www.ameli.fr/assure/actualites/contre-les-idees-recues-et-les-fausses-informations-l-assurance-maladie-lance-ameli-demele",
+  "source": "ameli-assure",
+  "date": "2026-12-10",
+  "collecte": "2026-12-11T08:01:35+00:00",
+  "titre_officiel": "Contre les idées reçues et les fausses informations, l’Assurance Maladie lance « ameli démêle »",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "L'Assurance Maladie lance ameli démêle pour décrypter les idées reçues",
+   "resume": "L'Assurance Maladie lance ameli démêle, une nouvelle rubrique sur son site institutionnel pour décrypter les idées reçues sur ses missions et prestations. Accessible à compter du 10 décembre 2026, elle propose chaque mois des analyses factuelles sur des thèmes tels que les arrêts maladie et le remboursement des soins.",
+   "a_retenir": "",
+   "date_effet": "2026-12-10"
+  }
+ },
+ {
+  "id": "f3e9549040333e44",
+  "url": "https://www.lassuranceretraite.fr/portail-info/sites/pub/hors-menu/actualites-nationales/institutionnel/2026/formulaire-pension-reversion.html",
+  "source": "assurance-retraite",
+  "date": "2026-12-10",
+  "collecte": "2026-12-11T08:01:35+00:00",
+  "titre_officiel": "Pension de réversion : un formulaire papier prérempli pour simplifier l’accès aux droits",
+  "extrait": "",
+  "themes": [
+   "protection_sociale",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "accès aux droits",
+   "pension de réversion"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "aides_sociales"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Généralisation du formulaire papier prérempli pour la pension de réversion",
+   "resume": "L'Assurance retraite déploie un formulaire papier prérempli pour la demande de pension de réversion afin de simplifier les démarches des assurés éloignés du numérique. Ce dispositif, généralisé dans toutes les Carsat, permet de sécuriser l'instruction des dossiers et de limiter les erreurs.",
+   "a_retenir": "Orienter les assurés éligibles vers ce nouveau formulaire papier prérempli pour faciliter leurs démarches de pension de réversion s'ils n'utilisent pas le service en ligne.",
+   "date_effet": "2026-10-01"
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "a56733620e6974c9",
   "url": "https://www.ash.tm.fr/autonomie/a-lyon-une-convention-citoyenne-inedite-sur-les-handicaps-976068.php",
   "source": "ash",
