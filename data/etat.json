@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-11T08:01:35+00:00",
+ "derniere_execution": "2026-12-11T08:03:23+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -57,7 +57,7 @@
    "nom": "ameli.fr (assurés)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
@@ -68,8 +68,8 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 197,
-   "nouveaux": 1
+   "lus": 198,
+   "nouveaux": 0
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
@@ -133,10 +133,8 @@
  },
  "ia": {
   "active": true,
-  "traites": 2,
-  "restants": 0,
-  "modele": "gemini-3.5-flash-lite",
-  "doublons_regroupes": 0
+  "traites": 0,
+  "restants": 0
  },
- "nouveaux": 2
+ "nouveaux": 0
 }
