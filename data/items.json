@@ -1,5 +1,98 @@
 [
  {
+  "id": "cc07903721d3168d",
+  "url": "https://travail-emploi.gouv.fr/rapports-salaire-minimum-interprofessionnel-de-croissance-smic",
+  "source": "travail-emploi",
+  "date": "2026-12-11",
+  "collecte": "2026-12-11T22:19:08+00:00",
+  "titre_officiel": "Rapports | Salaire minimum interprofessionnel de croissance (SMIC)",
+  "extrait": "L'Article 24 de la loi n° 2008-1258 du 3 décembre 2008 en faveur des revenus du travail a créé le rapport annuel du groupe d'experts sur le SMIC ou Salaire minimum interprofessionnel de croissance.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "Smic"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Rapport annuel du groupe d'experts sur le SMIC",
+   "resume": "L'extrait mentionne l'existence légale du rapport annuel du groupe d'experts sur le SMIC sans apporter d'information concrète sur son contenu ou ses revalorisations.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "232f1a442e9067cb",
+  "url": "https://www.lassuranceretraite.fr/portail-info/sites/pub/hors-menu/actualites-nationales/institutionnel/2026/l-assurance-retraite-poursuit--1.html",
+  "source": "assurance-retraite",
+  "date": "2026-12-11",
+  "collecte": "2026-12-11T22:19:08+00:00",
+  "titre_officiel": "L’Assurance retraite poursuit son engagement en faveur d’un numérique responsable",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Engagement de l'Assurance retraite en faveur du numérique responsable",
+   "resume": "L'Assurance retraite communique sur sa démarche interne visant à réduire l'impact environnemental de ses outils numériques et à améliorer l'accessibilité de ses services.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "e2c300198bf2c74d",
+  "url": "https://www.ash.tm.fr/autonomie/minimum-vieillesse-77-des-allocataires-sont-des-personnes-isolees-976084.php",
+  "source": "ash",
+  "date": "2026-12-11",
+  "collecte": "2026-12-11T22:19:08+00:00",
+  "titre_officiel": "Minimum vieillesse : 77 % des allocataires sont des personnes isolées",
+  "extrait": "A partir des données récoltées au sujet des bénéficiaires du minimum vieillesse, une publication de la Drees, datée du 9 décembre 2026, dessine le profil des bénéficiaires, dont le nombre a augmenté de manière significative entre 2024 et 2025.",
+  "themes": [
+   "aides_sociales",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "minimum vieillesse"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 1,
+   "themes": [
+    "aides_sociales",
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Publication d'une étude sur les allocataires du minimum vieillesse",
+   "resume": "Une étude de la Drees publiée en décembre 2026 indique que 77 % des bénéficiaires du minimum vieillesse sont des personnes isolées, sur fond de hausse du nombre d'allocataires entre 2024 et 2025.",
+   "a_retenir": "Identifier les personnes âgées isolées en situation de précarité pour les orienter vers l'Aspa (minimum vieillesse).",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "bc65175a8792b11a",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233510",
   "source": "jo",
@@ -28,6 +121,39 @@
    "a_retenir": "",
    "date_effet": ""
   }
+ },
+ {
+  "id": "c5def14e1dcaa8c4",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18602?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-10",
+  "collecte": "2026-12-11T22:19:08+00:00",
+  "titre_officiel": "Pensions de retraite : le calendrier des paiements en 2027",
+  "extrait": "Ancien salarié, fonctionnaire, travailleur agricole... Vous voulez savoir quand sera versée votre pension de retraite en 2027 ? Retrouvez le calendrier des paiements des principales caisses de retraite.",
+  "themes": [
+   "protection_sociale",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "aides_sociales"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Calendrier des paiements des pensions de retraite pour l'année 2027",
+   "resume": "Ce document présente le calendrier officiel des versements mensuels des pensions de retraite pour l'année 2027 pour les principaux régimes (Cnav, Agirc-Arrco, MSA, fonctions publiques et Carsat Alsace-Moselle).",
+   "a_retenir": "Consulter le calendrier des versements pour informer les salariés proches de la retraite ou retraités sur les dates exactes de paiement de leur pension selon leur caisse.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
  },
  {
   "id": "e309e8b14ae5b9a3",
