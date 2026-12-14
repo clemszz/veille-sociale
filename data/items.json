@@ -1,5 +1,36 @@
 [
  {
+  "id": "0a4886f0d189ee3b",
+  "url": "https://www.agirc-arrco.fr/nous-connaitre/nos-actualites/le-calendrier-2027-de-versement-des-retraites-agirc-arrco-est-disponible/",
+  "source": "agirc-arrco",
+  "date": "2026-12-14",
+  "collecte": "2026-12-14T11:20:30+00:00",
+  "titre_officiel": "Le calendrier 2027 de versement des retraites Agirc-Arrco est disponible",
+  "extrait": "Les dates de paiement de la retraite complémentaire Agirc-Arrco pour l'année 2027 sont disponibles. Consultez le calendrier des versements.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Calendrier 2027 des versements de la retraite complémentaire Agirc-Arrco",
+   "resume": "Le calendrier officiel des dates de versement de la retraite complémentaire Agirc-Arrco pour l'année 2027 est désormais disponible pour consultation.",
+   "a_retenir": "Consulter le calendrier 2027 pour informer les salariés en fin de carrière sur les dates de versement de leur pension complémentaire.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "ee2a32ae209d136f",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241327",
   "source": "jo",
