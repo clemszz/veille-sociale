@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-13T20:16:04+00:00",
+ "derniere_execution": "2026-12-14T02:32:02+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -16,7 +16,7 @@
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 670,
+   "lus": 586,
    "nouveaux": 0
   },
   "vie-publique-lois": {
@@ -68,7 +68,7 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 199,
+   "lus": 200,
    "nouveaux": 0
   },
   "agirc-arrco": {
