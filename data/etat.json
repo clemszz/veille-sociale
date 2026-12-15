@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-14T23:14:38+00:00",
+ "derniere_execution": "2026-12-15T08:46:06+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -16,8 +16,8 @@
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 586,
-   "nouveaux": 0
+   "lus": 578,
+   "nouveaux": 1
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -68,7 +68,7 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 201,
+   "lus": 200,
    "nouveaux": 0
   },
   "agirc-arrco": {
@@ -92,7 +92,7 @@
    "nom": "CNSA",
    "ok": true,
    "lus": 20,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "presanse": {
    "nom": "Présanse (fédération des SPSTI)",
@@ -114,8 +114,9 @@
   },
   "defenseur-droits": {
    "nom": "Défenseur des droits",
-   "ok": false,
-   "erreur": "HTTPSConnectionPool(host='www.defenseurdesdroits.fr', port=443): Max retries exceeded with url: /rss/actualites (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.defenseurdesdroits.fr', port=443) at 0x7959735826f0>, 'Connection to www.defenseurdesdroits.fr timed out. (connect timeout=45)'))"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 0
   },
   "ash": {
    "nom": "ASH (Actualités sociales hebdomadaires)",
