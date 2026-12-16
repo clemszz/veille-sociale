@@ -61,6 +61,72 @@
   }
  },
  {
+  "id": "3a3829979e60cfa2",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19191?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-15",
+  "collecte": "2026-12-16T16:16:06+00:00",
+  "titre_officiel": "Pensions alimentaires : la réglementation sur le remboursement des impayés évolue",
+  "extrait": "En cas de non-versement d’une pension alimentaire, une procédure de recouvrement des impayés peut être mise en place, notamment par un service géré par la Caf et la MSA. Un décret du 8 décembre 2026 a allongé la durée possible de remboursement des pensions alimentaires impayées, qui sont recouvrées dans ce cadre.",
+  "themes": [
+   "aides_sociales",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "Caf",
+   "MSA",
+   "pension alimentaire"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "aides_sociales",
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Allongement de la durée maximale de remboursement des pensions alimentaires impayées",
+   "resume": "La durée maximale de l'échéancier de remboursement des pensions alimentaires impayées via l'Aripa (Caf ou MSA) passe de 24 à 60 mois. L'Aripa peut également recouvrer jusqu'à 5 ans d'impayés précédant la procédure. Ces nouvelles règles s'appliquent depuis le 11 décembre 2026.",
+   "a_retenir": "Orienter les salariés confrontés à des impayés de pension alimentaire vers l'Aripa pour bénéficier d'un étalement de la dette jusqu'à 60 mois.",
+   "date_effet": "2026-12-11"
+  },
+  "doublon_de": "b918d56f68144588",
+  "doublons_verifie": true
+ },
+ {
+  "id": "a0d7dc8e03c476e3",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18706?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-15",
+  "collecte": "2026-12-16T16:16:06+00:00",
+  "titre_officiel": "Ce qui change en janvier 2027",
+  "extrait": "Finances, logement, transports, prestations sociales, etc. Service Public fait le point sur les nouveautés qui interviennent au mois de janvier.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "prestations sociales"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Actualités réglementaires et mesures annoncées pour le mois de janvier 2027",
+   "resume": "Cet article présente de manière générale les différentes modifications légales et réglementaires intervenant au mois de janvier 2027 dans des domaines variés comme le logement, la consommation ou le social.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
   "id": "7ec0f83f82511dd0",
   "url": "https://www.ash.tm.fr/autonomie/handicap-52-des-femmes-entre-18-et-29-ans-avec-des-limitations-motrices-atteintes-de-violences-sexuelles-976122.php",
   "source": "ash",
@@ -157,6 +223,39 @@
    "a_retenir": "",
    "date_effet": "2026-12-16"
   }
+ },
+ {
+  "id": "888b9f09b5487705",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19183?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-14",
+  "collecte": "2026-12-16T16:16:06+00:00",
+  "titre_officiel": "Dossier médical partagé : quelles nouveautés depuis le 11 décembre 2026 ?",
+  "extrait": "Depuis le 11 décembre 2026, de nouvelles dispositions s'appliquent au dossier médical partagé (DMP). Elles concernent l'accès des médecins du travail aux données de santé, la confidentialité de certaines informations médicales et la transmission des documents à la sortie d'un établissement de santé. Service Public vous présente les principales nouveautés.",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "médecin du travail"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Nouvelles règles d'accès au Dossier médical partagé pour les médecins du travail",
+   "resume": "Depuis le 11 décembre 2026, le médecin du travail peut accéder aux données du DMP strictement nécessaires au suivi professionnel, sous réserve du consentement explicite préalable du salarié recueilli via Mon espace santé. Le salarié est informé au préalable de l'objectif, de la durée et de son droit de refus sans conséquence sur son suivi.",
+   "a_retenir": "Vérifier que le consentement exprès du salarié a bien été recueilli via Mon espace santé avant toute consultation du DMP par le médecin du travail.",
+   "date_effet": "2026-12-11"
+  },
+  "doublons_verifie": true
  },
  {
   "id": "18073fdd87bb18e4",
