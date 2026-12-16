@@ -1,5 +1,134 @@
 [
  {
+  "id": "4387e96b6779327f",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260043",
+  "source": "jo",
+  "date": "2026-12-16",
+  "collecte": "2026-12-16T01:29:05+00:00",
+  "titre_officiel": "Décret n° 2026-1179 du 15 décembre 2026 modifiant le taux de cotisation du régime de prestations maladie en espèces des professionnels libéraux et fixant pour 2026 les paramètres des régimes d'assurance vieillesse complémentaire et d'assurance invalidité-décès des professionnels libéraux et des artistes-auteurs",
+  "extrait": "Publics concernés : professions libérales et artistes-auteurs professionnels. Objet : le décret modifie les paramètres des régimes de retraite complémentaire et des régimes invalidité-décès des professionnels libéraux à compter du 1er janvier 2026, et le taux de cotisation du régime de prestations maladie en espèces des professionnels libéraux à compter du 1er janvier 2027. Il fixe également pour cette même année les paramètres du régime d'assurance vieillesse complémentaire des artistes-auteurs professionnels. Entrée en vigueur : les dispositions du décret s'appliquent aux cotisations dues au titre des périodes courant à compter du 1er janvier 2026, à l'exception de l'article 2 qui…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "invalidité",
+   "retraite"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Modification des cotisations sociales des professionnels libéraux et artistes-auteurs",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "6ec3669b19561872",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260995",
+  "source": "jo",
+  "date": "2026-12-16",
+  "collecte": "2026-12-16T01:29:05+00:00",
+  "titre_officiel": "Décision n° 2026-VP-63 du 11 décembre 2026 portant approbation du transfert, par voie de fusion-absorption, du portefeuille d'opérations d'une mutuelle",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "mutuelle"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Fusion-absorption de portefeuilles de mutuelles à La Réunion",
+   "resume": "Ce texte concerne le transfert de portefeuille d'une mutuelle locale à La Réunion, sans impact direct sur l'activité en métropole dans l'Hérault.",
+   "a_retenir": "",
+   "date_effet": "2026-12-31"
+  }
+ },
+ {
+  "id": "7ec0f83f82511dd0",
+  "url": "https://www.ash.tm.fr/autonomie/handicap-52-des-femmes-entre-18-et-29-ans-avec-des-limitations-motrices-atteintes-de-violences-sexuelles-976122.php",
+  "source": "ash",
+  "date": "2026-12-15",
+  "collecte": "2026-12-16T01:29:05+00:00",
+  "titre_officiel": "Handicap : 52 % des femmes entre 18 et 29 ans avec des limitations motrices victimes de violences sexuelles",
+  "extrait": "Type d'invalidité, tranche d'âge, vie en collectivité ou à domicile... La Drees vient de publier les données, issues de l’édition 2023, de son enquête Vécu et ressenti en matière de sécurité : elle analyse les différentes formes de violences auxquelles sont confrontées les personnes en situation de handicap et comment elles parviennent, ou non, à porter plainte.",
+  "themes": [
+   "handicap",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "handicap",
+   "invalidité"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 1,
+   "themes": [
+    "handicap",
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Publication d'une étude de la Drees sur les violences subies par les personnes handicapées",
+   "resume": "Une enquête de la Drees analyse l'exposition aux violences et le dépôt de plainte des personnes en situation de handicap, révélant notamment une forte prévalence pour les jeunes femmes ayant des limitations motrices.",
+   "a_retenir": "Intégrer cette dimension de vulnérabilité accrue dans l'écoute et l'accompagnement global des salariées en situation de handicap.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "04a4cbbfb056d109",
+  "url": "https://www.editions-tissot.fr/actualite/sante-securite/faute-inexcusable-un-revirement-majeur-sur-la-charge-de-la-preuve",
+  "source": "tissot-sante-securite",
+  "date": "2026-12-15",
+  "collecte": "2026-12-16T01:29:05+00:00",
+  "titre_officiel": "Faute inexcusable : un revirement majeur sur la charge de la preuve",
+  "extrait": "Jusqu’à présent, il appartenait, en principe, à la victime d’un accident du travail ou d’une maladie professionnelle de démontrer que son employeur avait ou aurait dû avoir conscience du danger auquel elle était exposée et qu’il n’avait pas pris les mesures nécessaires pour l’en préserver. Désormais, la charge de la preuve est répartie entre la victime et l’employeur. Un revirement de jurisprudence qui renforce l’importance de la traçabilité des actions de prévention.",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "maladie professionnelle"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Jurisprudence",
+   "titre": "Nouveau partage de la charge de la preuve en matière de faute inexcusable",
+   "resume": "La charge de la preuve en matière de faute inexcusable de l'employeur à la suite d'un accident du travail ou d'une maladie professionnelle n'incombe plus uniquement à la victime. Elle est désormais partagée entre le salarié et l'employeur, ce qui souligne l'importance pour ce dernier de tracer rigoureusement ses actions de prévention.",
+   "a_retenir": "Rappeler aux employeurs l'importance cruciale de tracer et documenter toutes les actions de prévention des risques professionnels mises en place.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "59a0cbaf498d5f43",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253393",
   "source": "jo",
