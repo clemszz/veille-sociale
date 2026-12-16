@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-16T05:04:57+00:00",
+ "derniere_execution": "2026-12-16T08:19:16+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -57,13 +57,13 @@
    "nom": "ameli.fr (assurés)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
@@ -114,8 +114,9 @@
   },
   "defenseur-droits": {
    "nom": "Défenseur des droits",
-   "ok": false,
-   "erreur": "HTTPSConnectionPool(host='www.defenseurdesdroits.fr', port=443): Max retries exceeded with url: /rss/actualites (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.defenseurdesdroits.fr', port=443) at 0x70ff02ad0e90>, 'Connection to www.defenseurdesdroits.fr timed out. (connect timeout=45)'))"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 0
   },
   "ash": {
    "nom": "ASH (Actualités sociales hebdomadaires)",
@@ -132,8 +133,9 @@
  },
  "ia": {
   "active": true,
-  "traites": 0,
-  "restants": 0
+  "traites": 2,
+  "restants": 0,
+  "modele": "gemini-3.5-flash-lite"
  },
- "nouveaux": 0
+ "nouveaux": 2
 }

@@ -159,6 +159,66 @@
   }
  },
  {
+  "id": "18073fdd87bb18e4",
+  "url": "https://www.ameli.fr/assure/actualites/l-assurance-maladie-lance-son-compte-instagram-pour-faciliter-le-quotidien-des-assures",
+  "source": "ameli-assure",
+  "date": "2026-12-14",
+  "collecte": "2026-12-16T08:19:16+00:00",
+  "titre_officiel": "L’Assurance Maladie lance son compte Instagram pour faciliter le quotidien des assurés",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Lancement du compte Instagram ameli et vous par l'Assurance Maladie",
+   "resume": "L'Assurance Maladie lance un nouveau compte Instagram nomme ameli et vous pour informer les assureurs sur leurs droits, la prevention et les demarches du quotidien. Ce compte propose des formats varies et complementaires aux autres canaux d'information existants.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "218797f08f3a3260",
+  "url": "https://www.ameli.fr/medecin/actualites/l-assurance-maladie-lance-son-compte-instagram-pour-mieux-informer-les-assures",
+  "source": "ameli-medecin",
+  "date": "2026-12-14",
+  "collecte": "2026-12-16T08:19:16+00:00",
+  "titre_officiel": "L’Assurance Maladie lance son compte Instagram pour mieux informer les assurés",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Lancement du compte Instagram ameli et vous pour informer les assurés",
+   "resume": "L'Assurance Maladie met en place un compte Instagram intitule ameli et vous afin d'accompagner les assureurs dans leurs demarches et leur acces aux soins. Ce canal constitue egalement une ressource vers laquelle les professionnels de santé peuvent orienter leurs patients.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "6b7deda966e95b9a",
   "url": "https://www.cnsa.fr/actualites/transformation-de-loffre-ph-la-cnsa-consacre-6-millions-deuros-la-formation-des",
   "source": "cnsa",
