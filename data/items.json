@@ -1,5 +1,35 @@
 [
  {
+  "id": "4e617034b632ac15",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279332",
+  "source": "jo",
+  "date": "2026-12-18",
+  "collecte": "2026-12-18T07:58:59+00:00",
+  "titre_officiel": "Décret n° 2026-1196 du 17 décembre 2026 portant relèvement du salaire minimum de croissance à Mayotte",
+  "extrait": "Publics concernés : employeurs et salariés de droit privé à Mayotte. Objet : fixation du montant du salaire minimum de croissance applicable à Mayotte au 1er janvier 2027. A compter du 1er janvier 2027, le décret porte, à Mayotte, le montant du SMIC brut horaire à 10,03 euros (augmentation de 3,30 %), soit 1521,22 euros mensuels sur la base de la durée légale du travail de 35 heures hebdomadaires. Entrée en vigueur : le texte entre en vigueur le 1er janvier 2027. Application : le texte est pris en application des articles L. 1521-1, L. 3231-4, L. 3231-6 et L. 3423-3 du code du travail.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "Smic"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Revalorisation du SMIC à Mayotte au 1er janvier 2027",
+   "resume": "Le décret fixe le nouveau montant horaire du SMIC brut à Mayotte à compter du 1er janvier 2027. Cette mesure concerne uniquement les employeurs et les salariés exerçant à Mayotte.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
   "id": "d5b0e50997420bdb",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272880",
   "source": "jo",
