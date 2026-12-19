@@ -1,5 +1,66 @@
 [
  {
+  "id": "90d5d8bb85c9bf82",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296060",
+  "source": "jo",
+  "date": "2026-12-19",
+  "collecte": "2026-12-19T10:57:29+00:00",
+  "titre_officiel": "Décret n° 2026-1210 du 16 décembre 2026 portant diverses dispositions relatives au financement des établissements de santé",
+  "extrait": "Publics concernés : établissements de santé, centres de santé gérés par des établissements de santé, caisses d'assurance maladie obligatoires, agences régionales de santé. Objet : le décret tire les conséquences réglementaires des dispositions adoptées en loi de financement de la sécurité sociale pour 2026 relatives au financement des établissements de santé et assure la mise en cohérence des textes réglementaires correspondants. D'une part, il actualise des références législatives en cohérence avec les dispositions issues de la loi de financement de la sécurité sociale pour 2026. D'autre part, il introduit des dispositions relatives à la transmission et à la valorisation des données…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie",
+   "financement de la sécurité sociale"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Décret relatif au financement des établissements de santé et à la dotation des urgences",
+   "resume": "Ce décret modifie les dispositions réglementaires concernant le financement des établissements de santé, la transmission des données d'activité aux agences régionales de santé et la dotation populationnelle des urgences.",
+   "a_retenir": "",
+   "date_effet": "2026-12-20"
+  }
+ },
+ {
+  "id": "ab92c3028a166351",
+  "url": "https://www.lassuranceretraite.fr/portail-info/sites/pub/hors-menu/actualites-nationales/institutionnel/2026/demarche-service-retraite.html",
+  "source": "assurance-retraite",
+  "date": "2026-12-18",
+  "collecte": "2026-12-19T10:57:29+00:00",
+  "titre_officiel": "L'Assurance retraite à l'écoute de ses assurés pour construire ses services de demain",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Bilan de la consultation nationale de l'Assurance retraite pour la future COG",
+   "resume": "L'Assurance retraite a publié les résultats d'une grande consultation auprès de ses assurés pour préparer ses orientations stratégiques pour la période 2028-2032, mettant en avant des attentes de simplification des démarches.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "28ecd4141ac1a845",
   "url": "https://www.presanse.fr/actualites/conventions-possibles-entre-spsti-et-structures-de-droit-public/",
   "source": "presanse",
@@ -125,6 +186,67 @@
    "resume": "Le décret fixe le nouveau montant horaire du SMIC brut à Mayotte à compter du 1er janvier 2027. Cette mesure concerne uniquement les employeurs et les salariés exerçant à Mayotte.",
    "a_retenir": "",
    "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "739dfa54a8a8f4d3",
+  "url": "https://www.vie-publique.fr/loi/301915-gratuite-des-parkings-des-hopitaux-publics-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "source": "vie-publique-lois",
+  "date": "2026-12-17",
+  "collecte": "2026-12-19T10:57:29+00:00",
+  "titre_officiel": "Proposition de loi visant à renforcer les garanties de gratuité et à encadrer les tarifs du stationnement dans les parkings des hôpitaux publics",
+  "extrait": "La proposition de loi propose d'imposer la gratuité des parkings des établissements publics de santé pour certains patients et proches aidants ainsi que le personnel hospitalier.",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "aidant",
+   "proche aidant"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Projet de loi / réforme",
+   "titre": "Proposition de loi sur la gratuité du stationnement dans les parkings des hôpitaux publics",
+   "resume": "Une proposition de loi vise à rendre gratuits les parkings des établissements publics de santé pour certains patients, proches aidants et personnels hospitaliers.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "b53a676810407d34",
+  "url": "https://www.vie-publique.fr/en-bref/305804-ia-en-sante-un-assistant-public-prevu-en-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "source": "vie-publique-actu",
+  "date": "2026-12-17",
+  "collecte": "2026-12-19T10:57:29+00:00",
+  "titre_officiel": "Une IA publique de conseil en santé prévue au printemps 2027",
+  "extrait": "Un rapport d'octobre 2026 pose les conditions à la mise en place d'un assistant public d'intelligence artificielle (IA) en santé dès 2027. Porté par l'assurance maladie et le ministère de la santé, l'outil permettrait d'apporter des réponses fiables aux questions de santé du grand public.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Projet d'un assistant public d'intelligence artificielle en santé pour 2027",
+   "resume": "Un rapport prévoit la mise en place d'un outil d'intelligence artificielle par l'assurance maladie et le ministère de la santé au printemps 2027 pour répondre aux questions de santé du grand public.",
+   "a_retenir": "",
+   "date_effet": ""
   }
  },
  {

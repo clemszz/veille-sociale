@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-18T16:50:21+00:00",
+ "derniere_execution": "2026-12-19T10:57:29+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -10,24 +10,26 @@
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 223,
+   "lus": 222,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 635,
-   "nouveaux": 0
+   "lus": 598,
+   "nouveaux": 1
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
-   "ok": false,
-   "erreur": "503 Server Error: Service Unavailable for url: https://www.vie-publique.fr/lois-feeds.xml"
+   "ok": true,
+   "lus": 100,
+   "nouveaux": 1
   },
   "vie-publique-actu": {
    "nom": "Vie-publique.fr (actualités)",
-   "ok": false,
-   "erreur": "503 Server Error: Service Unavailable for url: https://www.vie-publique.fr/actualites-feeds.xml"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 1
   },
   "travail-emploi": {
    "nom": "Ministère du Travail",
@@ -66,8 +68,8 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 200,
-   "nouveaux": 0
+   "lus": 201,
+   "nouveaux": 1
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
@@ -97,12 +99,12 @@
    "nom": "Présanse (fédération des SPSTI)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
-   "lus": 201,
+   "lus": 200,
    "nouveaux": 0
   },
   "conseil-etat": {
@@ -121,7 +123,7 @@
    "nom": "ASH (Actualités sociales hebdomadaires)",
    "ok": true,
    "lus": 10,
-   "nouveaux": 2
+   "nouveaux": 0
   },
   "tissot-sante-securite": {
    "nom": "Éditions Tissot (santé-sécurité au travail)",
@@ -132,9 +134,9 @@
  },
  "ia": {
   "active": true,
-  "traites": 3,
+  "traites": 4,
   "restants": 0,
   "modele": "gemini-3.5-flash-lite"
  },
- "nouveaux": 3
+ "nouveaux": 4
 }
