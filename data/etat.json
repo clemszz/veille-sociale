@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-19T15:57:01+00:00",
+ "derniere_execution": "2026-12-20T11:04:09+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -10,14 +10,14 @@
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 222,
+   "lus": 220,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 598,
-   "nouveaux": 0
+   "lus": 726,
+   "nouveaux": 5
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -104,7 +104,7 @@
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
-   "lus": 200,
+   "lus": 51,
    "nouveaux": 0
   },
   "conseil-etat": {
@@ -134,8 +134,9 @@
  },
  "ia": {
   "active": true,
-  "traites": 0,
-  "restants": 0
+  "traites": 5,
+  "restants": 0,
+  "modele": "gemini-3.5-flash-lite"
  },
- "nouveaux": 0
+ "nouveaux": 5
 }
