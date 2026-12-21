@@ -1,5 +1,40 @@
 [
  {
+  "id": "cc29f12cfdc42ac8",
+  "url": "https://www.editions-tissot.fr/actualite/sante-securite/absence-du-salarie-avant-la-visite-de-reprise-pouvez-vous-le-licencier",
+  "source": "tissot-sante-securite",
+  "date": "2026-12-21",
+  "collecte": "2026-12-21T07:59:21+00:00",
+  "titre_officiel": "Absence du salarié avant la visite de reprise : pouvez-vous le licencier ?",
+  "extrait": "À l’issue d’un arrêt de travail, un salarié peut être tenu de passer une visite de reprise auprès du médecin du travail. La gestion de son absence entre la fin de son arrêt et la réalisation de cet examen appelle toutefois à la vigilance, notamment sur le plan disciplinaire.",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "arrêt de travail",
+   "médecin du travail",
+   "visite de reprise"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Gestion de l'absence du salarié entre la fin de l'arrêt et la visite de reprise",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "Vérifier la situation du salarié et l'obligation de la visite de reprise auprès du médecin du travail après un arrêt de longue durée.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "df32decb7caea404",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055297934",
   "source": "jo",
