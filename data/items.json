@@ -1,5 +1,160 @@
 [
  {
+  "id": "0d875d8401726786",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108",
+  "source": "jo",
+  "date": "2026-12-22",
+  "collecte": "2026-12-22T07:48:17+00:00",
+  "titre_officiel": "Décret n° 2026-1214 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
+  "extrait": "Publics concernés : employeurs et groupements d'employeurs, entreprises de portage salarial, salariés. Objet : les articles 1 et 2 du décret modifient les conditions de délivrance du document relatif aux droits du salarié à l'assurance chômage. A ce titre, sauf en cas de dispositions spécifiques, comme celles qui sont applicables aux entreprises non concernées par la déclaration de fin de contrat, conformément aux dispositions du II de l'article R. 133-14 du code de la sécurité sociale, ce document ne sera plus remis par l'employeur au salarié à l'expiration ou à la rupture du contrat, mais sera mis à disposition, de façon dématérialisée, par France Travail. L'article 3 tire les…",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "assurance chômage",
+   "France Travail"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Décret",
+   "titre": "Dématérialisation et évolution de l'attestation employeur en document d'assurance chômage",
+   "resume": "L'attestation employeur remise au salarié lors de la fin de contrat est renommée document d'assurance chômage et sera désormais mise à disposition de manière dématérialisée par France Travail, sauf exceptions. Cette mesure vise à simplifier les formalités pour les employeurs à compter du 1er juillet 2027 pour ces dispositions.",
+   "a_retenir": "À partir de juillet 2027, informer les salariés que leur document d'assurance chômage ne sera plus systématiquement remis sous format papier par l'employeur mais mis à disposition par France Travail.",
+   "date_effet": "2027-07-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "2e2227141920b64c",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309139",
+  "source": "jo",
+  "date": "2026-12-22",
+  "collecte": "2026-12-22T07:48:17+00:00",
+  "titre_officiel": "Décret n° 2026-1215 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
+  "extrait": "Publics concernés : employeur, groupements d'employeurs et salariés. Objet : les articles 1 à 3 du décret tirent les conséquences de la modification de la dénomination de l'attestation d'emploi, qui devient le document d'assurance chômage, en procédant au toilettage du code du travail, du code de la sécurité sociale ainsi que du code rural et de la pêche maritime. L'article 4 tire les conséquences de la suppression de la procédure de déclaration préalable à la constitution d'un groupement d'employeurs. Entrée en vigueur : le texte entre en vigueur le lendemain de sa publication concomitamment avec les articles 1 et 3 du décret n° 2026-1214 du 21 décembre 2026 portant simplification et…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance chômage"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Mise en cohérence réglementaire suite au remplacement de l'attestation d'emploi",
+   "resume": "Ce décret procède au toilettage des codes du travail, de la sécurité sociale et rural pour remplacer les références à l'ancienne attestation d'emploi par la nouvelle dénomination de document d'assurance chômage. Il abroge également certaines formalités de déclaration préalable pour les groupements d'employeurs.",
+   "a_retenir": "",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "9efeb6c1c4695270",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310204",
+  "source": "jo",
+  "date": "2026-12-22",
+  "collecte": "2026-12-22T07:48:17+00:00",
+  "titre_officiel": "Avis relatif à l'extension d'un avenant à l'accord départemental sur la mise en place d'un régime d'assurance complémentaire frais de santé des salariés agricoles ne relevant pas des articles 2.1 et 2.2 de l'ANI pour la prévoyance des cadres, des exploitations agricoles, des entrepreneurs du territoire et des CUMA du Gers",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "prévoyance"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Avis d'extension d'un avenant sur la complémentaire santé agricole dans le Gers",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "e5c2a976052d782f",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310219",
+  "source": "jo",
+  "date": "2026-12-22",
+  "collecte": "2026-12-22T07:48:17+00:00",
+  "titre_officiel": "Avis relatif à l'extension d'un avenant à l'accord collectif instaurant une cotisation patronale destinée à financer un fonds de mutualisation de l'inaptitude en Loire-Atlantique",
+  "extrait": "",
+  "themes": [
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "inaptitude"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Avis d'extension d'un accord sur un fonds de mutualisation de l'inaptitude en Loire-Atlantique",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "c51eb5d7cc257acd",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310235",
+  "source": "jo",
+  "date": "2026-12-22",
+  "collecte": "2026-12-22T07:48:17+00:00",
+  "titre_officiel": "Avis relatif à l'extension d'un avenant à l'accord collectif de prévoyance interbranche du 9 septembre 1999",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "prévoyance"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Avis d'extension d'un avenant à un accord de prévoyance interbranche en Vendée",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "cc29f12cfdc42ac8",
   "url": "https://www.editions-tissot.fr/actualite/sante-securite/absence-du-salarie-avant-la-visite-de-reprise-pouvez-vous-le-licencier",
   "source": "tissot-sante-securite",
