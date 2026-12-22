@@ -1,5 +1,67 @@
 [
  {
+  "id": "c1276a7475e86bd2",
+  "url": "https://travail-emploi.gouv.fr/document-dassurance-chomage-ce-qui-change-pour-les-employeurs-et-les-salaries-en-2027",
+  "source": "travail-emploi",
+  "date": "2026-12-22",
+  "collecte": "2026-12-22T18:02:10+00:00",
+  "titre_officiel": "Document d’assurance chômage : ce qui change pour les employeurs et les salariés en 2027",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance chômage"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Extrait insuffisant sur les modifications de l'assurance chômage en 2027",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "89e1e72d05dc34d4",
+  "url": "https://www.cnsa.fr/actualites/protection-de-lenfance-et-handicap-mieux-accompagner-les-enfants-double-vulnerabilite",
+  "source": "cnsa",
+  "date": "2026-12-22",
+  "collecte": "2026-12-22T18:02:10+00:00",
+  "titre_officiel": "Protection de l’enfance et handicap : mieux accompagner les enfants à double vulnérabilité",
+  "extrait": "Alors que 25 % des enfants relevant de la protection de l’enfance seraient en situation de handicap, la CNSA accompagne la transformation de l’offre médico-sociale pour mieux répondre aux besoins de ces enfants à double vulnérabilité. Temps d’échanges avec les conseils départementaux et les MDPH, mobilisation autour du repérage, enveloppe dédiée de 50 millions d’euros : plusieurs leviers sont activés pour renforcer la coopération entre les acteurs.",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "CNSA",
+   "handicap",
+   "MDPH"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Actualité",
+   "titre": "Amélioration de l'accompagnement des enfants en situation de handicap en protection de l'enfance",
+   "resume": "La CNSA mobilise une enveloppe de 50 millions d'euros et renforce la coopération entre les MDPH et les conseils départementaux pour mieux accompagner les enfants confrontés à une double vulnérabilité. Ce dispositif cible spécifiquement la protection de l'enfance et le handicap des enfants.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "0d875d8401726786",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108",
   "source": "jo",
