@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-23T08:03:27+00:00",
+ "derniere_execution": "2026-12-23T09:06:00+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -16,8 +16,8 @@
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 512,
-   "nouveaux": 0
+   "lus": 669,
+   "nouveaux": 4
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -68,7 +68,7 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 202,
+   "lus": 201,
    "nouveaux": 0
   },
   "agirc-arrco": {
@@ -128,14 +128,15 @@
    "nom": "Éditions Tissot (santé-sécurité au travail)",
    "ok": true,
    "lus": 11,
-   "nouveaux": 1
+   "nouveaux": 0
   }
  },
  "ia": {
   "active": true,
-  "traites": 1,
+  "traites": 4,
   "restants": 0,
-  "modele": "gemini-3.5-flash-lite"
+  "modele": "gemini-3.5-flash-lite",
+  "doublons_regroupes": 0
  },
- "nouveaux": 1
+ "nouveaux": 4
 }
