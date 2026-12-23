@@ -1,5 +1,36 @@
 [
  {
+  "id": "44a346c349d4a2ee",
+  "url": "https://www.editions-tissot.fr/actualite/sante-securite/comment-faire-rechuter-un-salarie-en-burn-out-en-retour-darret-maladie",
+  "source": "tissot-sante-securite",
+  "date": "2026-12-23",
+  "collecte": "2026-12-23T08:03:27+00:00",
+  "titre_officiel": "Comment faire rechuter un salarié en burn-out en retour d’arrêt maladie ?",
+  "extrait": "Les retours d’arrêts maladie post-burnout sont un moment particulièrement délicat. Entre peur de mal faire, gêne et manque de formation sur le sujet, difficile de ne pas commettre d’impair. Sans compter que c’est à ce moment-là que les risques de rechute sont les plus élevés. Pour apaiser les nœuds au cerveau, voici un mode d’emploi simple et éprouvé pour transformer un retour d’arrêt maladie en rechute quasi garantie.",
+  "themes": [
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "arrêt maladie",
+   "burn-out"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Article d'opinion satirique sur la gestion du retour d'arrêt maladie après un burn-out",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "c1276a7475e86bd2",
   "url": "https://travail-emploi.gouv.fr/document-dassurance-chomage-ce-qui-change-pour-les-employeurs-et-les-salaries-en-2027",
   "source": "travail-emploi",

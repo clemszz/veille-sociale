@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-22T18:02:10+00:00",
+ "derniere_execution": "2026-12-23T08:03:27+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -10,13 +10,13 @@
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 221,
+   "lus": 220,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 656,
+   "lus": 512,
    "nouveaux": 0
   },
   "vie-publique-lois": {
@@ -35,7 +35,7 @@
    "nom": "Ministère du Travail",
    "ok": true,
    "lus": 50,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "solidarites": {
    "nom": "Ministère des Solidarités",
@@ -73,8 +73,9 @@
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
-   "ok": false,
-   "erreur": "500 Server Error: Internal Server Error for url: https://www.agirc-arrco.fr/feed/?post_type=post"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 0
   },
   "c2s": {
    "nom": "Complémentaire santé solidaire",
@@ -91,7 +92,7 @@
    "nom": "CNSA",
    "ok": true,
    "lus": 20,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "presanse": {
    "nom": "Présanse (fédération des SPSTI)",
@@ -102,7 +103,7 @@
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
-   "lus": 51,
+   "lus": 44,
    "nouveaux": 0
   },
   "conseil-etat": {
@@ -113,8 +114,9 @@
   },
   "defenseur-droits": {
    "nom": "Défenseur des droits",
-   "ok": false,
-   "erreur": "HTTPSConnectionPool(host='www.defenseurdesdroits.fr', port=443): Max retries exceeded with url: /rss/actualites (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.defenseurdesdroits.fr', port=443) at 0x7f822b33c2c0>, 'Connection to www.defenseurdesdroits.fr timed out. (connect timeout=45)'))"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 0
   },
   "ash": {
    "nom": "ASH (Actualités sociales hebdomadaires)",
@@ -126,14 +128,14 @@
    "nom": "Éditions Tissot (santé-sécurité au travail)",
    "ok": true,
    "lus": 11,
-   "nouveaux": 0
+   "nouveaux": 1
   }
  },
  "ia": {
   "active": true,
-  "traites": 2,
+  "traites": 1,
   "restants": 0,
   "modele": "gemini-3.5-flash-lite"
  },
- "nouveaux": 2
+ "nouveaux": 1
 }
