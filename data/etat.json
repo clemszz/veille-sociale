@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-24T17:49:22+00:00",
+ "derniere_execution": "2026-12-25T12:32:44+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -10,13 +10,13 @@
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 220,
+   "lus": 219,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 654,
+   "lus": 557,
    "nouveaux": 0
   },
   "vie-publique-lois": {
@@ -73,9 +73,8 @@
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
-   "ok": true,
-   "lus": 10,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "HTTPSConnectionPool(host='www.agirc-arrco.fr', port=443): Max retries exceeded with url: /feed/?post_type=post (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agirc-arrco.fr', port=443) at 0x7f5904972960>, 'Connection to www.agirc-arrco.fr timed out. (connect timeout=45)'))"
   },
   "c2s": {
    "nom": "Complémentaire santé solidaire",
@@ -114,9 +113,8 @@
   },
   "defenseur-droits": {
    "nom": "Défenseur des droits",
-   "ok": true,
-   "lus": 10,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "HTTPSConnectionPool(host='www.defenseurdesdroits.fr', port=443): Max retries exceeded with url: /rss/actualites (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.defenseurdesdroits.fr', port=443) at 0x7f5904970da0>, 'Connection to www.defenseurdesdroits.fr timed out. (connect timeout=45)'))"
   },
   "ash": {
    "nom": "ASH (Actualités sociales hebdomadaires)",
