@@ -1,5 +1,231 @@
 [
  {
+  "id": "2ba60904709e8595",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347349",
+  "source": "jo",
+  "date": "2026-12-27",
+  "collecte": "2026-12-27T11:59:51+00:00",
+  "titre_officiel": "Décret n° 2026-1254 du 25 décembre 2026 relatif au modèle et au contenu minimal de la convention prévue à l'article L. 146-9 du code de l'action sociale et des familles entre la maison départementale des personnes handicapées, l'opérateur France Travail et les organismes mentionnés à l'article L. 5214-3-1 du code du travail",
+  "extrait": "Publics concernés : personnes en situation de handicap ; maisons départementales des personnes handicapées ; opérateur France Travail ; organismes de placement spécialisés dans l'insertion professionnelle des personnes handicapées. Objet : le décret détermine le contenu minimal ainsi que le modèle-type de la convention conclue entre la maison départementale des personnes handicapées, l'opérateur France Travail et les organismes de placement spécialisés dans l'insertion professionnelle des personnes handicapées précisant les conditions dans lesquelles la commission des droits et de l'autonomie des personnes handicapées se prononce, en matière d'orientation vers les établissements ou les…",
+  "themes": [
+   "handicap",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "action sociale",
+   "France Travail",
+   "handicap",
+   "maison départementale des personnes handicapées"
+  ],
+  "score": 7,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "maintien_emploi"
+   ],
+   "type": "Décret",
+   "titre": "Modalités de la convention entre MDPH, France Travail et organismes spécialisés pour l'orientation",
+   "resume": "Ce décret fixe le modèle et le contenu minimal de la convention conclue entre la MDPH, France Travail et les organismes de placement spécialisés. Il encadre les propositions d'orientation formulées par ces acteurs auprès de la CDAPH pour les ESAT et les ESRP. Ce texte entre en vigueur le 1er janvier 2027.",
+   "a_retenir": "Informer les salariés concernés que les démarches d'orientation vers les ESAT et ESRP font l'objet d'une coordination renforcée entre la MDPH, France Travail et les organismes spécialisés.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "84f7178e8d6bc6ae",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347444",
+  "source": "jo",
+  "date": "2026-12-27",
+  "collecte": "2026-12-27T11:59:51+00:00",
+  "titre_officiel": "Arrêté du 21 décembre 2026 portant modification de l'arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970",
+  "extrait": "",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Arrêté",
+   "titre": "Modification des règles de cumul emploi-retraite pour le régime de l'Ircantec",
+   "resume": "Cet arrêté modifie les modalités de fonctionnement du régime de retraites complémentaire Ircantec afin d'harmoniser les règles de cumul d'une allocation de retraite avec l'exercice d'une activité professionnelle selon le code de la sécurité sociale.",
+   "a_retenir": "Vérifier les conditions de cumul emploi-retraite pour les assurés relevant du régime Ircantec lors de leurs projets de maintien ou de reprise d'activité.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "44c2400883ad7842",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347649",
+  "source": "jo",
+  "date": "2026-12-27",
+  "collecte": "2026-12-27T11:59:51+00:00",
+  "titre_officiel": "Décret n° 2026-1255 du 22 décembre 2026 opérationnalisant le nouveau cas de déblocage anticipé du PER introduit par l'article 4 de la loi n° 2026-492 du 12 juin 2026",
+  "extrait": "Publics concernés : détenteurs d'un contrat d'épargne retraite ; parents d'enfant handicapé. Objet : mise en œuvre du nouveau cas de déblocage anticipé des PER, introduit par la loi du 12 juin 2026. Ce décret opérationnalise le nouveau motif de déblocage anticipé du PER pour « affection grave, handicap ou accident d'une particulière gravité affectant l'enfant à charge du titulaire », introduit par la loi du 12 juin 2026. Entrée en vigueur : le décret entre en vigueur le lendemain de sa publication. Application : le présent décret est pris pour l'application de l'article 4 de la loi n° 2026-492 du 12 juin 2026.",
+  "themes": [
+   "handicap",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "handicap",
+   "retraite"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "handicap",
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Déblocage anticipé du PER en cas de handicap ou d'affection grave d'un enfant",
+   "resume": "Ce décret précise les conditions de mise en œuvre du nouveau cas de déblocage anticipé du plan d'épargne retraite (PER). Il est ouvert aux parents dont un enfant à charge est titulaire de la CMI invalidité ou bénéficie d'une prise en charge au titre d'une affection de longue durée (ALD).",
+   "a_retenir": "Vérifier si les salariés parents d'un enfant en situation de handicap ou atteint d'une ALD peuvent mobiliser leur épargne retraite de manière anticipée.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "fc421d1c5c62fb45",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347844",
+  "source": "jo",
+  "date": "2026-12-27",
+  "collecte": "2026-12-27T11:59:51+00:00",
+  "titre_officiel": "Arrêté du 18 décembre 2026 relatif aux données collectées dans le répertoire départemental unique du réseau France services agriculture",
+  "extrait": "",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "France Services"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Arrêté",
+   "titre": "Données collectées dans le répertoire du réseau France services agriculture",
+   "resume": "Cet arrêté définit la liste précise des données personnelles et professionnelles enregistrées dans le traitement automatisé du réseau France services agriculture pour l'accompagnement des exploitants.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "6844461438d08299",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347878",
+  "source": "jo",
+  "date": "2026-12-27",
+  "collecte": "2026-12-27T11:59:51+00:00",
+  "titre_officiel": "Arrêté du 23 décembre 2026 portant fixation au titre de l'année 2027 des taux de cotisations dues au régime de l'assurance obligatoire des salariés agricoles contre les accidents du travail et les maladies professionnelles et de la part des cotisations affectées à chaque catégorie de dépenses de ce régime",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "maladie professionnelle"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Taux de cotisations AT/MP des salariés agricoles pour l'année 2027",
+   "resume": "Cet arrêté fixe les taux de cotisations dus au régime de l'assurance obligatoire des salariés agricoles contre les accidents du travail et les maladies professionnelles pour l'année 2027.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "31c1d21d3168e7ea",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347984",
+  "source": "jo",
+  "date": "2026-12-27",
+  "collecte": "2026-12-27T11:59:51+00:00",
+  "titre_officiel": "Arrêté du 22 décembre 2026 fixant les soldes pour l'exercice 2025 et les acomptes pour l'exercice 2026 de la compensation en matière d'assurance contre les accidents du travail et les maladies professionnelles entre le régime général et le régime des salariés agricoles",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "maladie professionnelle"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Compensation AT/MP entre le régime général et le régime agricole",
+   "resume": "Cet arrêté détermine les soldes définitifs de l'exercice 2025 et les acomptes pour l'exercice 2026 concernant la compensation en matière d'accidents du travail et de maladies professionnelles entre le régime général et le régime des salariés agricoles.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "e4bcfedc43d5354c",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055348118",
+  "source": "jo",
+  "date": "2026-12-27",
+  "collecte": "2026-12-27T11:59:51+00:00",
+  "titre_officiel": "Arrêté du 22 décembre 2026 modifiant l'arrêté du 29 juillet 1987 relatif aux plafonds de ressources des bénéficiaires de la législation sur les habitations à loyer modéré et des nouvelles aides de l'Etat en secteur locatif",
+  "extrait": "Publics concernés : organismes d'habitations à loyer modéré (HLM), sociétés d'économie mixte (SEM) de construction et de gestion de logements sociaux, personnes bénéficiaires d'un logement locatif social. Objet : définition des plafonds de ressources annuelles pour l'attribution de logements locatifs sociaux, relèvement des plafonds de ressources annuelles pour l'attribution de logements construits en application du titre II de la loi du 13 juillet 1928 et n'appartenant pas aux OHLM, dits « immeubles à loyer moyen » de la loi de 1928, par alignement avec ceux du PLS. Entrée en vigueur : le texte entre en vigueur le 1er janvier 2027. Application : le présent arrêté est pris en application de…",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "HLM"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Arrêté",
+   "titre": "Revalorisation des plafonds de ressources pour l'attribution des logements sociaux HLM",
+   "resume": "Cet arrêté modifie et actualise les plafonds de ressources annuelles exigés pour l'attribution de logements locatifs sociaux et de logements en secteur locatif conventionné. Ces nouvelles limites s'appliquent à compter du 1er janvier 2027 pour l'accès au parc HLM.",
+   "a_retenir": "Vérifier le revenu fiscal de référence des salariés demandeurs de logement social au regard des nouveaux plafonds applicables dès janvier 2027.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "7234fb33f8ffc7a1",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346063",
   "source": "jo",
