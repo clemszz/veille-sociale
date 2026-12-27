@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-27T11:59:51+00:00",
+ "derniere_execution": "2026-12-27T17:26:17+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -17,7 +17,7 @@
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
    "lus": 632,
-   "nouveaux": 7
+   "nouveaux": 0
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -74,7 +74,7 @@
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
    "ok": false,
-   "erreur": "HTTPSConnectionPool(host='www.agirc-arrco.fr', port=443): Max retries exceeded with url: /feed/?post_type=post (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agirc-arrco.fr', port=443) at 0x7f6651bdffb0>, 'Connection to www.agirc-arrco.fr timed out. (connect timeout=45)'))"
+   "erreur": "HTTPSConnectionPool(host='www.agirc-arrco.fr', port=443): Max retries exceeded with url: /feed/?post_type=post (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agirc-arrco.fr', port=443) at 0x7f7fa4068380>, 'Connection to www.agirc-arrco.fr timed out. (connect timeout=45)'))"
   },
   "c2s": {
    "nom": "Complémentaire santé solidaire",
@@ -132,10 +132,8 @@
  },
  "ia": {
   "active": true,
-  "traites": 7,
-  "restants": 0,
-  "modele": "gemini-3.5-flash-lite",
-  "doublons_regroupes": 0
+  "traites": 0,
+  "restants": 0
  },
- "nouveaux": 7
+ "nouveaux": 0
 }
