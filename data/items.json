@@ -1,5 +1,105 @@
 [
  {
+  "id": "a31f13f5885a3177",
+  "url": "https://travail-emploi.gouv.fr/la-rupture-conventionnelle-du-contrat-de-travail-duree-indeterminee",
+  "source": "travail-emploi",
+  "date": "2026-12-28",
+  "collecte": "2026-12-28T14:45:23+00:00",
+  "titre_officiel": "La rupture conventionnelle du contrat de travail à durée indéterminée",
+  "extrait": "Dans les conditions fixées par les articles L. 1237-11 à L. 1237-16 du Code du travail, l'employeur et le salarié peuvent convenir d'un commun accord des conditions de la rupture du contrat de travail à durée indéterminée (CDI) qui les lie. Cette rupture conventionnelle du contrat de travail obéit à une procédure spécifique : entretien(s) entre les deux parties, homologation de la convention… Elle est entourée d'un certain nombre de garanties pour le salarié et lui ouvre droit, dans les conditions de droit commun (activité préalable suffisante, recherche active d'emploi), au bénéfice de l'allocation d'assurance chômage. À l’occasion de cette rupture conventionnelle, le salarié perçoit une «…",
+  "themes": [
+   "maintien_emploi",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance chômage"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 1,
+   "themes": [
+    "maintien_emploi",
+    "protection_sociale"
+   ],
+   "type": "Actualité",
+   "titre": "Conditions et garanties de la rupture conventionnelle du contrat de travail en CDI",
+   "resume": "L'employeur et le salarié peuvent convenir d'un commun accord de la rupture du contrat de travail à durée indéterminée. Cette procédure encadrée ouvre droit, sous conditions, à l'allocation d'assurance chômage et au versement d'une indemnité spécifique.",
+   "a_retenir": "Vérifier que les conditions d'ouverture des droits au chômage et le versement de l'indemnité spécifique sont respectés lors d'une rupture conventionnelle.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "0d8ffa198a15b361",
+  "url": "https://travail-emploi.gouv.fr/le-depart-volontaire-la-retraite",
+  "source": "travail-emploi",
+  "date": "2026-12-28",
+  "collecte": "2026-12-28T14:45:23+00:00",
+  "titre_officiel": "Le départ volontaire à la retraite",
+  "extrait": "Un salarié peut décider de rompre son contrat de travail à durée indéterminée pour bénéficier d’une pension de vieillesse. Il doit alors respecter un préavis et bénéficie d’une indemnité spécifique de départ à la retraite, dont le montant, à défaut de dispositions conventionnelles plus favorables, est fixé par la loi.",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 1,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Modalités du départ volontaire à la retraite pour le salarié",
+   "resume": "Le salarié peut rompre son CDI pour prendre sa retraite en respectant un préavis. Il perçoit dans ce cadre une indemnité spécifique de départ à la retraite fixée par la loi ou par la convention collective si elle est plus favorable.",
+   "a_retenir": "Penser à vérifier les dispositions conventionnelles applicables pour le calcul de l'indemnité de départ à la retraite.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "8c31254a5ad359ab",
+  "url": "https://travail-emploi.gouv.fr/les-documents-remis-aux-salaries-lors-de-la-rupture-du-contrat-de-travail",
+  "source": "travail-emploi",
+  "date": "2026-12-28",
+  "collecte": "2026-12-28T14:45:23+00:00",
+  "titre_officiel": "Les documents remis aux salariés lors de la rupture du contrat de travail",
+  "extrait": "À la rupture du contrat de travail, quelle qu’en soit l’origine (licenciement, démission, rupture conventionnelle du contrat de travail à durée indéterminée, etc.), l’employeur remet obligatoirement au salarié : un certificat de travail qui atteste, notamment, de l'emploi occupé par le salarié dans l'entreprise; un reçu pour solde de tout compte; une attestation pour France Travail (nouvel opérateur du service public de l’emploi, qui remplace Pôle emploi depuis le 1er janvier 2024) indispensable pour faire valoir éventuellement les droits à l'allocation chômage.",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "allocation chômage",
+   "France Travail"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 1,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Obligations de l'employeur concernant la remise des documents de fin de contrat",
+   "resume": "À la fin de tout contrat de travail, l'employeur doit obligatoirement remettre au salarié un certificat de travail, un reçu pour solde de tout compte et une attestation pour France Travail. Ces documents sont indispensables pour faire valoir les droits sociaux et l'accès aux allocations chômage.",
+   "a_retenir": "S'assurer que le salarié dispose bien de son attestation France Travail et de ses documents de fin de contrat pour ses démarches d'accès aux droits.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "2ba60904709e8595",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347349",
   "source": "jo",

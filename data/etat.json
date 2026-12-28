@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-27T17:26:17+00:00",
+ "derniere_execution": "2026-12-28T14:45:23+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -16,7 +16,7 @@
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 632,
+   "lus": 508,
    "nouveaux": 0
   },
   "vie-publique-lois": {
@@ -35,7 +35,7 @@
    "nom": "Ministère du Travail",
    "ok": true,
    "lus": 50,
-   "nouveaux": 0
+   "nouveaux": 3
   },
   "solidarites": {
    "nom": "Ministère des Solidarités",
@@ -73,8 +73,9 @@
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
-   "ok": false,
-   "erreur": "HTTPSConnectionPool(host='www.agirc-arrco.fr', port=443): Max retries exceeded with url: /feed/?post_type=post (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agirc-arrco.fr', port=443) at 0x7f7fa4068380>, 'Connection to www.agirc-arrco.fr timed out. (connect timeout=45)'))"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 0
   },
   "c2s": {
    "nom": "Complémentaire santé solidaire",
@@ -84,8 +85,9 @@
   },
   "agefiph": {
    "nom": "Agefiph",
-   "ok": false,
-   "erreur": "403 Client Error: Forbidden for url: https://www.agefiph.fr/rss.xml"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 0
   },
   "cnsa": {
    "nom": "CNSA",
@@ -132,8 +134,10 @@
  },
  "ia": {
   "active": true,
-  "traites": 0,
-  "restants": 0
+  "traites": 3,
+  "restants": 0,
+  "modele": "gemini-3.5-flash-lite",
+  "doublons_regroupes": 0
  },
- "nouveaux": 0
+ "nouveaux": 3
 }
