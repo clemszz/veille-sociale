@@ -596,6 +596,39 @@
   }
  },
  {
+  "id": "f56aaa9d978d7f50",
+  "url": "https://entreprendre.service-public.gouv.fr/actualites/A19205?xtor=RSS-111",
+  "source": "sp-particuliers",
+  "date": "2026-12-28",
+  "collecte": "2026-12-29T18:56:06+00:00",
+  "titre_officiel": "Attestation France Travail : simplification des modalités de remise au salarié",
+  "extrait": "Simplification des formalités. À compter du 1 er juillet 2027, l’employeur ne sera, en principe, plus tenu de remettre l’attestation France Travail aux salariés dont le contrat de travail prend fin.",
+  "themes": [
+   "protection_sociale",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "France Travail"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "aides_sociales"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Evolution des modalites de remise de l'attestation France Travail",
+   "resume": "A compter du 1er juillet 2027, l'employeur ne sera plus tenu de remettre directement l'attestation France Travail au salarié, le document (devenu document d'assurance chômage en mars 2027) étant mis à disposition par voie électronique via le portail mesdroitssociaux.gouv.fr. Entre le 22 décembre 2026 et le 30 juin 2027, l'employeur doit encore la remettre directement mais sans exigence de signature. Des exceptions subsistent en cas d'absence de signalement DSN ou de données incomplètes.",
+   "a_retenir": "Informer les salariés en fin de contrat qu'à partir de juillet 2027, leur attestation France Travail sera directement accessible en ligne sur le portail mesdroitssociaux.gouv.fr.",
+   "date_effet": "2026-12-22"
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "a31f13f5885a3177",
   "url": "https://travail-emploi.gouv.fr/la-rupture-conventionnelle-du-contrat-de-travail-duree-indeterminee",
   "source": "travail-emploi",
