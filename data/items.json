@@ -1,5 +1,601 @@
 [
  {
+  "id": "cf956330d72cd319",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055363871",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1263 du 21 décembre 2026 relatif à la durée minimale des bilans de compétences et à l'usage de fonds non susceptibles d'être utilisés sur les comptes personnels de formation",
+  "extrait": "Publics concernés : organismes de formation, stagiaires de la formation professionnelle, titulaires de compte personnel de formation, Caisse des dépôts et consignations. Objet : le décret fixe le nombre minimum d'heures constitutif d'un bilan de compétences et vise également à permettre la remontée à France compétences des co-financements non consommés par le titulaire de compte personnel de formation lorsque ce dernier fait valoir ses droits à la retraite ou est décédé. Entrée en vigueur : le texte entre en vigueur au lendemain de sa publication. Application : le texte est pris en application des articles L. 6313-8 et L. 6333-8 du code du travail.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Fixation de la durée minimale des bilans de compétences et reversement des fonds CPF non utilisés",
+   "resume": "Ce décret fixe à treize heures la durée minimale d'un bilan de compétences et encadre la part des prestations non directes. Il prévoit également le reversement à la Caisse des dépôts des abondements CPF non consommés en cas de départ à la retraite ou de décès du titulaire.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "cc06bd0b35aeba91",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055363893",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1264 du 26 décembre 2026 relatif aux modalités de suspension du versement des allocations attribuées aux personnes à la recherche d'un emploi et de recouvrement des prestations indûment versées par l'opérateur France Travail",
+  "extrait": "Publics concernés : demandeurs d'emploi, opérateur France Travail. Objet : le décret définit les modalités de non-cumul entre l'allocation de solidarité spécifique et les revenus issus d'activités illicites, ainsi que les modalités de désignation par le directeur général de l'opérateur France Travail des agents, placés sous son autorité, autorisés à délivrer les mesures de contraintes mentionnées à l'article L. 5426-8-2 du code du travail et de mettre en œuvre les mesures conservatoires ou d'exécution forcée qui s'y rattachent, dont les saisies administratives à tiers détenteur. Il définit, par ailleurs, les modalités de la suspension conservatoire des revenus de remplacement susceptible…",
+  "themes": [
+   "aides_sociales",
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "allocation de solidarité spécifique",
+   "France Travail"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "aides_sociales",
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Modalités de suspension des allocations chômage et de lutte contre les fraudes par France Travail",
+   "resume": "Le décret précise les conditions de suspension conservatoire des allocations de chômage en cas de suspicion de fraude et fixe les règles de notification et de garanties pour les demandeurs d'emploi. Il garantit que la suspension ne peut priver le ménage du montant forfaitaire du RSA.",
+   "a_retenir": "Vérifier que les salariés en démarche d'accès aux droits ou en transition conservent le bénéfice du RSA en cas de suspension de leurs allocations chômage.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "10b3839d13c62ccf",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055363922",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1265 du 26 décembre 2026 relatif au référent handicap",
+  "extrait": "Publics concernés : entreprises, référents handicap, travailleurs handicapés. Objet : le décret précise les obligations de l'employeur concernant les modalités de mise en œuvre des missions du référent handicap désigné dans toute entreprise employant au moins 250 salariés, notamment ses moyens et l'articulation de ses missions avec les autres acteurs intervenant auprès des salariés en situation de handicap, ainsi que sa contribution auprès des acteurs du dialogue social dans l'entreprise. Entrée en vigueur : le texte entre en vigueur le 1er janvier 2027. Application : le présent décret est pris en application des articles L. 5213-6-1 et L. 5213-2 du code du travail.",
+  "themes": [
+   "maintien_emploi",
+   "handicap"
+  ],
+  "mots_cles": [
+   "handicap",
+   "travailleur handicapé"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "maintien_emploi",
+    "handicap"
+   ],
+   "type": "Décret",
+   "titre": "Précisions sur les missions, les moyens et l'articulation du référent handicap en entreprise",
+   "resume": "Le décret précise les obligations de l'employeur dans les entreprises d'au moins 250 salariés concernant la lettre de mission, les moyens et les attributions du référent handicap. Il formalise notamment son articulation avec le service de prévention et de santé au travail pour le maintien dans l'emploi.",
+   "a_retenir": "Identifier le référent handicap dans les entreprises de plus de 250 salariés et s'appuyer sur sa lettre de mission pour coordonner les actions de maintien dans l'emploi.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "d60e3e82b3e58a86",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055363981",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1268 du 26 décembre 2026 relatif à l'extinction progressive de la liste des emplois exigeant des conditions d'aptitudes particulières",
+  "extrait": "Publics concernés : employeurs, travailleurs handicapés. Objet : le texte prévoit l'extinction progressive de la déduction du montant de la contribution annuelle à l'obligation d'emploi des travailleurs handicapés concernant les emplois exigeant des conditions d'aptitude particulières dont le calcul est défini à l'article D. 5212-24 du code du travail et la liste des emplois fixée à l'article D. 5212-25 du même code. Elle conduit à l'extinction complète du dispositif au 1er janvier 2032, date à laquelle la liste des emplois exigeant des conditions d'aptitude particulières est supprimée. Entrée en vigueur : le texte entre en vigueur le 1er janvier 2027. Application : le décret est pris en…",
+  "themes": [
+   "handicap",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "handicap",
+   "obligation d'emploi",
+   "travailleur handicapé"
+  ],
+  "score": 3,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "maintien_emploi"
+   ],
+   "type": "Décret",
+   "titre": "Extinction progressive de la déduction de contribution AGEFIPH pour les emplois à aptitudes particulières",
+   "resume": "Ce texte organise la suppression graduelle, d'ici au 1er janvier 2032, de la déduction de la contribution annuelle à l'obligation d'emploi des travailleurs handicapés pour les emplois exigeant des conditions d'aptitude particulières. Le montant de la déduction est réduit de manière dégressive chaque année de 2027 à 2031.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "e3f50c400786b6f7",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364041",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Arrêté du 24 décembre 2026 portant approbation des modifications apportées aux règlements d'assurance vieillesse complémentaire et d'assurance invalidité-décès de la section professionnelle des notaires (CPRN)",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "invalidité"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Modifications des règlements d'assurance vieillesse complémentaire et invalidité-décès de la section professionnelle des notaires",
+   "resume": "Cet arrêté approuve les modifications apportées aux régimes d'assurance vieillesse complémentaire et d'invalidité-décès de la section professionnelle des notaires, notamment en matière de soutenabilité financière. Ces dispositions entrent en vigueur le 1er janvier 2027.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "4e20a748ba01b017",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364056",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Arrêté du 24 décembre 2026 portant approbation des modifications apportées aux règlements d'assurance vieillesse complémentaire et d'assurance invalidité-décès de la section professionnelle des pharmaciens (CAVP)",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "invalidité"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Modifications des règlements d'assurance vieillesse complémentaire et invalidité-décès de la section professionnelle des pharmaciens",
+   "resume": "Cet arrêté approuve les modifications des régimes de retraite complémentaire et d'invalidité-décès des pharmaciens en fixant de nouveaux critères de soutenabilité financière. Ces dispositions s'appliquent à compter du 1er janvier 2027.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "0fc776d6bc44df69",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364071",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Arrêté du 24 décembre 2026 portant approbation des modifications apportées aux règlements d'assurance vieillesse complémentaire et d'assurance invalidité-décès de la section professionnelle des agents généraux d'assurance (CAVAMAC)",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "invalidité"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Modifications des règlements de retraite complémentaire et invalidité-décès des agents généraux d'assurance",
+   "resume": "Cet arrêté approuve les nouvelles règles de pilotage et de soutenabilité financière pour les régimes de retraite complémentaire et d'invalidité-décès des agents généraux d'assurance. Les dispositions entrent en vigueur le 1er janvier 2027.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "9ae64681aad6c980",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364085",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Arrêté du 24 décembre 2026 portant approbation des modifications apportées aux règlements d'assurance vieillesse complémentaire et d'assurance invalidité-décès de la section professionnelle des auxiliaires médicaux (CARPIMKO)",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "invalidité"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Modifications des règlements d'assurance invalidité-décès et vieillesse complémentaire de la CARPIMKO",
+   "resume": "Cet arrêté approuve les modifications des régimes de protection sociale des auxiliaires médicaux, introduisant de nouvelles règles de gestion des réserves et de suivi actuariel. Ces dispositions entrent en vigueur le 1er janvier 2027.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "1c4da08ae205c856",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364100",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Arrêté du 24 décembre 2026 portant approbation des modifications apportées aux règlements d'assurance vieillesse complémentaire et d'assurance invalidité-décès de la section professionnelle des chirurgiens-dentistes et sages-femmes (CARCDSF)",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "invalidité"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Modification des règlements de retraite complémentaire et invalidité-décès de la CARCDSF",
+   "resume": "Cet arrêté approuve des modifications apportées aux régimes d'assurance vieillesse complémentaire et invalidité-décès des chirurgiens-dentistes et sages-femmes, instaurant notamment des critères de soutenabilité financière à compter du 1er janvier 2027.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "76fe33318ceb8df0",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364116",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Arrêté du 24 décembre 2026 portant approbation des modifications apportées aux règlements d'assurance vieillesse complémentaire et d'assurance invalidité-décès de la section professionnelle des officiers ministériels (CAVOM)",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "invalidité"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Modification des règlements de retraite complémentaire et invalidité-décès de la CAVOM",
+   "resume": "Cet arrêté approuve les modifications des régimes d'assurance vieillesse complémentaire et invalidité-décès des officiers ministériels, introduisant un critère de soutenabilité des réserves financières à compter du 1er janvier 2027.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "271e593378640a2c",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364268",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1271 du 26 décembre 2026 portant création d'une mission d'aide à l'intervention de l'avocat relative au dépôt de plainte et à l'audition de la victime pour des infractions commises au sein du couple ou de la famille",
+  "extrait": "Publics concernés : justiciables, juridictions judiciaires, bureaux d'aide juridictionnelle, commissariats de police, gendarmeries, avocats, caisses des règlements pécuniaires des avocats, Union nationale des caisses des règlements pécuniaires des avocats. Objet : en application de la loi n° 2026-651 du 23 juillet 2026 sur la justice criminelle et le respect des victimes, ce décret vise à créer une mission pour rétribuer les avocats intervenant auprès des personnes déposant plainte pour une infraction commise par le conjoint de la victime, par son concubin ou par le partenaire lié à elle par un pacte civil de solidarité, ou commise sur un mineur de quinze ans par un ascendant ou une…",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "aide juridictionnelle"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Décret",
+   "titre": "Création d'une aide à l'intervention de l'avocat pour les victimes de violences intrafamiliales",
+   "resume": "Ce décret crée une mission d'aide rétribuant l'avocat assistant une victime lors du dépôt de plainte ou de son audition pour des infractions commises au sein du couple ou de la famille, ou sur un mineur de quinze ans. Cette aide forfaitaire s'applique à compter du 1er janvier 2027.",
+   "a_retenir": "Informer les salariés victimes de violences intrafamiliales qu'ils peuvent bénéficier d'une prise en charge de l'intervention de leur avocat lors du dépôt de plainte.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "b8e6e84c2c0155f7",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364336",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1272 du 26 décembre 2026 relatif à la simplification des modalités de saisine et de tenue des commissions de surendettement",
+  "extrait": "Publics concernés : la Banque de France, les commissions de surendettement, les créanciers et les débiteurs. Objet : le décret modernise les procédures des commissions de surendettement en sécurisant et accélérant les échanges grâce à l'élargissement du champ des acteurs concernés par les transmissions dématérialisées. Il renforce ainsi l'efficacité des dispositifs de traitement du surendettement. Il simplifie également le fonctionnement des commissions. Entrée en vigueur : le décret entre en vigueur le lendemain de sa publication au Journal officiel de la République française. Application : le décret est pris en application de l'article L. 761-1 du code de la consommation.",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "surendettement"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Décret",
+   "titre": "Simplification des modalités de saisine et de fonctionnement des commissions de surendettement",
+   "resume": "Ce décret modernise les procédures des commissions de surendettement en favorisant les transmissions dématérialisées et en permettant au président de la commission de déléguer ses pouvoirs en urgence pour certains actes. Il facilite notamment l'accès au microcrédit social pour l'amélioration de la situation professionnelle du débiteur.",
+   "a_retenir": "Vérifier la possibilité pour les salariés en situation de surendettement de saisir rapidement la commission par voie électronique et d'accélérer les démarches de microcrédit social.",
+   "date_effet": "2026-12-30"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "1e20077be8f4e109",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364542",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1276 du 26 décembre 2026 relatif à la mise en place du réseau France services agriculture à Mayotte et à la transmission du bilan des chambres d'agriculture en Guadeloupe, en Guyane, en Martinique, à La Réunion et à Mayotte",
+  "extrait": "Publics concernés : chambre de l'agriculture, de la pêche et de l'aquaculture de Mayotte, chambres d'agriculture de Guadeloupe, de Guyane, de Martinique et de La Réunion. Objet : le décret abroge le 1° de l'article R. 571-6 du code rural et de la pêche maritime pour rendre applicable à Mayotte l'article D. 511-4 du même code, qui définit la mission de service public des chambres départementales d'agriculture en matière d'installation et de transmission des exploitations agricoles, dans le cadre du réseau France services agriculture. Il procède, dans deux nouveaux articles D. 571-7 A et D. 571-16-1, à une adaptation de pure forme de ces dispositions pour tenir compte de l'absence de chambre…",
+  "themes": [
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "France Services"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "maintien_emploi"
+   ],
+   "type": "Décret",
+   "titre": "Mise en place du réseau France services agriculture dans les outre-mer",
+   "resume": "Ce décret adapte les dispositions relatives aux missions des chambres d'agriculture dans le cadre du réseau France services agriculture pour Mayotte et les départements d'outre-mer. Il entre en vigueur le 1er janvier 2027.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "cf11ff8e7a1027b3",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364698",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1282 du 26 décembre 2026 relatif à la plateforme de référencement et de prise en charge des malades chroniques de la covid-19",
+  "extrait": "Publics concernés : les personnes présentant des symptômes persistants à la suite d'une infection par la covid-19 et souhaitant se faire référencer ; les professionnels de santé et, en particulier, les médecins traitants, les unités de soins post-covid ; la Caisse nationale de l'assurance maladie. Objet : le décret précise les modalités de mise en œuvre de la plateforme prévue à l'article 1er de la loi n° 2022-53 du 24 janvier 2022 visant à la création d'une plateforme de référencement et de prise en charge des malades chroniques de la covid-19. Il précise également les modalités de référencement volontaire des personnes concernées et les conditions de traitement des déclarations…",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "assurance maladie"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Décret",
+   "titre": "Création d'une plateforme de référencement et de prise en charge du covid long",
+   "resume": "Ce décret met en place une plateforme internet gratuite accessible via l'espace numérique de santé et Santé.fr pour permettre aux personnes souffrant de symptômes persistants du covid-19 de se faire référencer, de remplir un auto-questionnaire et d'être orientées dans leur parcours de soins.",
+   "a_retenir": "Orienter les salariés souffrant d'un covid long vers la plateforme numérique dédiée pour faciliter leur parcours de soins et leur prise en charge.",
+   "date_effet": "2026-12-30"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "4fad44364f045b21",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364762",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1285 du 26 décembre 2026 relatif aux modalités de récupération du trop-perçu au titre des soins délivrés par les étudiants en quatrième année du diplôme d'études spécialisées de médecine générale en stage au sein d'un centre de santé",
+  "extrait": "Publics concernés : centres de santé accueillant des docteurs juniors en quatrième année du diplôme d'études spécialisées de médecine générale. Objet : le décret précise la procédure de régularisation des rétrocessions de la part obligatoire versée par l'Assurance maladie aux centres de santé au titre des actes réalisés par les docteurs juniors dans le cadre de leur stage de quatrième année de diplôme d'études spécialisées de médecine générale. Entrée en vigueur : le texte entre en vigueur le lendemain de sa publication. Application : le présent décret est pris pour l'application de l'article 60 de la loi n° 2025-1403 du 30 décembre 2025 de financement de la sécurité sociale pour 2026.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie",
+   "financement de la sécurité sociale"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Modalités de récupération des trop-perçus pour les centres de santé accueillant des docteurs juniors",
+   "resume": "Ce décret précise la procédure applicable par l'Assurance maladie pour recouvrer les trop-perçus de prestations versés aux centres de santé au titre des soins réalisés par les étudiants en quatrième année de médecine générale en stage.",
+   "a_retenir": "",
+   "date_effet": "2026-12-30"
+  }
+ },
+ {
+  "id": "74e0e19545409195",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364778",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1286 du 26 décembre 2026 relatif aux règles applicables aux prescriptions des médecins non conventionnés",
+  "extrait": "Publics concernés : médecins libéraux non conventionnés, les pharmaciens d'officine et les auxiliaires médicaux. Objet : le décret précise les modalités de prise en charge des prescriptions des médecins libéraux non conventionnés, ainsi que les obligations pesant sur ces derniers pour garantir la parfaite information du patient et de l'exécutant de la prescription. Entrée en vigueur : le texte entre en vigueur le 1er janvier 2027. Application : le présent décret est pris pour l'application de l'article 76 de la loi n° 2026-1403 du 30 décembre 2025 de financement de la sécurité sociale pour 2026.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "financement de la sécurité sociale"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Nouvelles règles de mention sur les ordonnances des médecins non conventionnés",
+   "resume": "Ce décret impose aux médecins libéraux non conventionnés de porter des mentions obligatoires spécifiques sur leurs ordonnances concernant le non-remboursement des actes ou la gratuité pour eux-mêmes et leurs proches. En cas de manquement, une procédure de recouvrement est engagée. Le texte s'applique à compter du 1er janvier 2027.",
+   "a_retenir": "Vérifier que les ordonnances émises par des médecins non conventionnés comportent les mentions obligatoires de non-remboursement pour éviter des difficultés de prise en charge.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "6c19438d30bd025c",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364790",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1287 du 26 décembre 2026 relatif aux titres de séjour requis pour le bénéfice des prestations familiales et de l'allocation aux adultes handicapés",
+  "extrait": "Publics concernés : personnes étrangères ressortissantes d'Etats autres que les Etats membres de l'Union européenne, les Etats parties à l'accord sur l'Espace économique européen ou membres de la Confédération suisse, sollicitant le bénéfice ou la poursuite du bénéfice des prestations familiales ou de l'allocation aux adultes handicapés, organisme débiteur des prestations familiales. Objet : le décret actualise la liste des titres et documents permettant aux étrangers non ressortissants d'un Etat membre de l'Union européenne, d'un autre Etat partie à l'accord sur l'Espace économique européen ou de la Confédération suisse, ainsi qu'à leurs enfants, de justifier de la régularité de leur…",
+  "themes": [
+   "handicap",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "allocation aux adultes handicapés",
+   "handicap",
+   "prestations familiales"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "aides_sociales"
+   ],
+   "type": "Décret",
+   "titre": "Actualisation des titres de séjour requis pour l'AAH et les prestations familiales",
+   "resume": "Ce décret actualise la liste des titres et documents permettant aux ressortissants étrangers hors UE, EEE ou Suisse de justifier de la régularité de leur séjour en France pour bénéficier de l'allocation aux adultes handicapés et des prestations familiales. Il intègre notamment les suites de décisions de justice européennes et nationales. Le texte entre en vigueur le lendemain de sa publication.",
+   "a_retenir": "Vérifier la validité et la nature du titre de séjour parmi la liste mise à jour lors de l'accompagnement d'un usager étranger pour l'accès à l'AAH.",
+   "date_effet": "2026-12-30"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "93c15895b15872c3",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364994",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Décret n° 2026-1291 du 26 décembre 2026 relatif à la durée des privilèges de la sécurité sociale",
+  "extrait": "Publics concernés : organismes de recouvrement du régime général et du régime agricole, caisses primaires d'assurance maladie, institutions de retraite complémentaire, cotisants du régime général et du régime agricole. Objet : définir la durée du privilège des organismes de sécurité sociale sur les créances qu'ils détiennent. Entrée en vigueur : le texte entre en vigueur le lendemain de sa publication. Il s'applique aux créances exigibles à compter de cette même date à l'exception des créances devenues exigibles par un organisme de recouvrement à une date comprise entre le 1er juillet 2026 et la date de publication du présent décret qui demeurent elles soumises à la durée de privilège d'un…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie",
+   "retraite"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Durée des privilèges de la sécurité sociale pour le recouvrement des créances",
+   "resume": "Ce décret fixe à quatre ans la durée du privilège des organismes de sécurité sociale sur les créances qu'ils détiennent, et précise les règles applicables en cas de saisie ou de plan d'apurement. Il concerne les organismes de recouvrement et les cotisants.",
+   "a_retenir": "",
+   "date_effet": "2026-12-30"
+  }
+ },
+ {
+  "id": "38683af540197ba3",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055365111",
+  "source": "jo",
+  "date": "2026-12-29",
+  "collecte": "2026-12-29T13:52:59+00:00",
+  "titre_officiel": "Arrêté du 24 décembre 2026 pris pour l'application de l'article 4-1 du décret n° 2006-21 du 6 janvier 2006 relatif à l'action sociale au bénéfice des personnels de l'Etat",
+  "extrait": "",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "action sociale"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Arrêté",
+   "titre": "Action sociale interministérielle au bénéfice des personnels de l'Etat pour 2027",
+   "resume": "Cet arrêté fixe pour l'année 2027 la liste des établissements publics et groupes d'établissements de l'Etat concernés par des dérogations en matière d'action sociale, ainsi que les prestations ouvertes à leurs agents.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
   "id": "a31f13f5885a3177",
   "url": "https://travail-emploi.gouv.fr/la-rupture-conventionnelle-du-contrat-de-travail-duree-indeterminee",
   "source": "travail-emploi",
