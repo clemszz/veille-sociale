@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-30T13:05:07+00:00",
+ "derniere_execution": "2026-12-30T18:32:44+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -17,7 +17,7 @@
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
    "lus": 469,
-   "nouveaux": 13
+   "nouveaux": 0
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
@@ -66,14 +66,13 @@
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 203,
-   "nouveaux": 0
+   "lus": 205,
+   "nouveaux": 1
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
-   "ok": true,
-   "lus": 10,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "HTTPSConnectionPool(host='www.agirc-arrco.fr', port=443): Max retries exceeded with url: /feed/?post_type=post (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agirc-arrco.fr', port=443) at 0x7fc93743d700>, 'Connection to www.agirc-arrco.fr timed out. (connect timeout=45)'))"
   },
   "c2s": {
    "nom": "Complémentaire santé solidaire",
@@ -90,7 +89,7 @@
    "nom": "CNSA",
    "ok": true,
    "lus": 20,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "presanse": {
    "nom": "Présanse (fédération des SPSTI)",
@@ -131,10 +130,10 @@
  },
  "ia": {
   "active": true,
-  "traites": 14,
+  "traites": 1,
   "restants": 0,
   "modele": "gemini-3.5-flash-lite",
   "doublons_regroupes": 0
  },
- "nouveaux": 14
+ "nouveaux": 1
 }

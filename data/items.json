@@ -440,6 +440,40 @@
   "doublons_verifie": true
  },
  {
+  "id": "7b98fc325c9a7228",
+  "url": "https://www.lassuranceretraite.fr/portail-info/sites/pub/hors-menu/actualites-nationales/retraite/2026/votre-retraite-en-2027-revaloris.html",
+  "source": "assurance-retraite",
+  "date": "2026-12-29",
+  "collecte": "2026-12-30T18:32:44+00:00",
+  "titre_officiel": "Votre retraite en 2027 : revalorisation et prélèvements sociaux",
+  "extrait": "",
+  "themes": [
+   "protection_sociale",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "retraite",
+   "revalorisation"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "aides_sociales"
+   ],
+   "type": "Revalorisation / barème",
+   "titre": "Revalorisation de 1,8 % des pensions de retraite de base et prestations associées au 1er janvier 2027",
+   "resume": "Au 1er janvier 2027, la retraite de base est revalorisée de 1,8 %. D'autres prestations comme l'Aspa, la retraite de réversion et l'allocation veuvage sont également revalorisées, tandis que les taux des prélèvements sociaux restent inchangés.",
+   "a_retenir": "Informer les assurés proches de la retraite ou retraités de la revalorisation de 1,8 % de leur pension de base et des prestations associées dès le 1er janvier 2027.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "cf956330d72cd319",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055363871",
   "source": "jo",
