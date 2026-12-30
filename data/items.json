@@ -1,5 +1,445 @@
 [
  {
+  "id": "c9ddcdfb6692d54b",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055377178",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Arrêté du 29 décembre 2026 modifiant l'arrêté du 22 septembre 2026 fixant le nombre d'emplois offerts au titre de l'année 2026, aux fonctionnaires bénéficiaires de l'obligation d'emploi des travailleurs handicapés pour l'accès au corps interministériel des attachés d'administration de l'Etat",
+  "extrait": "",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "handicap",
+   "obligation d'emploi",
+   "travailleur handicapé"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Arrêté",
+   "titre": "Nombre d'emplois offerts aux bénéficiaires de l'obligation d'emploi pour les attachés de l'Etat",
+   "resume": "Cet arrêté fixe à un le nombre d'emplois offerts au titre de l'année 2026 aux fonctionnaires bénéficiaires de l'obligation d'emploi des travailleurs handicapés pour l'accès au corps interministériel des attachés d'administration de l'Etat.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "fad77f3549036479",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055377195",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Décret n° 2026-1303 du 28 décembre 2026 relatif à la simplification de la procédure de reconnaissance des accidents du travail et des maladies professionnelles",
+  "extrait": "Publics concernés : assurés sociaux du régime général et du régime des salariés agricoles, non-salariés des professions agricoles, assurés des régimes spéciaux relevant des comités régionaux de reconnaissance des maladies professionnelles, organismes d'assurance maladie. Objet : le décret modifie la procédure complémentaire de reconnaissance des maladies professionnelles en déterminant les modalités générales d'une nouvelle procédure propre aux dossiers instruits par les organismes d'assurance maladie ne remplissant pas la seule condition de délai de prise en charge mentionnée dans les tableaux de maladies professionnelles. Ces déclarations seront désormais examinées par un binôme de…",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "assurance maladie",
+   "maladie professionnelle"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Décret",
+   "titre": "Simplification de la reconnaissance des accidents du travail et des maladies professionnelles",
+   "resume": "Ce décret modifie la procédure de reconnaissance des maladies professionnelles en confiant l'examen des dossiers ne remplissant pas la seule condition de délai à un binôme de médecins-conseils. Il simplifie également l'utilisation des données de la DSN pour le calcul de la part professionnelle de la rente et allège la feuille d'accident du travail.",
+   "a_retenir": "Informer les salariés concernés que les dossiers de maladie professionnelle ne respectant que le délai de prise en charge sont désormais instruits par un binôme de médecins-conseils.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "77508a284b298da4",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055377212",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Décret n° 2026-1304 du 28 décembre 2026 modifiant la procédure complémentaire de reconnaissance des maladies professionnelles",
+  "extrait": "Publics concernés : assurés sociaux du régime général et du régime des salariés agricoles, non-salariés des professions agricoles, assurés des régimes spéciaux relevant des comités régionaux de reconnaissance des maladies professionnelles du régime général, organismes d'assurance maladie. Objet : le décret modifie la procédure complémentaire de reconnaissance des maladies professionnelles en déterminant les modalités générales d'une nouvelle procédure propre aux dossiers instruits par les organismes d'assurance-maladie ne remplissant pas la seule condition de délai de prise en charge mentionnée dans les tableaux de maladies professionnelles. Ces dossiers seront désormais examinés par un…",
+  "themes": [
+   "protection_sociale",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "assurance maladie",
+   "maladie professionnelle"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 3,
+   "themes": [
+    "protection_sociale",
+    "maintien_emploi"
+   ],
+   "type": "Décret",
+   "titre": "Modification de la procédure complémentaire de reconnaissance des maladies professionnelles",
+   "resume": "Ce décret précise les modalités d'examen par un binôme de médecins-conseils de l'assurance maladie pour les dossiers de maladies professionnelles ne remplissant pas la seule condition de délai de prise en charge. Il s'applique aux dossiers dont le délai d'instruction commence à compter du 1er janvier 2027.",
+   "a_retenir": "Vérifier que les dossiers de maladies professionnelles hors délai de prise en charge font l'objet de cette nouvelle instruction par binôme médical.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "5ab18428a483480a",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055377240",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Décret n° 2026-1305 du 28 décembre 2026 relatif au comité de suivi des retraites",
+  "extrait": "Publics concernés : membres du jury citoyen du comité de suivi des retraites. Objet : le décret prévoit l'allongement de la durée du mandat des jurés de trois à quatre ans et ouvre la possibilité de diversifier les acteurs chargés de la formation des jurés. Entrée en vigueur : les dispositions du décret s'appliquent à compter du premier renouvellement du jury citoyen intervenant après sa publication. Application : le présent décret est pris en application de l'article L. 114-4 du code de la sécurité sociale.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Allongement du mandat des jurés du comité de suivi des retraites",
+   "resume": "Ce décret porte de trois à quatre ans la durée du mandat des membres du jury citoyen du comité de suivi des retraites et assouplit les modalités de leur formation. Ces dispositions s'appliquent dès le premier renouvellement suivant la publication.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "e7d6236a9633d1c7",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055377845",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Décret n° 2026-1313 du 26 décembre 2026 modifiant les modalités de mise en œuvre du chèque énergie",
+  "extrait": "Publics concernés : personnes en situation de précarité, fournisseurs d'énergie, gestionnaires de réseaux publics de distribution d'électricité, gestionnaires de logements-foyers, gestionnaires d'établissements d'hébergement pour personnes âgées dépendantes, organismes exerçant des activités d'intermédiation locative. Objet : modification des modalités de mise en œuvre du chèque énergie. Entrée en vigueur : le texte entre en vigueur au lendemain de sa publication. Application : le chèque énergie est une aide attribuée aux ménages modestes en fonction de leurs revenus et de leur composition pour le paiement de leurs factures d'énergie de leur logement. L'article 173 de la loi n° 2025-127 du…",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "chèque énergie",
+   "précarité"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Décret",
+   "titre": "Modification des modalités de mise en œuvre du chèque énergie",
+   "resume": "Ce décret modifie les modalités d'attribution et de gestion du chèque énergie afin d'améliorer l'identification automatique des bénéficiaires et de simplifier le dispositif pour les résidents en logements-foyers et résidences sociales.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "bbb7bcd011394069",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055377878",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Décret n° 2026-1315 du 28 décembre 2026 modifiant les règles relatives aux formalités d'entreprises",
+  "extrait": "Publics concernés : entreprises soumises à l'immatriculation au registre du commerce et des sociétés (RCS) ou au Registre national des entreprises (RNE). Institut national de la propriété industrielle (INPI). Greffes des tribunaux de commerce et des tribunaux judiciaires. Direction de l'information légale et administrative. Supports habilités à recevoir des annonces légales. Caisses de mutualité sociale agricole. Unions de recouvrement des cotisations de sécurité sociale et d'allocations familiales. Caisses générales de sécurité sociale. Direction générale des finances publiques. Chambres de métiers et de l'artisanat (CMA). Administrations et organismes destinataires des données déclarées.…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "allocations familiales"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Modification des règles relatives aux formalités d'entreprises et au guichet unique",
+   "resume": "Ce décret ajuste diverses formalités administratives liées à l'immatriculation, aux modifications d'adresse et aux radiations des entreprises auprès du registre national des entreprises et du guichet unique.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "f9718ad5cc9bbe81",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055378890",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Arrêté du 29 décembre 2026 relatif à la prise en charge par l'assurance maladie de la dermopigmentation de la plaque aréolo-mamelonnaire à visée reconstructrice réalisée par un professionnel exerçant une activité de tatouage",
+  "extrait": "",
+  "themes": [
+   "protection_sociale",
+   "handicap"
+  ],
+  "mots_cles": [
+   "assurance maladie"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "handicap"
+   ],
+   "type": "Arrêté",
+   "titre": "Prise en charge par l'assurance maladie de la dermopigmentation réparatrice mammaire",
+   "resume": "Cet arrêté fixe les conditions de prise en charge intégrale par l'assurance maladie de la dermopigmentation de la plaque aréolo-mamelonnaire à visée reconstructrice après un cancer du sein, lorsqu'elle est réalisée par un tatoueur conventionné dans le cadre du parcours de soins.",
+   "a_retenir": "Informer les salariées en parcours de reconstruction post-cancer du sein que la dermopigmentation réparatrice réalisée par un professionnel conventionné peut être prise en charge à 100 % sans avance de frais.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "bee22f56cf54b1b7",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055379188",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Décret n° 2026-1326 du 28 décembre 2026 fixant le taux de cotisation au fonds de financement de l'allocation différentielle de fin de mandat",
+  "extrait": "Publics concernés : élus locaux, collectivités territoriales et leurs établissements publics. Objet : le décret augmente de 0,2 à 0,8 % le taux de la cotisation annuelle obligatoire que les collectivités territoriales et les établissements publics de coopération intercommunale à fiscalité propre, dont le nombre d'habitants est supérieur à 1 000 habitants, doivent verser au fonds d'allocation des élus en fin de mandat. Ce fonds est géré par la Caisse des dépôts et consignations jusqu'au 31 décembre 2026, puis par l'opérateur France Travail à compter du 1er janvier 2027. L'article L. 1621-2 du code général des collectivités territoriales prévoit que le taux de cette cotisation est fixé compte…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "France Travail"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Hausse du taux de cotisation au fonds de l'allocation différentielle de fin de mandat des élus",
+   "resume": "Ce décret augmente le taux de la cotisation obligatoire versée par les collectivités locales pour financer l'allocation de fin de mandat des élus locaux et formalise le transfert de la gestion du dispositif à France Travail.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "45511d1add7b4eb9",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055379210",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Arrêté du 23 décembre 2026 modifiant l'arrêté du 3 août 2026 constatant le montant du droit à compensation résultant pour les régions, les collectivités de Corse et de Saint-Martin, les collectivités territoriales de Martinique et de Guyane et le département-région de Mayotte de l'application du décret n° 2022-477 du 4 avril 2022 relatif à la revalorisation de la rémunération des stagiaires de la…",
+  "extrait": "",
+  "themes": [
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "revalorisation"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "maintien_emploi"
+   ],
+   "type": "Arrêté",
+   "titre": "Revalorisation du droit à compensation de la rémunération des stagiaires de la formation professionnelle",
+   "resume": "Cet arrêté modifie les montants du droit à compensation versé aux régions pour financer la revalorisation de la rémunération des stagiaires de la formation professionnelle. Il s'agit d'une disposition budgétaire et financière entre l'Etat et les collectivités territoriales sans impact direct sur l'accompagnement des salariés.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "d386d6c0e9e940fd",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055379303",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Arrêté du 23 décembre 2026 constatant le montant du droit à compensation résultant pour la collectivité de Corse du transfert par l'Etat au 1er janvier 2026 de la compétence de tutelle sur l'établissement public du commerce et de l'industrie de Corse en application de la loi n° 2025-640 du 15 juillet 2025 portant création de l'établissement public de commerce et de l'industrie de la collectivité…",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "tutelle"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Arrêté",
+   "titre": "Montant du droit à compensation de la tutelle sur l'établissement consulaire de Corse",
+   "resume": "Cet arrêté fixe le montant définitif du droit à compensation des charges transférées à la collectivité de Corse concernant la tutelle sur l'établissement public du commerce et de l'industrie de Corse. Cette mesure institutionnelle et locale est sans lien avec le droit du travail ou la protection sociale.",
+   "a_retenir": "",
+   "date_effet": "2026-01-01"
+  }
+ },
+ {
+  "id": "179322278177711a",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055379606",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Arrêté du 28 septembre 2026 portant renouvellement de l'agrément de la société anonyme d'habitations à loyer modéré (SA d'HLM) VIVEST",
+  "extrait": "",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "HLM"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Arrêté",
+   "titre": "Renouvellement de l'agrément de la société d'HLM VIVEST dans le Grand-Est",
+   "resume": "Cet arrêté renouvelle l'agrément de la SA d'HLM VIVEST pour exercer son activité de logement social dans la région Grand-Est. Cette mesure géographique et administrative est sans rapport avec le département de l'Hérault et l'exercice professionnel de l'assistante sociale.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "7d32ce9752f3fc9a",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055379610",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Arrêté du 24 novembre 2026 portant renouvellement de l'agrément de la société anonyme d'habitations à loyer modéré (SA d'HLM) HABILIANS",
+  "extrait": "",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "HLM"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Arrêté",
+   "titre": "Renouvellement de l'agrément de la société d'HLM HABILIANS dans les Hauts-de-France",
+   "resume": "Cet arrêté renouvelle l'agrément de la SA d'HLM HABILIANS pour exercer son activité de logement social dans la région Hauts-de-France. Cette mesure géographique ne concerne pas le champ d'intervention de l'assistante sociale en Occitanie.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "7d1284f0a797dc39",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055379614",
+  "source": "jo",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Arrêté du 28 décembre 2026 définissant les modalités de calcul des redevances ou des loyers maximaux fixés dans les conventions d'aide personnalisée au logement à l'issue de certains travaux de rénovation lourde des logements",
+  "extrait": "",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "aide personnalisée au logement"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Arrêté",
+   "titre": "Modalités de calcul des loyers maximaux en APL après rénovation lourde en 2027",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "f9cffd18da8ca3c9",
+  "url": "https://www.cnsa.fr/actualites/cartes-invalidite-priorite-et-stationnement-les-anciennes-cartes-restent-tolerees-au",
+  "source": "cnsa",
+  "date": "2026-12-30",
+  "collecte": "2026-12-30T13:05:07+00:00",
+  "titre_officiel": "Cartes invalidité, priorité et stationnement : les anciennes cartes restent tolérées au-delà du 1er janvier 2027",
+  "extrait": "Depuis 2017, la carte mobilité inclusion (CMI) remplace progressivement les anciennes cartes papier d’invalidité, de priorité et de stationnement, dont la validité devait prendre fin le 31 décembre 2026. Pour éviter toute rupture de droits, le Gouvernement a annoncé qu'elles continueraient d’être reconnues après le 1er janvier 2027.",
+  "themes": [
+   "handicap",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "carte mobilité inclusion",
+   "CMI",
+   "invalidité"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "handicap",
+    "aides_sociales"
+   ],
+   "type": "Démarche / info pratique",
+   "titre": "Prolongation de la validité des anciennes cartes papier d'invalidité, priorité et stationnement",
+   "resume": "Les anciennes cartes papier d'invalidité, de priorité et de stationnement continuent d'être reconnues au-delà du 1er janvier 2027 en attendant leur remplacement progressif par la carte mobilité inclusion (CMI). Cette mesure évite toute rupture de droits pour les bénéficiaires concernés.",
+   "a_retenir": "Informer les salariés concernés que leurs anciennes cartes papier restent valables après le 1er janvier 2027 et qu'aucune rupture de droits n'est à craindre dans l'attente de la CMI.",
+   "date_effet": "2027-01-01"
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "cf956330d72cd319",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055363871",
   "source": "jo",
