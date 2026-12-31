@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-31T13:25:32+00:00",
+ "derniere_execution": "2026-12-31T18:52:36+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -10,20 +10,20 @@
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 219,
+   "lus": 220,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
    "lus": 681,
-   "nouveaux": 8
+   "nouveaux": 0
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 2
+   "nouveaux": 0
   },
   "vie-publique-actu": {
    "nom": "Vie-publique.fr (actualités)",
@@ -35,7 +35,7 @@
    "nom": "Ministère du Travail",
    "ok": true,
    "lus": 50,
-   "nouveaux": 1
+   "nouveaux": 2
   },
   "solidarites": {
    "nom": "Ministère des Solidarités",
@@ -71,9 +71,8 @@
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
-   "ok": true,
-   "lus": 10,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "HTTPSConnectionPool(host='www.agirc-arrco.fr', port=443): Max retries exceeded with url: /feed/?post_type=post (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agirc-arrco.fr', port=443) at 0x7fe133fc6a50>, 'Connection to www.agirc-arrco.fr timed out. (connect timeout=45)'))"
   },
   "c2s": {
    "nom": "Complémentaire santé solidaire",
@@ -112,8 +111,9 @@
   },
   "defenseur-droits": {
    "nom": "Défenseur des droits",
-   "ok": false,
-   "erreur": "HTTPSConnectionPool(host='www.defenseurdesdroits.fr', port=443): Max retries exceeded with url: /rss/actualites (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.defenseurdesdroits.fr', port=443) at 0x7fd48c964830>, 'Connection to www.defenseurdesdroits.fr timed out. (connect timeout=45)'))"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 0
   },
   "ash": {
    "nom": "ASH (Actualités sociales hebdomadaires)",
@@ -130,10 +130,10 @@
  },
  "ia": {
   "active": true,
-  "traites": 11,
+  "traites": 2,
   "restants": 0,
   "modele": "gemini-3.5-flash-lite",
   "doublons_regroupes": 0
  },
- "nouveaux": 11
+ "nouveaux": 2
 }
