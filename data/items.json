@@ -1,5 +1,352 @@
 [
  {
+  "id": "8777805534d323e4",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939",
+  "source": "jo",
+  "date": "2026-12-31",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "LOI n° 2026-1331 du 30 décembre 2026 de financement de la sécurité sociale pour 2027 (1)",
+  "extrait": "",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "financement de la sécurité sociale"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Loi",
+   "titre": "Loi de financement de la sécurité sociale pour 2027",
+   "resume": "Ce texte fixe les orientations financières générales et les objectifs de dépenses des différentes branches de la sécurité sociale pour l'année 2027. Il s'agit d'une loi de programmation budgétaire sans impact direct sur les démarches quotidiennes d'accompagnement des salariés.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "98b167908987fa08",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401065",
+  "source": "jo",
+  "date": "2026-12-31",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "Décret n° 2026-1333 du 16 décembre 2026 portant prorogation du mandat des membres du conseil d'administration de la caisse de retraites du personnel de la Régie autonome des transports parisiens",
+  "extrait": "Publics concernés : membres du conseil d'administration de la caisse de retraites du personnel de la Régie autonome des transports parisiens. Objet : ce décret proroge d'un an le mandat des administrateurs en exercice. Entrée en vigueur : le décret entre en vigueur le lendemain de sa publication. Application : le présent décret est pris en application de l'article L. 711-1 du code de la sécurité sociale.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Prorogation du mandat du conseil d'administration de la caisse de retraites de la RATP",
+   "resume": "Ce décret prolonge d'un an le mandat des membres du conseil d'administration de la caisse de retraites du personnel de la RATP. Cette mesure de gestion interne ne concerne pas le régime général ni l'accompagnement des salariés du secteur interentreprises.",
+   "a_retenir": "",
+   "date_effet": "2026-12-17"
+  }
+ },
+ {
+  "id": "8215397fc6182bca",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401129",
+  "source": "jo",
+  "date": "2026-12-31",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "Arrêté du 11 décembre 2026 fixant la liste des organismes habilités à recueillir et transmettre à l'opérateur France Travail les informations nécessaires à l'inscription sur la liste des demandeurs d'emploi des personnes qui en font la demande en application de l'article R. 5411-2 du code du travail",
+  "extrait": "",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "France Travail"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Arrêté",
+   "titre": "Désignation de l'OFII comme organisme habilité pour l'inscription des demandeurs d'emploi",
+   "resume": "Cet arrêté ajoute l'Office français de l'immigration et de l'intégration (OFII) à la liste des organismes habilités à transmettre à France Travail les informations pour l'inscription des demandeurs d'emploi. Cette disposition concerne les procédures administratives de cet organisme et n'impacte pas directement le suivi social des salariés en poste.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "db1cecbe585af262",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401835",
+  "source": "jo",
+  "date": "2026-12-31",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "Décret n° 2026-1350 du 29 décembre 2026 relatif à l'incitation financière à l'efficience et à la pertinence des soins dans les établissements de santé",
+  "extrait": "Publics concernés : établissements de santé, agences régionales de santé, organismes locaux d'assurance maladie, Caisse nationale militaire de sécurité sociale. Objet : le décret précise les modalités d'application et de mise en œuvre du dispositif d'incitation financière à l'efficience et à la pertinence des soins délivrés par les établissements de santé, créé par l'article 79 de la loi de financement de la sécurité sociale pour 2026. Il définit les catégories d'objectifs relevant du niveau national et celles pouvant également relever du niveau régional, les modalités de détermination des dotations complémentaires et des pénalités financières, ainsi que la procédure contradictoire…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "assurance maladie",
+   "financement de la sécurité sociale"
+  ],
+  "score": 2,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Incitation financière à l'efficience et à la pertinence des soins en établissement de santé",
+   "resume": "Ce décret précise les modalités d'application du dispositif d'incitation financière et de pénalités applicables aux établissements de santé en fonction de la pertinence des soins. Il s'adresse exclusivement aux structures hospitalières et aux agences régionales de santé dans le cadre de leur gestion financière.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "49c0fa572ab4b9ae",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401864",
+  "source": "jo",
+  "date": "2026-12-31",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "Décret n° 2026-1352 du 29 décembre 2026 relatif à diverses évolutions en matière de prestations familiales et de retraite applicables à Mayotte en 2026 et 2027",
+  "extrait": "Publics concernés : caisse de sécurité sociale de Mayotte, Caisse nationale des allocations familiales, Caisse nationale d'assurance vieillesse, bénéficiaires de prestations familiales résidant à Mayotte, assurés du régime de retraite applicable à Mayotte. Objet : le décret met en œuvre les dispositions relatives aux prestations familiales et à la retraite applicables en 2026 et 2027 contenues dans l'ordonnance n° 2026-647 du 22 juillet 2026 relative à l'extension et à l'adaptation du code de la sécurité sociale à Mayotte et à l'accélération de la convergence sociale en matière de sécurité sociale et de minima sociaux : il étend à Mayotte les dispositions relatives aux conditions générales…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "allocations familiales",
+   "minima sociaux",
+   "prestations familiales",
+   "retraite"
+  ],
+  "score": 7,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Évolutions des prestations familiales et de la retraite applicables à Mayotte en 2026 et 2027",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "a57c5c3c743e7d28",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402223",
+  "source": "jo",
+  "date": "2026-12-31",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "Décret n° 2026-1357 du 26 décembre 2026 relatif à la durée de validité du certificat médical produit par les personnes en situation de handicap lors de leur recrutement dans la fonction publique",
+  "extrait": "Publics concernés : autorités organisatrices de concours, candidats à un concours, une procédure de recrutement ou un examen souhaitant bénéficier d'un aménagement d'épreuve. Objet : le décret a pour objet de porter de six mois à un an la durée de validité du certificat médical, établi par un médecin agréé, produit par les candidats en situation de handicap qui sollicitent des aménagements d'épreuves dans le cadre des concours, des procédures de recrutement et des examens relevant du code général de la fonction publique. Il prévoit également qu'en cas de handicap susceptible d'une évolution rapide, la durée du certificat médical peut être fixée entre six mois et un an. Entrée en vigueur :…",
+  "themes": [
+   "handicap"
+  ],
+  "mots_cles": [
+   "handicap"
+  ],
+  "score": 4,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "handicap"
+   ],
+   "type": "Décret",
+   "titre": "Allongement de la validité du certificat médical pour aménagement d'épreuves dans la fonction publique",
+   "resume": "Le décret porte de six mois à un an la durée de validité du certificat médical requis pour bénéficier d'aménagements d'épreuves lors des concours et recrutements dans la fonction publique, pour les candidats en situation de handicap. En cas de handicap à évolution rapide, cette durée peut être fixée entre six et douze mois. Ces dispositions entrent en vigueur le lendemain de sa publication.",
+   "a_retenir": "",
+   "date_effet": "2026-12-32"
+  }
+ },
+ {
+  "id": "be9b0a31f90787d4",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402397",
+  "source": "jo",
+  "date": "2026-12-31",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "Décret n° 2026-1362 du 30 décembre 2026 portant revalorisation des montants de l'allocation d'invalidité temporaire fixés à l'article D. 712-18 du code de la sécurité sociale",
+  "extrait": "Publics concernés : fonctionnaires titulaires de l'Etat bénéficiant de l'allocation d'invalidité temporaire (AIT) prévue à l'article D. 712-13 du code de la sécurité sociale. Objet : le présent décret revalorise les montants de l'allocation d'invalidité temporaire pour les porter aux niveaux de la prestation d'invalidité non professionnelle prévue par l'accord interministériel du 20 octobre 2023 relatif à l'amélioration des garanties en prévoyance dans la fonction publique de l'Etat. Entrée en vigueur : le décret entre en vigueur au 1er janvier 2027. Application : le présent décret est un texte autonome.",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "invalidité",
+   "prévoyance",
+   "revalorisation"
+  ],
+  "score": 6,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Revalorisation des montants de l'allocation d'invalidité temporaire pour les fonctionnaires de l'État",
+   "resume": "Le décret revalorise les montants de l'allocation d'invalidité temporaire (AIT) pour les fonctionnaires titulaires de l'État afin de les aligner sur la prestation d'invalidité non professionnelle. Il entre en vigueur le 1er janvier 2027.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "91db524a1fa7d854",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402421",
+  "source": "jo",
+  "date": "2026-12-31",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "Décret n° 2026-1364 du 30 décembre 2026 relatif aux taux des cotisations d'assurance maladie et d'accidents du travail et de maladies professionnelles et aux modalités de calcul de la réduction générale dégressive unique de cotisations patronales",
+  "extrait": "Publics concernés : employeurs, organismes de sécurité sociale. Objet : le décret abaisse le taux de la cotisation patronale d'assurance maladie, maternité, invalidité et décès du régime général et des régimes spéciaux dont les employeurs acquittent la cotisation d'accidents du travail et de maladies professionnelles du régime général, en contrepartie du relèvement de cette dernière, et actualise en conséquence la part mutualisée de la cotisation d'accidents du travail prise en compte dans la réduction ainsi que la valeur maximale de son coefficient pour 2027. Il fixe ainsi les modalités et paramètres de calcul nécessaires à l'application de la réduction au 1er janvier 2027, sans préjuger,…",
+  "themes": [
+   "protection_sociale"
+  ],
+  "mots_cles": [
+   "accident du travail",
+   "assurance maladie",
+   "invalidité",
+   "maladie professionnelle"
+  ],
+  "score": 7,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "protection_sociale"
+   ],
+   "type": "Décret",
+   "titre": "Modification des taux de cotisations sociales et des paramètres de calcul de la réduction générale",
+   "resume": "Le décret ajuste les taux de cotisations patronales d'assurance maladie et d'accidents du travail et des maladies professionnelles et actualise les modalités de calcul de la réduction générale des cotisations patronales. Ces modifications s'appliquent aux périodes courant à compter du 1er janvier 2027.",
+   "a_retenir": "",
+   "date_effet": "2027-01-01"
+  }
+ },
+ {
+  "id": "4004136ef90c3031",
+  "url": "https://travail-emploi.gouv.fr/les-etablissements-ou-services-daccompagnement-par-le-travail-esat",
+  "source": "travail-emploi",
+  "date": "2026-12-31",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "Les établissements ou services d'accompagnement par le travail (ESAT)",
+  "extrait": "Les ESAT offrent aux personnes handicapées des activités diverses à caractère professionnel et un soutien médico-social et éducatif en vue de favoriser leur épanouissement personnel et social.",
+  "themes": [
+   "handicap",
+   "maintien_emploi"
+  ],
+  "mots_cles": [
+   "ESAT",
+   "handicap"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 1,
+   "themes": [
+    "handicap",
+    "maintien_emploi"
+   ],
+   "type": "Actualité",
+   "titre": "Rôle et missions des établissements ou services d'accompagnement par le travail",
+   "resume": "Les ESAT permettent aux personnes en situation de handicap d'exercer une activité professionnelle tout en bénéficiant d'un soutien médico-social et éducatif favorisant leur insertion. Cette présentation générale rappelle le cadre d'accompagnement de ces structures.",
+   "a_retenir": "",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
+  "id": "080c5203394c3a62",
+  "url": "https://www.vie-publique.fr/loi/305240-budget-2027-loi-de-finances-lf-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "source": "vie-publique-lois",
+  "date": "2026-12-30",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "Loi de finances pour 2027",
+  "extrait": "Maîtrise des dépenses de l'État hors Défense, plafond de l'abattement fiscal de 10% sur les retraites, nouveau prêt à taux zéro \"parentalité\", mise à contribution des grandes entreprises… Que contient la loi de finances (LF) 2027 ?",
+  "themes": [
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "retraite"
+  ],
+  "score": 1,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": false,
+   "importance": 1,
+   "themes": [
+    "aides_sociales"
+   ],
+   "type": "Loi",
+   "titre": "Mesures générales de la loi de finances pour 2027",
+   "resume": "Extrait insuffisant : consulter la source.",
+   "a_retenir": "",
+   "date_effet": ""
+  }
+ },
+ {
+  "id": "20ded9c987013dca",
+  "url": "https://www.vie-publique.fr/loi/305082-loi-de-financement-de-la-securite-sociale-lfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "source": "vie-publique-lois",
+  "date": "2026-12-30",
+  "collecte": "2026-12-31T13:25:32+00:00",
+  "titre_officiel": "Loi de financement de la sécurité sociale pour 2027",
+  "extrait": "Réduction du déficit de la sécurité sociale, gel des allocations familiales, baisse du remboursement de certains soins, prorogation de la contribution exceptionnelle des organismes complémentaires... Que contient la loi de financement de la sécurité sociale pour 2027 ?",
+  "themes": [
+   "protection_sociale",
+   "aides_sociales"
+  ],
+  "mots_cles": [
+   "allocations familiales",
+   "financement de la sécurité sociale"
+  ],
+  "score": 5,
+  "ia": {
+   "statut": "ok",
+   "modele": "gemini-3.5-flash-lite",
+   "pertinent": true,
+   "importance": 2,
+   "themes": [
+    "protection_sociale",
+    "aides_sociales"
+   ],
+   "type": "Loi",
+   "titre": "Principales mesures de la loi de financement de la sécurité sociale pour 2027",
+   "resume": "La loi de financement de la sécurité sociale pour 2027 prévoit notamment des mesures de réduction du déficit, le gel des allocations familiales et la baisse du remboursement de certains soins. Ces dispositions impactent globalement la protection sociale et le niveau de prestations des assurés.",
+   "a_retenir": "Vérifier l'impact des évolutions de remboursements de soins sur l'accès aux soins des salariés accompagnés.",
+   "date_effet": ""
+  },
+  "doublons_verifie": true
+ },
+ {
   "id": "c9ddcdfb6692d54b",
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055377178",
   "source": "jo",

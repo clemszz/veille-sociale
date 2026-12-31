@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2026-12-30T18:32:44+00:00",
+ "derniere_execution": "2026-12-31T13:25:32+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -10,20 +10,20 @@
   "sp-pro": {
    "nom": "Service-Public.fr (professionnels)",
    "ok": true,
-   "lus": 220,
+   "lus": 219,
    "nouveaux": 0
   },
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 469,
-   "nouveaux": 0
+   "lus": 681,
+   "nouveaux": 8
   },
   "vie-publique-lois": {
    "nom": "Vie-publique.fr (lois)",
    "ok": true,
    "lus": 100,
-   "nouveaux": 0
+   "nouveaux": 2
   },
   "vie-publique-actu": {
    "nom": "Vie-publique.fr (actualités)",
@@ -35,7 +35,7 @@
    "nom": "Ministère du Travail",
    "ok": true,
    "lus": 50,
-   "nouveaux": 0
+   "nouveaux": 1
   },
   "solidarites": {
    "nom": "Ministère des Solidarités",
@@ -56,23 +56,24 @@
   "ameli-assure": {
    "nom": "ameli.fr (assurés)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 6 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 7 jours (PC éteint ?)"
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 6 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 7 jours (PC éteint ?)"
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
    "lus": 205,
-   "nouveaux": 1
+   "nouveaux": 0
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
-   "ok": false,
-   "erreur": "HTTPSConnectionPool(host='www.agirc-arrco.fr', port=443): Max retries exceeded with url: /feed/?post_type=post (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agirc-arrco.fr', port=443) at 0x7fc93743d700>, 'Connection to www.agirc-arrco.fr timed out. (connect timeout=45)'))"
+   "ok": true,
+   "lus": 10,
+   "nouveaux": 0
   },
   "c2s": {
    "nom": "Complémentaire santé solidaire",
@@ -100,7 +101,7 @@
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
-   "lus": 19,
+   "lus": 15,
    "nouveaux": 0
   },
   "conseil-etat": {
@@ -111,9 +112,8 @@
   },
   "defenseur-droits": {
    "nom": "Défenseur des droits",
-   "ok": true,
-   "lus": 10,
-   "nouveaux": 0
+   "ok": false,
+   "erreur": "HTTPSConnectionPool(host='www.defenseurdesdroits.fr', port=443): Max retries exceeded with url: /rss/actualites (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.defenseurdesdroits.fr', port=443) at 0x7fd48c964830>, 'Connection to www.defenseurdesdroits.fr timed out. (connect timeout=45)'))"
   },
   "ash": {
    "nom": "ASH (Actualités sociales hebdomadaires)",
@@ -130,10 +130,10 @@
  },
  "ia": {
   "active": true,
-  "traites": 1,
+  "traites": 11,
   "restants": 0,
   "modele": "gemini-3.5-flash-lite",
   "doublons_regroupes": 0
  },
- "nouveaux": 1
+ "nouveaux": 11
 }
