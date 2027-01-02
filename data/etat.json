@@ -1,5 +1,5 @@
 {
- "derniere_execution": "2027-01-01T18:54:53+00:00",
+ "derniere_execution": "2027-01-02T12:34:56+00:00",
  "sources": {
   "sp-particuliers": {
    "nom": "Service-Public.fr (particuliers)",
@@ -16,7 +16,7 @@
   "jo": {
    "nom": "Journal officiel (Lois et décrets)",
    "ok": true,
-   "lus": 653,
+   "lus": 567,
    "nouveaux": 0
   },
   "vie-publique-lois": {
@@ -56,23 +56,23 @@
   "ameli-assure": {
    "nom": "ameli.fr (assurés)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 8 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 9 jours (PC éteint ?)"
   },
   "ameli-medecin": {
    "nom": "ameli.fr (médecins : arrêts de travail, ALD...)",
    "ok": false,
-   "erreur": "relais local sans nouvelles depuis 8 jours (PC éteint ?)"
+   "erreur": "relais local sans nouvelles depuis 9 jours (PC éteint ?)"
   },
   "assurance-retraite": {
    "nom": "L'Assurance retraite",
    "ok": true,
-   "lus": 205,
+   "lus": 204,
    "nouveaux": 0
   },
   "agirc-arrco": {
    "nom": "Agirc-Arrco",
    "ok": false,
-   "erreur": "HTTPSConnectionPool(host='www.agirc-arrco.fr', port=443): Max retries exceeded with url: /feed/?post_type=post (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agirc-arrco.fr', port=443) at 0x7f40c1750a70>, 'Connection to www.agirc-arrco.fr timed out. (connect timeout=45)'))"
+   "erreur": "HTTPSConnectionPool(host='www.agirc-arrco.fr', port=443): Max retries exceeded with url: /feed/?post_type=post (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.agirc-arrco.fr', port=443) at 0x7f2a2a8737a0>, 'Connection to www.agirc-arrco.fr timed out. (connect timeout=45)'))"
   },
   "c2s": {
    "nom": "Complémentaire santé solidaire",
@@ -100,7 +100,7 @@
   "cassation": {
    "nom": "Cour de cassation (chambre sociale et 2e civile)",
    "ok": true,
-   "lus": 13,
+   "lus": 0,
    "nouveaux": 0
   },
   "conseil-etat": {
